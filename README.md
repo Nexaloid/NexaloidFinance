@@ -67,7 +67,22 @@ python tools/check_finance_entity_quality.py --model ... --cases ... --artifact 
 |---|---|
 | 金融词典 | 2,494 词，SHA `d187c915…` |
 | 金融实体模型 | v9，JSON SHA `105ab587…` |
-| 实体产物 | SHA `9afa32c9…`，823,595 特征，2,227 组，推荐 margin 90 |
+| 实体产物 | SHA `9afa32c9…`，823,595 特征，proposal gate 65,536 组 |
+
+## 运行时前置条件
+
+实体产物只包含模型，运行还需要匹配的实体 CandidateProvider 插件：
+
+- v9 产物的 proposal gate 为 65,536 组（pair 1,034 / triple 25,937），必须使用
+  **2026-11-25（`Nexaloid` 提交 `3c167da`）之后**构建的插件；更早的插件固定 256 组，
+  加载时报 `plugin error`；
+- 已发布的 `Nexaloid` 0.1.34 及更早版本内置的是 7 月插件，不能加载 v9 产物；
+  下一个核心版本会内置修复后的插件；
+- 本地/下游可用 `python tools/build_entity_plugin.py` 从 `NexaloidBMES` 源码构建宿主平台插件。
+
+`domainkit.loader` 在装载前会校验 `release.json` 的全部文件哈希、产物 magic
+（`NXBMES01`）、`compat.artifact_format` 与 `compat.core`（源码 `dev` 版本跳过），
+并校验产物清单里的 `artifact_sha256`。插件加载失败时会附带 proposal gate 规模和最低插件版本提示。
 
 ## 许可
 

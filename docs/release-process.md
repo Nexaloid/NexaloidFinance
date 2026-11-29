@@ -12,7 +12,8 @@
      不依赖外部词典源；
    - 跑词典门禁（`check_finance_release.py`）与实体门禁（`check_finance_entity_quality.py`）；
    - 若该版本尚无追踪元数据：写入 `releases/<version>/` 并合并 `releases/index.json`；
-   - 若已存在：比对 `dict.sha256` / `entity.sha256`，不一致直接失败（发行不可变）。
+   - 若已存在：比对文件清单（路径）、`dict.sha256` / `entity.sha256`，以及除产物清单
+     （其字节含构建绝对路径、不可复现）外的全部文件哈希，任一不一致直接失败（发行不可变）。
 4. `python tools/validate_repo.py` 校验仓库一致性；
 5. 提交并推送发行元数据（`chore: release X.Y.Z`）；
 6. 创建 GitHub Release 并上传全部资产（词表、产物、清单、zip）；
@@ -44,16 +45,34 @@ python tools/publish.py --version <x.y.z>                       # 打 tag 并发
 ## 校验与回滚
 
 - `python tools/validate_repo.py`：配置、kit 版本、发行清单与 SHA256SUMS 一致性
-- `python tools/audit_release.py --release-dir <dist> --version <x.y.z>`：审计已发布资产
+- `python tools/audit_release.py --release-dir <dist> --version <x.y.z>`：审计已发布资产，
+  逐项比对 SHA256SUMS、`release.json` 的 `files` 全清单与仓库内追踪副本
 - 回滚：把 `releases/index.json` 里目标版本标为 `current`
 
 ## 入库策略
 
 `release.json`、`SHA256SUMS`、`README.md`、`index.json`、`domainkit/`、词典 TSV 入库；
-实体产物与 zip 不入库，可逐字节重建。
+实体产物、`entity/*.manifest.json` 与 zip 不入库（见 `.gitignore`），可从模型与工具逐字节重建。
+因此**克隆下来的 `releases/<version>/` 不含二进制**，`domainkit.loader` 会明确报
+"release file missing"；需要可加载的目录时，下载 Release 里的 zip 并解压。本地重新构建过的
+旧产物若残留，会按哈希被 loader 拒绝，不会静默混用。
 
 ## 版本约定
 
 - `version`：语义化版本（当前 0.9.0）
-- 内容一致性由 `dict.sha256` / `entity.sha256` 保证，与版本号解耦
-- `compat.core` 必须与构建时检出的 Nexaloid 核心版本一致，否则加载直接报错
+- 内容一致性由 `dict.sha256` / `entity.sha256` 与 `files` 清单保证，与版本号解耦
+- `compat.core`：构建与门禁所用的 Nexaloid 核心版本；`domainkit.loader` 要求运行时
+  `major.minor` 相同且不低于该值，源码构建的 `dev` 版本跳过比较
+- `compat.artifact_format`：实体产物格式，当前为 `nxbmes.v2`（0.9.0 元数据里的 `ES01`
+  是历史占位值，loader 作为兼容别名接受）
+
+## 插件要求
+
+实体产物只描述模型，运行还需要实体 CandidateProvider 插件：
+
+- 0.9.0 的产物 `proposal_gate` 为 65536 组（pair 1,034 / triple 25,937），必须使用
+  **2026-11-25（Nexaloid `3c167da`）之后**构建的插件；更早的插件固定 256 组，加载时报
+  `plugin error`；
+- 已发布的 Nexaloid 0.1.34 及更早版本内置的是 7 月插件，不能加载 0.9.0 产物；
+- 本地可用 `python tools/build_entity_plugin.py` 从 `NexaloidBMES/plugins/entity_bmes_plugin.zig`
+  构建宿主平台插件；CI 发版时从同一源码构建。
