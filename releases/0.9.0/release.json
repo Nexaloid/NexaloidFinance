@@ -3,7 +3,7 @@
   "name": "nexaloid-finance",
   "domain": "finance",
   "version": "0.9.0",
-  "created": "2026-11-29T04:37:10Z",
+  "created": "2026-11-29T05:12:55Z",
   "kit_version": "1.0.0",
   "compat": {
     "core": "0.1.30",
@@ -40,16 +40,20 @@
     }
   },
   "build": {
-    "source_commit": "ecccbea1757e4d2756d84c78ee8c7d9710336bc9",
+    "source_commit": "a38b45b1066d94c84d4d6ce8c0a57a49dffef93a",
     "bmes_commit": "6af268063321d992e35d5bd87a4d0a62ce5e5f04",
     "commands": [
-      "python tools/build_finance_dict.py",
-      "python F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidBMES/tools/export_nxbmes.py --model F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidFinance\\data\\tasks\\entity_finance\\entity_finance_perceptron.json --out C:\\Users\\akaxy\\AppData\\Local\\Temp\\nexaloid-finance-0.9.0-ih8yehsv\\entity_bmes_finance.nxbmes --manifest C:\\Users\\akaxy\\AppData\\Local\\Temp\\nexaloid-finance-0.9.0-ih8yehsv\\entity_bmes_finance.manifest.json --distribution internal",
-      "python tools/check_finance_release.py",
-      "python tools/check_finance_entity_quality.py --model F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidFinance\\data\\tasks\\entity_finance\\entity_finance_perceptron.json --cases F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidFinance\\data\\tasks\\entity_finance\\holdout_frozen.jsonl --artifact C:\\Users\\akaxy\\AppData\\Local\\Temp\\nexaloid-finance-0.9.0-ih8yehsv\\entity_bmes_finance.nxbmes --plugin C:\\Users\\akaxy\\AppData\\Local\\Temp\\entity_plugin_fixed.dll --margin 90.0 --min-decoder-f1 0.78 --min-decoder-precision 0.82 --min-runtime-precision 0.9 --min-runtime-f1 0.62"
+      "python /home/runner/work/NexaloidFinance/NexaloidFinance/.deps/NexaloidBMES/tools/export_nxbmes.py --model /home/runner/work/NexaloidFinance/NexaloidFinance/data/tasks/entity_finance/entity_finance_perceptron.json --out /tmp/nexaloid-finance-0.9.0-ls3r3_9f/entity_bmes_finance.nxbmes --manifest /tmp/nexaloid-finance-0.9.0-ls3r3_9f/entity_bmes_finance.manifest.json --distribution internal",
+      "python tools/check_finance_release.py --nexaloid-dir /home/runner/work/NexaloidFinance/NexaloidFinance/.deps/Nexaloid --plugin /home/runner/work/NexaloidFinance/NexaloidFinance/.deps/NexaloidBMES/libnexaloid_plugin_entity_bmes.so --artifact /tmp/nexaloid-finance-0.9.0-ls3r3_9f/entity_bmes_finance.nxbmes",
+      "python tools/check_finance_entity_quality.py --model /home/runner/work/NexaloidFinance/NexaloidFinance/data/tasks/entity_finance/entity_finance_perceptron.json --cases /home/runner/work/NexaloidFinance/NexaloidFinance/data/tasks/entity_finance/holdout_frozen.jsonl --artifact /tmp/nexaloid-finance-0.9.0-ls3r3_9f/entity_bmes_finance.nxbmes --plugin /home/runner/work/NexaloidFinance/NexaloidFinance/.deps/NexaloidBMES/libnexaloid_plugin_entity_bmes.so --margin 90.0 --nexaloid-dir /home/runner/work/NexaloidFinance/NexaloidFinance/.deps/Nexaloid --min-decoder-f1 0.78 --min-decoder-precision 0.82 --min-runtime-precision 0.9 --min-runtime-f1 0.62"
     ]
   },
   "files": [
+    {
+      "path": "LICENSES/README.md",
+      "sha256": "fe197d1d49f52dd477861063dfb5c0b7caa3bedf485d3196ac9e405e3c035c99",
+      "bytes": 124
+    },
     {
       "path": "dict/finance.tsv",
       "sha256": "d187c9158081880c3d5de95e868022ddcb02411b1353cab9ad001144864bbff2",
@@ -57,18 +61,13 @@
     },
     {
       "path": "entity/entity_bmes_finance.manifest.json",
-      "sha256": "65bf0a6988dd555de2d815f0e27dc8f1ca6a51545bee9cc2283ffc103cb8a7cb",
-      "bytes": 1850
+      "sha256": "bbd21316d895c6ae7ce5d0803e379c2196be1ebe690743f0e0ca2cc82781f839",
+      "bytes": 1853
     },
     {
       "path": "entity/entity_bmes_finance.nxbmes",
       "sha256": "9afa32c9d2bbc09863834b5a65849f1657e8ab447a9c0a51400c5656908b2773",
       "bytes": 113194361
-    },
-    {
-      "path": "LICENSES/README.md",
-      "sha256": "fe197d1d49f52dd477861063dfb5c0b7caa3bedf485d3196ac9e405e3c035c99",
-      "bytes": 124
     }
   ]
 }
