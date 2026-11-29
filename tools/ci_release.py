@@ -4,11 +4,13 @@ Used by ``.github/workflows/release.yml`` because CI builds outside the working
 tree (``--out $RUNNER_TEMP/...``) and must not overwrite tracked metadata.
 
 - Rebuilds the bundle from the committed dictionary and model (``--skip-dict-build``).
-- If ``releases/<version>`` is already tracked, verifies the rebuilt dictionary and
-  entity hashes match exactly, then publishes that build (immutability check).
-- Otherwise copies ``release.json``/``README.md``/``SHA256SUMS``/``LICENSES`` into
-  ``releases/<version>`` and merges ``releases/index.json`` so the workflow can
-  commit the new metadata.
+- If ``releases/<version>`` is already tracked, verifies the rebuilt ``files`` path set,
+  the dictionary/entity hashes, and every file except the build-path-dependent entity
+  manifest, then publishes that build (immutability check).
+- Otherwise copies the tracked metadata (``release.json``/``README.md``/
+  ``SHA256SUMS``/``LICENSES``) into ``releases/<version>`` and merges
+  ``releases/index.json`` so the workflow can commit the new metadata. The
+  repository intentionally tracks metadata only; bundles ship as release assets.
 
 The bundle directory (with binaries) is printed as JSON for the publish step.
 """
@@ -77,6 +79,26 @@ def main() -> int:
                     f"{section} hash mismatch for {args.version}: tracked {expected} != rebuilt {actual}; "
                     "releases are immutable, bump the version instead"
                 )
+        tracked_files = {entry["path"]: entry["sha256"] for entry in tracked_manifest.get("files", [])}
+        fresh_files = {entry["path"]: entry["sha256"] for entry in fresh_manifest.get("files", [])}
+        if set(tracked_files) != set(fresh_files):
+            raise SystemExit(
+                f"file list mismatch for {args.version}: "
+                f"missing={sorted(set(tracked_files) - set(fresh_files))} "
+                f"extra={sorted(set(fresh_files) - set(tracked_files))}; "
+                "releases are immutable, bump the version instead"
+            )
+        # The entity manifest embeds build paths (artifact/model), so its bytes are
+        # not reproducible across machines. Compare every other file by hash.
+        changed = sorted(
+            path for path in tracked_files
+            if not path.endswith(".manifest.json") and tracked_files[path] != fresh_files[path]
+        )
+        if changed:
+            raise SystemExit(
+                f"file hash mismatch for {args.version}: {changed}; "
+                "releases are immutable, bump the version instead"
+            )
         print(json.dumps({"mode": "verify", "version": args.version, "bundle": str(fresh)}, ensure_ascii=False))
         return 0
 
