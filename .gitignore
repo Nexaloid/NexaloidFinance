@@ -16,3 +16,4 @@ releases/*/entity/*.manifest.json
 releases/*.zip
 releases/.staging-*
 .deps/
+build/
