@@ -1,0 +1,315 @@
+"""Generic domain release builder.
+
+Driven by ``domain.json`` in the domain repository root. The config describes how
+to build and gate the dictionary and the entity artifact; this module assembles a
+versioned runtime bundle, writes release.json / SHA256SUMS, updates the release
+index and optionally zips the result.
+
+Gate commands receive placeholders substituted from the config and the build
+state. Any non-zero exit aborts the release before a bundle is published.
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+from pathlib import Path
+
+KIT_VERSION = "1.0.0"
+ENTITY_GATE_DEFAULT_THRESHOLDS = {
+    "min_decoder_f1": "0.78",
+    "min_decoder_precision": "0.82",
+    "min_runtime_precision": "0.90",
+    "min_runtime_f1": "0.62",
+}
+
+
+def sha256(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1 << 20), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def write_text(path: Path, text: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", encoding="utf-8", newline="\n") as handle:
+        handle.write(text)
+
+
+def git_commit(repo: Path) -> str | None:
+    try:
+        return subprocess.run(
+            ["git", "-C", str(repo), "rev-parse", "HEAD"],
+            text=True, capture_output=True, check=True,
+        ).stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        return None
+
+
+def render(command: list[str], values: dict[str, str]) -> list[str]:
+    return [str(part).format(**values) for part in command]
+
+
+def run(command: list[str], cwd: Path, capture: bool = False) -> str:
+    result = subprocess.run(
+        command, cwd=cwd, text=True, encoding="utf-8", errors="replace", capture_output=capture
+    )
+    if result.returncode != 0:
+        output = (result.stdout or "") + (result.stderr or "")
+        raise SystemExit(f"command failed ({result.returncode}): {' '.join(command)}\n{output[-4000:]}")
+    return (result.stdout or "") if capture else ""
+
+
+def parse_gate_metrics(text: str) -> dict:
+    metrics: dict = {}
+    decoder = re.search(r"decoder\s+P=([\d.]+)\s+R=([\d.]+)\s+F1=([\d.]+)", text)
+    if decoder:
+        metrics["decoder"] = {
+            "precision": float(decoder.group(1)),
+            "recall": float(decoder.group(2)),
+            "f1": float(decoder.group(3)),
+        }
+    runtime = re.search(
+        r"runtime\s+margin=(\d+)\s+tp=(\d+)\s+fp=(\d+)\s+fn=(\d+)\s+P=([\d.]+)\s+R=([\d.]+)\s+F1=([\d.]+)",
+        text,
+    )
+    if runtime:
+        metrics["runtime"] = {
+            "margin": int(runtime.group(1)),
+            "tp": int(runtime.group(2)),
+            "fp": int(runtime.group(3)),
+            "fn": int(runtime.group(4)),
+            "precision": float(runtime.group(5)),
+            "recall": float(runtime.group(6)),
+            "f1": float(runtime.group(7)),
+        }
+    return metrics
+
+
+def release_readme(config: dict, manifest: dict) -> str:
+    name = config["name"]
+    version = manifest["version"]
+    dict_info = manifest["dict"]
+    entity_info = manifest["entity"]
+    compat = manifest["compat"]
+    return f"""# {name} {version}
+
+Nexaloid 领域发行包（运行时）。包含用户词典与实体产物，不含训练数据。
+
+## 内容
+
+| 文件 | 说明 |
+|---|---|
+| `{dict_info['path']}` | 用户词典，{dict_info['terms']} 词，SHA256 `{dict_info['sha256']}` |
+| `{entity_info['path']}` | 实体产物，SHA256 `{entity_info['sha256']}` |
+| `{entity_info['manifest']}` | 产物清单 |
+| `release.json` | 版本、兼容性、校验和、指标、构建来源 |
+| `SHA256SUMS` | 全部文件校验和 |
+
+## 使用
+
+- Python：`domainkit.loader.load_release_tokenizer(...)` 会校验全部文件后装载；
+- 下游服务：把发行包目录传给对应的 release 配置项（例如 `FINOWTH_NEXALOID_FINANCE_RELEASE`）。
+
+## 兼容性
+
+- 核心版本 `{compat['core']}`
+- 插件 ABI `{compat['plugin_abi']}`
+- 产物格式 `{compat['artifact_format']}`
+
+不满足兼容性时加载会直接报错，不会静默降级。
+"""
+
+
+def main(default_config: Path | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Build a domain release bundle from domain.json.")
+    parser.add_argument("--config", type=Path, default=default_config or Path("domain.json"))
+    parser.add_argument("--version", required=True)
+    parser.add_argument("--plugin", type=Path, default=None)
+    parser.add_argument("--margin", type=float, default=None)
+    parser.add_argument("--skip-build", action="store_true")
+    parser.add_argument("--skip-gates", action="store_true")
+    parser.add_argument("--no-zip", action="store_true")
+    args = parser.parse_args()
+
+    config_path = args.config.resolve()
+    root = config_path.parent
+    config = json.loads(config_path.read_text(encoding="utf-8"))
+    name = config["name"]
+    short = name.split("-", 1)[1] if "-" in name else name
+    out_dir = root / config.get("output_dir", "releases")
+    release_dir = out_dir / args.version
+    if release_dir.exists():
+        raise SystemExit(f"release directory already exists: {release_dir}")
+
+    dict_cfg = config.get("dict", {})
+    entity_cfg = config.get("entity", {})
+    compat = config.get("compat", {"core": "0.1.30", "plugin_abi": 2, "artifact_format": "ES01"})
+    margin = args.margin if args.margin is not None else float(entity_cfg.get("min_margin", 90))
+
+    model = (root / entity_cfg["model"]).resolve() if entity_cfg.get("model") else None
+    dict_source = (root / dict_cfg["path"]).resolve() if dict_cfg.get("path") else None
+    cases = (root / entity_cfg["cases"]).resolve() if entity_cfg.get("cases") else None
+    bmes = Path(config.get("bmes_dir", "")).resolve() if config.get("bmes_dir") else None
+    work = Path(tempfile.mkdtemp(prefix=f"{name}-{args.version}-"))
+    artifact = work / f"entity_bmes_{short}.nxbmes"
+    artifact_manifest = work / f"entity_bmes_{short}.manifest.json"
+    plugin = args.plugin or (Path(config["plugin"]).resolve() if config.get("plugin") else None)
+
+    values = {
+        "root": str(root),
+        "bmes": str(bmes or ""),
+        "model": str(model or ""),
+        "dict": str(dict_source or ""),
+        "artifact": str(artifact),
+        "artifact_manifest": str(artifact_manifest),
+        "cases": str(cases or ""),
+        "plugin": str(plugin or ""),
+        "margin": str(margin),
+        "version": args.version,
+    }
+
+    build_commands: list[str] = []
+    if not args.skip_build:
+        for key in ("build", "build_dict"):
+            if dict_cfg.get(key):
+                command = render(dict_cfg[key], values)
+                build_commands.append(" ".join(command))
+                run(command, root)
+        if entity_cfg.get("export"):
+            command = render(entity_cfg["export"], values)
+            build_commands.append(" ".join(command))
+            run(command, root)
+
+    metrics: dict = {}
+    if not args.skip_gates:
+        for key in ("gate", "gate_dict"):
+            if dict_cfg.get(key):
+                build_commands.append(" ".join(render(dict_cfg[key], values)))
+                run(render(dict_cfg[key], values), root)
+        if entity_cfg.get("gate"):
+            if not plugin or not Path(plugin).is_file():
+                raise SystemExit("entity gate requires --plugin (or config.plugin / NEXALOID_ENTITY_PLUGIN)")
+            gate_command = render(entity_cfg["gate"], values)
+            for key, flag in (
+                ("min_decoder_f1", "--min-decoder-f1"),
+                ("min_decoder_precision", "--min-decoder-precision"),
+                ("min_runtime_precision", "--min-runtime-precision"),
+                ("min_runtime_f1", "--min-runtime-f1"),
+            ):
+                threshold = entity_cfg.get(key, ENTITY_GATE_DEFAULT_THRESHOLDS[key])
+                if flag in gate_command:
+                    gate_command[gate_command.index(flag) + 1] = str(threshold)
+                else:
+                    gate_command.extend([flag, str(threshold)])
+            build_commands.append(" ".join(gate_command))
+            metrics = parse_gate_metrics(run(gate_command, root, capture=True))
+
+    if not dict_source or not dict_source.is_file():
+        raise SystemExit(f"dictionary not found: {dict_source}")
+    if not artifact.is_file():
+        raise SystemExit(f"entity artifact not produced: {artifact}")
+
+    dict_sha = sha256(dict_source)
+    entity_sha = sha256(artifact)
+    lines = [line for line in dict_source.read_text(encoding="utf-8").splitlines() if line.strip()]
+    terms = len(lines) - (1 if lines and lines[0].startswith("#") else 0)
+    model_manifest_path = (root / entity_cfg["manifest"]).resolve() if entity_cfg.get("manifest") else None
+    model_manifest = json.loads(model_manifest_path.read_text(encoding="utf-8")) if model_manifest_path and model_manifest_path.is_file() else {}
+    artifact_info = model_manifest.get("artifact", {})
+
+    staging = out_dir / f".staging-{args.version}"
+    if staging.exists():
+        shutil.rmtree(staging)
+    (staging / "dict").mkdir(parents=True)
+    (staging / "entity").mkdir(parents=True)
+    shutil.copyfile(dict_source, staging / "dict" / dict_source.name)
+    shutil.copyfile(artifact, staging / "entity" / artifact.name)
+    if artifact_manifest.is_file():
+        shutil.copyfile(artifact_manifest, staging / "entity" / artifact_manifest.name)
+    (staging / "LICENSES").mkdir(parents=True, exist_ok=True)
+    write_text(staging / "LICENSES" / "README.md", config.get("licenses", "内部使用；具体来源见 data/sources/README.md\n"))
+
+    files = []
+    for path in sorted(staging.rglob("*")):
+        if path.is_file():
+            files.append({
+                "path": str(path.relative_to(staging)).replace("\\", "/"),
+                "sha256": sha256(path),
+                "bytes": path.stat().st_size,
+            })
+
+    manifest = {
+        "schema": "nexaloid.domain.release.v1",
+        "name": name,
+        "domain": config.get("domain", short),
+        "version": args.version,
+        "created": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "kit_version": KIT_VERSION,
+        "compat": compat,
+        "dict": {"path": f"dict/{dict_source.name}", "terms": terms, "sha256": dict_sha},
+        "entity": {
+            "path": f"entity/{artifact.name}",
+            "sha256": entity_sha,
+            "manifest": f"entity/{artifact_manifest.name}",
+            "feature_count": artifact_info.get("feature_count"),
+            "gate_groups": artifact_info.get("gate_first_groups"),
+            "min_margin": margin,
+        },
+        "metrics": metrics,
+        "build": {
+            "source_commit": git_commit(root),
+            "bmes_commit": git_commit(bmes) if bmes else None,
+            "commands": build_commands,
+        },
+        "files": files,
+    }
+    write_text(staging / "README.md", release_readme(config, manifest))
+    write_text(staging / "release.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
+    sums = "\n".join(f"{entry['sha256']}  {entry['path']}" for entry in files) + "\n"
+    write_text(staging / "SHA256SUMS", sums)
+
+    out_dir.mkdir(parents=True, exist_ok=True)
+    shutil.move(str(staging), str(release_dir))
+
+    index_path = out_dir / "index.json"
+    index = json.loads(index_path.read_text(encoding="utf-8")) if index_path.exists() else {"schema": "nexaloid.domain.release_index.v1", "releases": []}
+    for entry in index["releases"]:
+        entry["status"] = "archived"
+    index["releases"].append({
+        "version": args.version,
+        "created": manifest["created"],
+        "path": args.version,
+        "dict_sha256": dict_sha,
+        "entity_sha256": entity_sha,
+        "status": "current",
+    })
+    write_text(index_path, json.dumps(index, ensure_ascii=False, indent=2) + "\n")
+
+    if not args.no_zip:
+        shutil.make_archive(str(out_dir / f"{name}-{args.version}"), "zip", str(release_dir))
+
+    shutil.rmtree(work, ignore_errors=True)
+    print(json.dumps({
+        "name": name,
+        "version": args.version,
+        "release_dir": str(release_dir),
+        "dict_terms": terms,
+        "dict_sha256": dict_sha,
+        "entity_sha256": entity_sha,
+        "metrics": metrics,
+    }, ensure_ascii=False, indent=2))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

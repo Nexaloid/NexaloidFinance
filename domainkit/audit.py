@@ -1,0 +1,99 @@
+"""Audit a published release against its manifest.
+
+GitHub release assets are flat files, so the bundle's ``dict/`` and ``entity/``
+prefixes are dropped on upload. This tool maps each ``SHA256SUMS`` entry to the
+downloaded asset by basename, verifies the digest, and compares the downloaded
+``release.json`` with the copy tracked in the repository.
+
+    python tools/audit_release.py --release-dir dist --version 0.9.0
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+from pathlib import Path
+
+from domainkit.validate import parse_sums
+
+
+def sha256(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1 << 20), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def main(default_config: Path | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Audit a published release bundle.")
+    parser.add_argument("--release-dir", type=Path, required=True)
+    parser.add_argument("--version", required=True)
+    parser.add_argument("--config", type=Path, default=default_config or Path("domain.json"))
+    args = parser.parse_args()
+
+    dist = args.release_dir.resolve()
+    root = args.config.resolve().parent
+    config = json.loads(args.config.read_text(encoding="utf-8")) if args.config.is_file() else {}
+    failures: list[str] = []
+    checked: list[str] = []
+
+    sums_path = dist / "SHA256SUMS"
+    manifest_path = dist / "release.json"
+    if not sums_path.is_file():
+        raise SystemExit(f"SHA256SUMS missing in {dist}")
+    if not manifest_path.is_file():
+        raise SystemExit(f"release.json missing in {dist}")
+
+    sums = parse_sums(sums_path)
+    by_name: dict[str, list[Path]] = {}
+    for path in dist.rglob("*"):
+        if path.is_file():
+            by_name.setdefault(path.name, []).append(path)
+
+    for relative, expected in sums.items():
+        basename = Path(relative).name
+        candidates = by_name.get(basename, [])
+        if len(candidates) != 1:
+            failures.append(f"{relative}: expected exactly one downloaded asset named {basename}, found {len(candidates)}")
+            continue
+        actual = sha256(candidates[0])
+        if actual != expected:
+            failures.append(f"{relative}: hash mismatch (expected {expected}, got {actual})")
+        else:
+            checked.append(relative)
+
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    if manifest.get("version") != args.version:
+        failures.append(f"downloaded manifest version {manifest.get('version')!r} != {args.version!r}")
+    if config.get("name") and manifest.get("name") != config["name"]:
+        failures.append(f"downloaded manifest name {manifest.get('name')!r} != {config['name']!r}")
+    for section in ("dict", "entity"):
+        info = manifest.get(section) or {}
+        relative, digest = info.get("path"), info.get("sha256", "")
+        if relative in sums and sums[relative] != digest:
+            failures.append(f"downloaded release.json {section} sha differs from SHA256SUMS")
+
+    tracked = root / config.get("output_dir", "releases") / args.version / "release.json"
+    if tracked.is_file():
+        tracked_manifest = json.loads(tracked.read_text(encoding="utf-8"))
+        for section in ("dict", "entity"):
+            tracked_sha = (tracked_manifest.get(section) or {}).get("sha256")
+            published_sha = (manifest.get(section) or {}).get("sha256")
+            if tracked_sha != published_sha:
+                failures.append(f"{section}: tracked manifest sha {tracked_sha} != published {published_sha}")
+    else:
+        failures.append(f"tracked manifest missing: {tracked}")
+
+    print(json.dumps({
+        "release_dir": str(dist),
+        "version": args.version,
+        "checked_files": len(checked),
+        "failures": failures,
+    }, ensure_ascii=False, indent=2))
+    return 1 if failures else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

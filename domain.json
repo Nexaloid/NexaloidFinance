@@ -1,0 +1,30 @@
+{
+  "schema": "nexaloid.domain.config.v1",
+  "name": "nexaloid-finance",
+  "domain": "finance",
+  "output_dir": "releases",
+  "bmes_dir": "../NexaloidBMES",
+  "compat": {"core": "0.1.30", "plugin_abi": 2, "artifact_format": "ES01"},
+  "dict": {
+    "path": "data/releases/domain_dicts/finance.tsv",
+    "build": ["python", "tools/build_finance_dict.py"],
+    "gate": ["python", "tools/check_finance_release.py"]
+  },
+  "entity": {
+    "model": "data/tasks/entity_finance/entity_finance_perceptron.json",
+    "cases": "data/tasks/entity_finance/holdout_frozen.jsonl",
+    "manifest": "data/tasks/entity_finance/manifest.json",
+    "min_margin": 90,
+    "min_decoder_f1": 0.78,
+    "min_decoder_precision": 0.82,
+    "min_runtime_precision": 0.90,
+    "min_runtime_f1": 0.62,
+    "export": ["python", "{bmes}/tools/export_nxbmes.py", "--model", "{model}",
+               "--out", "{artifact}", "--manifest", "{artifact_manifest}",
+               "--distribution", "internal"],
+    "gate": ["python", "tools/check_finance_entity_quality.py", "--model", "{model}",
+             "--cases", "{cases}", "--artifact", "{artifact}", "--plugin", "{plugin}",
+             "--margin", "{margin}"]
+  },
+  "licenses": "THUOCL: MIT\nSogou 词典: 来源许可未知，仅内部使用\n财联社/冻结财经语料: 内部数据，不对外分发\n"
+}
