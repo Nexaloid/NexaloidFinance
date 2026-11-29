@@ -78,19 +78,18 @@ python tools/check_finance_entity_quality.py --model ... --cases ... --artifact 
 
 ## 发行版
 
-本仓库内置 vendored 的 `domainkit/`（规范副本在 `NexaloidData/domainkit`），发布由 `domain.json` 驱动。
+发行自动完成：推送 `vX.Y.Z` tag（或在 Actions 手动触发 `Release` 工作流），CI 会构建、
+跑门禁、提交发行元数据、创建 GitHub Release 并回验资产。本地 `tools/publish.py` 仅作备用。
 
 ```powershell
-python tools/release.py --version 0.9.0 --plugin <nexaloid_plugin_entity_bmes.dll>
-python tools/validate_repo.py
-python tools/publish.py --version 0.9.0 --dry-run    # 需要 gh CLI
+git tag v0.9.1 && git push origin v0.9.1     # 触发自动发版
+python tools/validate_repo.py                 # 本地校验
 ```
 
 产物：`releases/<version>/`、`releases/index.json`、`releases/nexaloid-finance-<version>.zip`。
-门禁不通过不会产出半成品。
 
 使用方式：
 
 - Python：`runtime/loader.py`（转发 `domainkit.loader`）校验全部文件 SHA256 后装载分词器；
 - 下游：`FINOWTH_NEXALOID_FINANCE_RELEASE=<release 目录>`，服务读取 `release.json` 并校验；
-- CI：`.github/workflows/ci.yml` 跑配置与发行清单校验，`release.yml` 对已发布资产做审计。
+- CI：`.github/workflows/ci.yml` 跑配置与发行清单校验。

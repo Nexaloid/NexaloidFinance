@@ -1,5 +1,6 @@
 # Generated release artifacts (rebuildable from tracked sources; SHA recorded in manifests)
 data/releases/domain_dicts/*.tsv
+!data/releases/domain_dicts/finance.tsv
 data/releases/domain_dicts/*.json
 data/releases/bmes-finance/*.nxbmes
 data/releases/bmes-finance/*.sha256
@@ -14,3 +15,4 @@ releases/*/entity/*.nxbmes
 releases/*/entity/*.manifest.json
 releases/*.zip
 releases/.staging-*
+.deps/

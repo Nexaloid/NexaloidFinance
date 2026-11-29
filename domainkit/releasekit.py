@@ -14,6 +14,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -44,6 +45,16 @@ def write_text(path: Path, text: str) -> None:
     with path.open("w", encoding="utf-8", newline="\n") as handle:
         handle.write(text)
 
+
+
+def resolve_dir(value: str | None, root: Path, env: str) -> Path | None:
+    override = os.environ.get(env)
+    if override:
+        return Path(override).resolve()
+    if not value:
+        return None
+    path = Path(value)
+    return (path if path.is_absolute() else (root / path)).resolve()
 
 def git_commit(repo: Path) -> str | None:
     try:
@@ -137,7 +148,9 @@ def main(default_config: Path | None = None) -> int:
     parser.add_argument("--plugin", type=Path, default=None)
     parser.add_argument("--margin", type=float, default=None)
     parser.add_argument("--skip-build", action="store_true")
+    parser.add_argument("--skip-dict-build", action="store_true", help="reuse the committed dictionary")
     parser.add_argument("--skip-gates", action="store_true")
+    parser.add_argument("--out", type=Path, default=None, help="output directory (default: config output_dir)")
     parser.add_argument("--no-zip", action="store_true")
     args = parser.parse_args()
 
@@ -146,7 +159,7 @@ def main(default_config: Path | None = None) -> int:
     config = json.loads(config_path.read_text(encoding="utf-8"))
     name = config["name"]
     short = name.split("-", 1)[1] if "-" in name else name
-    out_dir = root / config.get("output_dir", "releases")
+    out_dir = (args.out.resolve() if args.out else root / config.get("output_dir", "releases"))
     release_dir = out_dir / args.version
     if release_dir.exists():
         raise SystemExit(f"release directory already exists: {release_dir}")
@@ -159,7 +172,8 @@ def main(default_config: Path | None = None) -> int:
     model = (root / entity_cfg["model"]).resolve() if entity_cfg.get("model") else None
     dict_source = (root / dict_cfg["path"]).resolve() if dict_cfg.get("path") else None
     cases = (root / entity_cfg["cases"]).resolve() if entity_cfg.get("cases") else None
-    bmes = Path(config.get("bmes_dir", "")).resolve() if config.get("bmes_dir") else None
+    bmes = resolve_dir(config.get("bmes_dir"), root, "NEXALOID_BMES_DIR")
+    core = resolve_dir(config.get("core_dir"), root, "NEXALOID_CORE_DIR")
     work = Path(tempfile.mkdtemp(prefix=f"{name}-{args.version}-"))
     artifact = work / f"entity_bmes_{short}.nxbmes"
     artifact_manifest = work / f"entity_bmes_{short}.manifest.json"
@@ -168,6 +182,7 @@ def main(default_config: Path | None = None) -> int:
     values = {
         "root": str(root),
         "bmes": str(bmes or ""),
+        "core": str(core or ""),
         "model": str(model or ""),
         "dict": str(dict_source or ""),
         "artifact": str(artifact),
@@ -180,11 +195,12 @@ def main(default_config: Path | None = None) -> int:
 
     build_commands: list[str] = []
     if not args.skip_build:
-        for key in ("build", "build_dict"):
-            if dict_cfg.get(key):
-                command = render(dict_cfg[key], values)
-                build_commands.append(" ".join(command))
-                run(command, root)
+        if not args.skip_dict_build:
+            for key in ("build", "build_dict"):
+                if dict_cfg.get(key):
+                    command = render(dict_cfg[key], values)
+                    build_commands.append(" ".join(command))
+                    run(command, root)
         if entity_cfg.get("export"):
             command = render(entity_cfg["export"], values)
             build_commands.append(" ".join(command))

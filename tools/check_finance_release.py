@@ -195,6 +195,8 @@ def main() -> int:
     parser.add_argument("--finance", type=Path, default=DEFAULT_FINANCE)
     parser.add_argument("--nexaloid-dir", type=Path, default=ROOT.parent / "Nexaloid")
     parser.add_argument("--write-score-floors", type=Path)
+    parser.add_argument("--plugin", type=Path, help="explicit entity plugin (.dll/.so) for the span check")
+    parser.add_argument("--artifact", type=Path, help="explicit entity artifact for the span check")
     args = parser.parse_args()
 
     rows = load_finance(args.finance)
@@ -203,7 +205,9 @@ def main() -> int:
     if args.write_score_floors is not None:
         generate_floors(rows, args.finance, args.write_score_floors, Tokenizer, Mode)
         return 0
-    return check_release(rows, args.finance, Tokenizer, Mode, entity_plugin_path, entity_artifact_path)
+    plugin_locator = (lambda: args.plugin) if args.plugin else entity_plugin_path
+    artifact_locator = (lambda: args.artifact) if args.artifact else entity_artifact_path
+    return check_release(rows, args.finance, Tokenizer, Mode, plugin_locator, artifact_locator)
 
 
 if __name__ == "__main__":

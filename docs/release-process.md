@@ -1,51 +1,59 @@
 # 发行流程
 
-## 构建与门禁
+发行由 GitHub Actions 自动完成：推送 `vX.Y.Z` tag，或在 Actions 里手动触发 `Release`
+工作流（输入版本号）。本地 `tools/publish.py` 仅作为备用通道。
+
+## 自动化流程（`.github/workflows/release.yml`）
+
+1. 检出本仓 + `Nexaloid` 核心 + `NexaloidBMES`（公开仓库，按 main 拉取）；
+2. 安装 Zig 并构建核心与实体插件；
+3. `python tools/ci_release.py --version X.Y.Z --plugin <plugin> --out <临时目录>`：
+   - 用**已提交**的 `data/releases/domain_dicts/finance.tsv` 与模型重建实体产物，
+     不依赖外部词典源；
+   - 跑词典门禁（`check_finance_release.py`）与实体门禁（`check_finance_entity_quality.py`）；
+   - 若该版本尚无追踪元数据：写入 `releases/<version>/` 并合并 `releases/index.json`；
+   - 若已存在：比对 `dict.sha256` / `entity.sha256`，不一致直接失败（发行不可变）。
+4. `python tools/validate_repo.py` 校验仓库一致性；
+5. 提交并推送发行元数据（`chore: release X.Y.Z`）；
+6. 创建 GitHub Release 并上传全部资产（词表、产物、清单、zip）；
+7. 下载已发布资产回验（`tools/audit_release.py`）。
+
+任一步失败即中止，不会留下半成品；同一版本不可重复发布。
+
+## 词典变更
+
+`data/releases/domain_dicts/finance.tsv` 是发行输入，已入库。词典来源于
+THUOCL/Sogou 与人工复核词表，重建需要本地源：
 
 ```powershell
-python tools/release.py --version <x.y.z> --plugin <nexaloid_plugin_entity_bmes.dll>
+python tools/build_finance_dict.py
+python tools/check_finance_release.py
+git add data/releases/domain_dicts/finance.tsv
 ```
 
-按 `domain.json` 执行：重建 `finance.tsv` → `check_finance_release` → 导出实体产物 →
-`check_finance_entity_quality`。任一门禁失败即中止，不留半成品。
+提交后走正常的 tag 发版流程。
 
-## 产物
+## 本地备用
 
-- `releases/<version>/`：`release.json`、`dict/`、`entity/`、`SHA256SUMS`、`README.md`、`LICENSES/`
-- `releases/index.json`：版本索引（current / archived）
-- `releases/nexaloid-finance-<version>.zip`
+```powershell
+python tools/release.py --version <x.y.z> --plugin <plugin>     # 本地构建
+python tools/publish.py --version <x.y.z> --dry-run             # 预览
+python tools/publish.py --version <x.y.z>                       # 打 tag 并发布（需要 gh 登录）
+```
 
-## 校验
+## 校验与回滚
 
 - `python tools/validate_repo.py`：配置、kit 版本、发行清单与 SHA256SUMS 一致性
-- `python tools/audit_release.py --release-dir <dist> --version <x.y.z>`：对已发布资产做审计
-- CI：`.github/workflows/ci.yml`（每次推送）与 `release.yml`（手动触发审计）
-
-## 发布
-
-```powershell
-python tools/publish.py --version <x.y.z> --dry-run   # 预览
-python tools/publish.py --version <x.y.z>             # 打 tag、创建 Release、上传资产
-```
-
-发布在本地执行，因为词典构建依赖外部词典源；CI 负责发布后的资产审计。
-
-## 消费
-
-- Python：`runtime/loader.py`
-- Rust/FinowthNexaloid：`FINOWTH_NEXALOID_FINANCE_RELEASE=<dir>`
-
-## 回滚
-
-`releases/index.json` 保留历史版本，把目标版本标为 `current` 即可。
+- `python tools/audit_release.py --release-dir <dist> --version <x.y.z>`：审计已发布资产
+- 回滚：把 `releases/index.json` 里目标版本标为 `current`
 
 ## 入库策略
 
-`release.json`、`SHA256SUMS`、`README.md`、`index.json`、`domainkit/` 入库；
-词典、实体产物、zip 不入库，可逐字节重建。
+`release.json`、`SHA256SUMS`、`README.md`、`index.json`、`domainkit/`、词典 TSV 入库；
+实体产物与 zip 不入库，可逐字节重建。
 
 ## 版本约定
 
 - `version`：语义化版本（当前 0.9.0）
 - 内容一致性由 `dict.sha256` / `entity.sha256` 保证，与版本号解耦
-- `compat.core` 必须与运行中的 Nexaloid 核心版本一致，否则加载直接报错
+- `compat.core` 必须与构建时检出的 Nexaloid 核心版本一致，否则加载直接报错
