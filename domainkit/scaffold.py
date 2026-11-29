@@ -21,7 +21,7 @@ DOMAIN_TEMPLATE = """{
   "domain": "{short}",
   "output_dir": "releases",
   "bmes_dir": "../NexaloidBMES",
-  "compat": {"core": "0.1.30", "plugin_abi": 2, "artifact_format": "ES01"},
+  "compat": {"core": "0.1.30", "plugin_abi": 2, "artifact_format": "nxbmes.v2"},
   "dict": {
     "path": "data/releases/domain_dicts/{short}.tsv",
     "build": ["python", "tools/build_dict.py"],
@@ -126,6 +126,106 @@ RELEASE_PROCESS = """# 发行流程
 - `compat.core` 必须与运行中的 Nexaloid 核心版本一致
 """
 
+VALIDATE_WRAPPER = '''"""Thin wrapper around the vendored domainkit repository validator."""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from domainkit.validate import main  # noqa: E402
+
+if __name__ == "__main__":
+    raise SystemExit(main(default_config=Path(__file__).resolve().parents[1] / "domain.json"))
+'''
+
+AUDIT_WRAPPER = '''"""Thin wrapper around the vendored domainkit release auditor."""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from domainkit.audit import main  # noqa: E402
+
+if __name__ == "__main__":
+    raise SystemExit(main(default_config=Path(__file__).resolve().parents[1] / "domain.json"))
+'''
+
+CI_WORKFLOW = """name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Compile Python
+        run: python -m py_compile domainkit/*.py tools/*.py runtime/*.py
+
+      - name: Validate config, kit and release manifests
+        run: python tools/validate_repo.py
+"""
+
+RELEASE_WORKFLOW = """name: Release Audit
+
+# 发版在本地执行（tools/publish.py），因为构建依赖外部词典源。
+# 本工作流用于发布后审计：下载 GitHub Release 资产并对照 SHA256SUMS 与仓库内 release.json 校验。
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Release version, for example 0.9.0
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Download published assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          TAG="v${VERSION}"
+          gh release view "$TAG" >/dev/null
+          mkdir -p dist
+          gh release download "$TAG" --dir dist
+
+      - name: Verify checksums and manifest
+        env:
+          VERSION: ${{ inputs.version }}
+        run: python tools/audit_release.py --release-dir dist --version "$VERSION"
+"""
 PUBLISH = '''"""Publish a built release to GitHub (tag + release assets).
 
 Reads ``releases/<version>/release.json`` for the asset list so every file in the
@@ -204,10 +304,18 @@ def main() -> int:
     for directory in ("tools", "runtime", "data/releases/domain_dicts", "data/tasks", "manifests", "docs"):
         (out / directory).mkdir(parents=True, exist_ok=True)
 
-    shutil.copytree(KIT_DIR, out / "domainkit", dirs_exist_ok=True)
+    shutil.copytree(
+        KIT_DIR, out / "domainkit", dirs_exist_ok=True,
+        ignore=shutil.ignore_patterns("__pycache__", "*.pyc"),
+    )
     (out / "domain.json").write_text(DOMAIN_TEMPLATE.replace("{short}", short), encoding="utf-8")
     (out / "tools" / "release.py").write_text(RELEASE_WRAPPER, encoding="utf-8")
     (out / "tools" / "publish.py").write_text(PUBLISH, encoding="utf-8")
+    (out / "tools" / "validate_repo.py").write_text(VALIDATE_WRAPPER, encoding="utf-8")
+    (out / "tools" / "audit_release.py").write_text(AUDIT_WRAPPER, encoding="utf-8")
+    (out / ".github" / "workflows").mkdir(parents=True, exist_ok=True)
+    (out / ".github" / "workflows" / "ci.yml").write_text(CI_WORKFLOW, encoding="utf-8")
+    (out / ".github" / "workflows" / "release.yml").write_text(RELEASE_WORKFLOW, encoding="utf-8")
     (out / "runtime" / "loader.py").write_text(LOADER_WRAPPER, encoding="utf-8")
     (out / ".gitignore").write_text(GITIGNORE, encoding="utf-8")
     (out / "README.md").write_text(README.format(name=args.name), encoding="utf-8")

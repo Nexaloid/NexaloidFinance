@@ -7,7 +7,7 @@
   "compat": {
     "core": "0.1.30",
     "plugin_abi": 2,
-    "artifact_format": "ES01"
+    "artifact_format": "nxbmes.v2"
   },
   "dict": {
     "path": "data/releases/domain_dicts/finance.tsv",

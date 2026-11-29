@@ -47,16 +47,24 @@ def main(default_config: Path | None = None) -> int:
         raise SystemExit(f"release.json missing in {dist}")
 
     sums = parse_sums(sums_path)
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    published_files = {entry["path"]: entry.get("sha256", "") for entry in manifest.get("files", [])}
+    if sums != published_files:
+        failures.append("published SHA256SUMS does not match release.json files")
+
     by_name: dict[str, list[Path]] = {}
     for path in dist.rglob("*"):
         if path.is_file():
             by_name.setdefault(path.name, []).append(path)
 
     for relative, expected in sums.items():
-        basename = Path(relative).name
-        candidates = by_name.get(basename, [])
+        direct = dist / relative
+        if direct.is_file():
+            candidates = [direct]
+        else:
+            candidates = by_name.get(Path(relative).name, [])
         if len(candidates) != 1:
-            failures.append(f"{relative}: expected exactly one downloaded asset named {basename}, found {len(candidates)}")
+            failures.append(f"{relative}: expected exactly one downloaded asset named {Path(relative).name}, found {len(candidates)}")
             continue
         actual = sha256(candidates[0])
         if actual != expected:
@@ -64,7 +72,6 @@ def main(default_config: Path | None = None) -> int:
         else:
             checked.append(relative)
 
-    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     if manifest.get("version") != args.version:
         failures.append(f"downloaded manifest version {manifest.get('version')!r} != {args.version!r}")
     if config.get("name") and manifest.get("name") != config["name"]:
@@ -83,6 +90,9 @@ def main(default_config: Path | None = None) -> int:
             published_sha = (manifest.get(section) or {}).get("sha256")
             if tracked_sha != published_sha:
                 failures.append(f"{section}: tracked manifest sha {tracked_sha} != published {published_sha}")
+        tracked_files = {entry["path"]: entry.get("sha256") for entry in tracked_manifest.get("files", [])}
+        if tracked_files != published_files:
+            failures.append("tracked release.json files do not match the published bundle")
     else:
         failures.append(f"tracked manifest missing: {tracked}")
 

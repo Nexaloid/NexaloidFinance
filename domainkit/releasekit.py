@@ -166,7 +166,7 @@ def main(default_config: Path | None = None) -> int:
 
     dict_cfg = config.get("dict", {})
     entity_cfg = config.get("entity", {})
-    compat = config.get("compat", {"core": "0.1.30", "plugin_abi": 2, "artifact_format": "ES01"})
+    compat = config.get("compat", {"core": "0.1.30", "plugin_abi": 2, "artifact_format": "nxbmes.v2"})
     margin = args.margin if args.margin is not None else float(entity_cfg.get("min_margin", 90))
 
     model = (root / entity_cfg["model"]).resolve() if entity_cfg.get("model") else None

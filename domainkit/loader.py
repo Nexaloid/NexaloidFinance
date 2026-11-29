@@ -12,20 +12,40 @@ Usage:
         plugin_path=Path("path/to/nexaloid_plugin_entity_bmes.dll"),
     )
 
-The loader verifies every file listed in ``release.json`` against its SHA256 and
-checks the declared core compatibility before configuring the tokenizer. A
-mismatch raises instead of silently falling back.
+The loader verifies, before configuring the tokenizer:
+
+* the release schema and every file hash listed in ``release.json``;
+* the entity artifact magic (``NXBMES01``) and, when the artifact manifest is
+  available, that its recorded ``artifact_sha256`` matches the artifact;
+* the declared ``compat.artifact_format`` against the artifact manifest;
+* the native core version against ``compat.core`` (``major.minor`` must match
+  and the runtime must not be older). Source builds that report a ``dev``
+  version are exempt because there is no meaningful version to compare.
+
+A mismatch raises instead of silently falling back. A plugin that fails to load
+is reported with the artifact's proposal-gate size and the minimum plugin
+source revision, because artifacts produced after 2026-11-25 need a plugin with
+a dynamic proposal gate; release packages built before that revision reject
+artifacts with more than 256 gate groups with a bare "plugin error".
 """
 
 from __future__ import annotations
 
+import ctypes
 import hashlib
 import json
 import os
+import re
 import sys
 from pathlib import Path
 
 SUPPORTED_SCHEMAS = {"nexaloid.domain.release.v1", "nexaloid.finance.release.v1"}
+ARTIFACT_MAGIC = b"NXBMES01"
+# ``ES01`` is the value used by the 0.9.0 release metadata; it never matched the
+# real artifact format. Accept it for published bundles, but require new
+# releases to declare ``nxbmes.v2``.
+LEGACY_ARTIFACT_FORMATS = {"ES01"}
+PLUGIN_REVISION_HINT = "Nexaloid commit 3c167da (2026-11-25) or newer"
 
 
 def sha256(path: Path) -> str:
@@ -44,21 +64,121 @@ def load_manifest(release_dir: Path, verify: bool = True) -> dict:
         for entry in manifest.get("files", []):
             path = release_dir / entry["path"]
             if not path.is_file():
-                raise FileNotFoundError(f"release file missing: {path}")
+                raise FileNotFoundError(
+                    f"release file missing: {path}. Release bundles do not track binaries; "
+                    "download and extract the GitHub release zip first."
+                )
             actual = sha256(path)
             if actual != entry["sha256"]:
-                raise ValueError(f"release file hash mismatch: {entry['path']} expected {entry['sha256']} got {actual}")
+                raise ValueError(
+                    f"release file hash mismatch: {entry['path']} expected {entry['sha256']} got {actual}"
+                )
     return manifest
+
+
+def _native_library(nexaloid_dir: Path) -> Path:
+    override = os.environ.get("NEXALOID_LIB")
+    if override:
+        return Path(override)
+    if sys.platform == "win32":
+        return nexaloid_dir / "core" / "zig-out" / "bin" / "nexaloid.dll"
+    if sys.platform == "darwin":
+        return nexaloid_dir / "core" / "zig-out" / "lib" / "libnexaloid.dylib"
+    return nexaloid_dir / "core" / "zig-out" / "lib" / "libnexaloid.so"
+
+
+def native_runtime_version(nexaloid_dir: Path) -> str | None:
+    """Return the native ``nx_runtime_version()`` string, or None if unavailable."""
+    library = _native_library(nexaloid_dir)
+    if not library.is_file():
+        return None
+    try:
+        native = ctypes.CDLL(str(library))
+        native.nx_runtime_version.restype = ctypes.c_char_p
+        return native.nx_runtime_version().decode("utf-8")
+    except (OSError, AttributeError):
+        return None
+
+
+def _parse_version(text: str) -> tuple[int, int, int] | None:
+    match = re.match(r"^(\d+)\.(\d+)\.(\d+)", text.strip())
+    if not match:
+        return None
+    return (int(match.group(1)), int(match.group(2)), int(match.group(3)))
+
+
+def check_core_compat(manifest: dict, nexaloid_dir: Path) -> None:
+    """Raise when the native core is older or from another major.minor line."""
+    required_text = (manifest.get("compat") or {}).get("core")
+    if not required_text:
+        return
+    actual_text = native_runtime_version(nexaloid_dir)
+    if not actual_text:
+        return
+    required = _parse_version(required_text)
+    actual = _parse_version(actual_text)
+    if required is None or actual is None:
+        return
+    if "dev" in actual_text:
+        return
+    if actual[:2] != required[:2] or actual < required:
+        raise RuntimeError(
+            f"release requires core {required_text}, native runtime is {actual_text}"
+        )
+
+
+def _artifact_manifest(release_dir: Path, manifest: dict) -> dict:
+    relative = (manifest.get("entity") or {}).get("manifest")
+    if not relative:
+        return {}
+    path = release_dir / relative
+    if not path.is_file():
+        return {}
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def check_artifact(release_dir: Path, manifest: dict, artifact: Path) -> None:
+    """Verify the artifact magic, its manifest hash, and the declared format."""
+    with artifact.open("rb") as handle:
+        magic = handle.read(len(ARTIFACT_MAGIC))
+    if magic != ARTIFACT_MAGIC:
+        raise ValueError(f"unsupported entity artifact magic {magic!r} in {artifact.name}")
+
+    artifact_manifest = _artifact_manifest(release_dir, manifest)
+    recorded = artifact_manifest.get("artifact_sha256")
+    if recorded:
+        actual_sha = sha256(artifact)
+        if recorded != actual_sha:
+            raise ValueError(
+                f"artifact manifest does not describe {artifact.name}: expected {recorded} got {actual_sha}"
+            )
+
+    declared = (manifest.get("compat") or {}).get("artifact_format")
+    actual = artifact_manifest.get("artifact_format")
+    if declared and actual and declared != actual and declared not in LEGACY_ARTIFACT_FORMATS:
+        raise ValueError(f"release declares artifact format {declared!r}; artifact is {actual!r}")
+
+
+def _plugin_failure_hint(release_dir: Path, manifest: dict) -> str:
+    artifact_manifest = _artifact_manifest(release_dir, manifest)
+    gate = artifact_manifest.get("proposal_gate") or {}
+    gate_parts = [
+        f"{key}={gate[key]}"
+        for key in ("capacity", "pair_count", "triple_count")
+        if key in gate
+    ]
+    gate_text = f" (proposal gate: {', '.join(gate_parts)})" if gate_parts else ""
+    return (
+        f"entity plugin failed to load{gate_text}. This artifact needs a plugin built from "
+        f"{PLUGIN_REVISION_HINT}; older packages reject artifacts whose proposal gate has "
+        "more than 256 groups with a bare 'plugin error'."
+    )
 
 
 def _import_nexaloid(nexaloid_dir: Path):
     sys.path.insert(0, str(nexaloid_dir / "bindings" / "python" / "src"))
-    if sys.platform == "win32":
-        os.environ.setdefault("NEXALOID_LIB", str(nexaloid_dir / "core" / "zig-out" / "bin" / "nexaloid.dll"))
-    elif sys.platform == "darwin":
-        os.environ.setdefault("NEXALOID_LIB", str(nexaloid_dir / "core" / "zig-out" / "lib" / "libnexaloid.dylib"))
-    else:
-        os.environ.setdefault("NEXALOID_LIB", str(nexaloid_dir / "core" / "zig-out" / "lib" / "libnexaloid.so"))
+    library = _native_library(nexaloid_dir)
+    os.environ.setdefault("NEXALOID_LIB", str(library))
     from nexaloid import Tokenizer  # noqa: PLC0415
 
     return Tokenizer
@@ -66,13 +186,19 @@ def _import_nexaloid(nexaloid_dir: Path):
 
 def load_release_tokenizer(release_dir: Path, nexaloid_dir: Path, plugin_path: Path, base_dict: Path | None = None):
     manifest = load_manifest(release_dir)
+    artifact = release_dir / manifest["entity"]["path"]
+    check_artifact(release_dir, manifest, artifact)
+    check_core_compat(manifest, nexaloid_dir)
     tokenizer_class = _import_nexaloid(nexaloid_dir)
     base = base_dict or (nexaloid_dir / "data" / "dict" / "nexaloid.tsv")
     tokenizer = tokenizer_class(dict_path=base)
     tokenizer.load_userdict(release_dir / manifest["dict"]["path"])
-    artifact = release_dir / manifest["entity"]["path"]
-    tokenizer.load_plugin(
-        str(plugin_path),
-        json.dumps({"artifact": str(artifact), "min_margin": manifest["entity"]["min_margin"]}),
-    )
+    try:
+        tokenizer.load_plugin(
+            str(plugin_path),
+            json.dumps({"artifact": str(artifact), "min_margin": manifest["entity"]["min_margin"]}),
+        )
+    except Exception as error:  # noqa: BLE001 - re-raised with the release context
+        tokenizer.close()
+        raise RuntimeError(f"{_plugin_failure_hint(release_dir, manifest)} Original error: {error}") from error
     return tokenizer, manifest

@@ -16,7 +16,10 @@ import sys
 from pathlib import Path
 
 SUPPORTED_SCHEMAS = {"nexaloid.domain.release.v1", "nexaloid.finance.release.v1"}
+SUPPORTED_ARTIFACT_FORMATS = {"nxbmes.v2"}
+LEGACY_ARTIFACT_FORMATS = {"ES01"}
 SHA_RE = re.compile(r"^[0-9a-f]{64}$")
+VERSION_RE = re.compile(r"^\d+\.\d+\.\d+$")
 
 
 def read_json(path: Path) -> dict:
@@ -40,6 +43,16 @@ def validate(root: Path, config: dict) -> tuple[list[str], list[str]]:
     failures: list[str] = []
     warnings: list[str] = []
     name = config.get("name", "")
+    compat = config.get("compat") or {}
+    if not VERSION_RE.match(str(compat.get("core", ""))):
+        failures.append("config.compat.core must be a semantic version")
+    if compat.get("plugin_abi") != 2:
+        failures.append("config.compat.plugin_abi must be 2")
+    if compat.get("artifact_format") not in SUPPORTED_ARTIFACT_FORMATS:
+        failures.append(
+            f"config.compat.artifact_format {compat.get('artifact_format')!r} is not supported "
+            f"(expected one of {sorted(SUPPORTED_ARTIFACT_FORMATS)})"
+        )
 
     kit_version_path = root / "domainkit" / "VERSION"
     init_path = root / "domainkit" / "__init__.py"
@@ -84,6 +97,14 @@ def validate(root: Path, config: dict) -> tuple[list[str], list[str]]:
             failures.append(f"{label}: version {manifest.get('version')!r} does not match directory")
         if not isinstance(manifest.get("compat"), dict) or not manifest["compat"].get("core"):
             failures.append(f"{label}: compat.core missing")
+        else:
+            manifest_format = manifest["compat"].get("artifact_format")
+            if manifest_format in LEGACY_ARTIFACT_FORMATS:
+                warnings.append(
+                    f"{label}: legacy artifact_format {manifest_format!r}; releases after 0.9.0 must use nxbmes.v2"
+                )
+            elif manifest_format not in SUPPORTED_ARTIFACT_FORMATS:
+                failures.append(f"{label}: unsupported artifact_format {manifest_format!r}")
         files = manifest.get("files") or []
         if not files:
             failures.append(f"{label}: files list is empty")
