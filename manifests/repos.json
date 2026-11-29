@@ -1,0 +1,19 @@
+{
+  "schema": "nexaloid.finance.repos.v1",
+  "created": "2026-11-29",
+  "migrated_from": {
+    "NexaloidData": {"commit": "2707c67", "branch": "main"},
+    "NexaloidBMES": {"commit": "3d8fc3c", "branch": "main"},
+    "Nexaloid": {"commit": "3c167da", "branch": "main"}
+  },
+  "depends_on": {
+    "Nexaloid": {"role": "tokenizer core and python bindings", "env": "NEXALOID_CORE_DIR"},
+    "NexaloidData": {"role": "THUOCL/Sogou sources and base dictionary"},
+    "NexaloidBMES": {"role": "generic trainer/exporter/evaluator tools", "env": "NEXALOID_BMES_DIR"}
+  },
+  "release_matrix": {
+    "finance_dict": {"terms": 2494, "sha256": "d187c9158081880c3d5de95e868022ddcb02411b1353cab9ad001144864bbff2"},
+    "entity_model": {"version": "v9", "sha256": "105ab5878495e4c167463deedf66768713fdc711e2d3ab2b8a311689fd038784"},
+    "entity_artifact": {"sha256": "9afa32c9d2bbc09863834b5a65849f1657e8ab447a9c0a51400c5656908b2773", "features": 823595, "gate_groups": 2227, "min_margin": 90}
+  }
+}

@@ -1,0 +1,4884 @@
+word	pools	occurrences	documents	pmi	split	in_base_dict	has_finance_anchor	priority	decision	note
+财联社	compound	661	644	8.121	财|联社		0	1		
+公告称	rejected	330	330			0	0	1		
+日内	rejected	180	180			0	0	1		
+数据显示	compound+rejected	161	161	7.629	数据|显示	0	0	1		
+同比增长	compound	399	143	7.061	同比|增长		0	1		
+美联储主席	compound	205	104	8.391	美联储|主席		0	1		
+主席沃什	compound	187	95	9.151	主席|沃什		0	1		
+新闻发布会	compound	141	92	9.187	新闻|发布会		0	1		
+总股本	compound+rejected	91	91	9.933	总|股本	0	1	1		
+亿欧元	rejected	86	86			0	0	1		
+央视新闻	compound	87	84	9.224	央视|新闻		0	1		
+市场消息	compound	142	72	7.135	市场|消息		0	1		
+扩大至	compound+rejected	71	71	6.676	扩大|至	0	0	1		
+科创	compound	117	65	8.515	科|创		0	1		
+国新办新闻	compound	82	60	9.139	国新办|新闻		0	1		
+涨超	compound	159	57	6.318	涨|超		1	1		
+现报	compound	121	54	8.619	现|报		1	1		
+回购股份	compound+rejected	53	53	6.366	回购|股份	0	1	1		
+上年同期	rejected	53	53			0	0	1		
+中证	rejected	50	50			0	1	1		
+市场预期	compound+rejected	49	49	5.712	市场|预期	0	0	1		
+法定代表人	compound+rejected	49	49	5.751	法定代表|人	0	0	1		
+国金	rejected	47	47			0	0	1		
+阿斯麦	compound	119	47	10.7	阿斯|麦		0	1		
+同比下降	compound	117	46	6.686	同比|下降		0	1		
+算力	compound	132	46	9.767	算|力		0	1		
+创板	compound	70	45	8.755	创|板		0	1		
+合伙企业	compound+rejected	43	43	8.381	合伙|企业	0	0	1		
+至美元	compound	87	42	5.47	至|美元		0	1		
+沪深	compound+rejected	40	40	10.755	沪|深	0	1	1		
+战略合作	compound+rejected	40	40	7.795	战略|合作	0	0	1		
+新材	compound+rejected	40	40	7.894	新|材	0	0	1		
+未披露	rejected	39	39			0	0	1		
+总统特朗普	compound	57	37	8.417	总统|特朗普		0	1		
+报美元	compound	79	37	6.581	报|美元		0	1		
+信息显示	compound	49	36	7.211	信息|显示		0	1		
+全资子公司	compound	70	36	9.775	全资|子公司		0	1		
+美国总统	compound	59	36	6.698	美国|总统		0	1		
+跟涨	compound	43	36	7.533	跟|涨		0	1		
+持股比例	compound+rejected	35	35	9.212	持股|比例	0	0	1		
+早盘	compound+rejected	35	35	9.017	早|盘	0	0	1		
+上调至	compound	69	34	6.931	上调|至		0	1		
+有限公司成立	compound	63	34	7.994	有限公司|成立		0	1		
+美元盎司	compound	74	34	8.712	美元|盎司		0	1		
+占比	compound	44	33	7.917	占|比		0	1		
+天眼查	compound	60	33	11.486	天眼|查		0	1		
+控股子公司	compound+rejected	33	33	8.335	控股|子公司	0	0	1		
+法定代表人为	compound	46	33	11.696	法定代表|人为		0	1		
+净买入	compound	72	32	9.578	净|买入		0	1		
+副行长邹	compound	49	32	11.782	副行长|邹		0	1		
+指数上涨	compound+rejected	32	32	5.344	指数|上涨	0	0	1		
+有限合伙	compound+rejected	32	32	10.855	有限|合伙	0	0	1		
+表示公司	compound	51	32	3.198	表示|公司		0	1		
+邹澜	compound+unknown	51	32	11.762	邹|澜		0	1		
+上市公司股东	compound	31	31	8.649	上市公司|股东		1	1		
+募集资金	compound+rejected	31	31	9.263	募集|资金	0	1	1		
+归属于上市公司	compound	33	31	10.599	归属于|上市公司		1	1		
+营收	compound	64	31	9.767	营|收		1	1		
+异常波动	compound	63	31	10.504	异常|波动		0	1		
+查显示	compound	57	31	8.588	查|显示		0	1		
+美联储威廉姆斯	compound	64	31	8.238	美联储|威廉姆斯		0	1		
+净利润同比	compound	61	30	5.887	净利润|同比		1	1		
+大模型	compound	73	30	8.084	大|模型		0	1		
+实际控制人	rejected	30	30			0	0	1		
+控制人	compound+rejected	30	30	8.459	控制|人	0	0	1		
+公司股份	compound	54	29	3.807	公司|股份		1	1		
+三大	compound	55	29	8.219	三|大		0	1		
+摩根大通	compound+rejected	29	29	11.902	摩根|大通	0	0	1		
+新闻发言人	compound	44	29	8.196	新闻|发言人		0	1		
+海证	rejected	29	29			0	0	1		
+鑫科技	compound	117	29	7.772	鑫|科技		0	1		
+主力合约	compound	70	28	11.067	主力|合约		0	1		
+公司目前	compound+rejected	28	28	3.755	公司|目前	0	0	1		
+南向资金	compound	54	28	9.568	南向|资金		0	1		
+科技有限公司	compound	51	28	5.941	科技|有限公司		0	1		
+高开	compound+rejected	28	28	7.715	高|开	0	0	1		
+互动平台	compound	46	27	9.824	互动|平台		0	1		
+对公司	rejected	27	27			0	0	1		
+集中竞价	compound	36	27	11.407	集中|竞价		0	1		
+中央司令部	compound	54	26	10.867	中央|司令部		0	1		
+值累计	compound	44	26	8.747	值|累计		0	1		
+偏离值	compound	48	26	10.656	偏离|值		0	1		
+公司正	compound	35	26	3.657	公司|正		0	1		
+占总	compound	53	26	8.245	占|总		0	1		
+科技公告	compound	53	26	4.784	科技|公告		0	1		
+股价下跌	compound+rejected	25	25	7.414	股价|下跌	0	1	1		
+股份公告	compound	46	25	4.955	股份|公告		1	1		
+产业发展	compound+rejected	25	25	6.671	产业|发展	0	0	1		
+合作协议	compound+rejected	25	25	7.279	合作|协议	0	0	1		
+社交媒体	compound	52	25	10.75	社交|媒体		0	1		
+自有资金	compound+rejected	25	25	9.284	自有|资金	0	0	1		
+资金净	compound	50	25	7.935	资金|净		0	1		
+长鑫	compound	121	25	9.372	长|鑫		0	1		
+股价上涨	compound+rejected	24	24	5.821	股价|上涨	0	1	1		
+买入额	compound	47	24	10.459	买入|额		0	1		
+公告预计	compound	62	24	5.223	公告|预计		0	1		
+历史新高	compound+rejected	24	24	10.572	历史|新高	0	0	1		
+增长财	compound	24	24	3.127	增长|财		0	1		
+大涨	compound	48	24	5.107	大|涨		0	1		
+审议通过	compound	29	24	8.594	审议|通过		0	1		
+平台表示	compound	42	24	6.169	平台|表示		0	1		
+涨现	compound	52	24	6.206	涨|现		0	1		
+目标股	rejected	24	24			0	0	1		
+革命卫队	compound	61	24	11.617	革命|卫队		0	1		
+总市值	compound+rejected	23	23	8.934	总|市值	0	1	1		
+沪深两市	rejected	23	23			0	1	1		
+营业收入	compound	36	23	10.43	营业|收入		1	1		
+公司拟	compound	34	23	4.148	公司|拟		0	1		
+公告公司	compound	46	23	3.315	公告|公司		0	1		
+公告披露	compound	25	23	5.519	公告|披露		0	1		
+共同持股	compound	23	23	8.37	共同|持股		0	1		
+只个股	rejected	23	23			0	0	1		
+同比减少	compound+rejected	23	23	5.49	同比|减少	0	0	1		
+截至目前	compound	35	23	6.744	截至|目前		0	1		
+美元上调	compound	46	23	7.148	美元|上调		0	1		
+额达	compound	46	23	9.096	额|达		0	1		
+占公司	compound	27	22	4.25	占|公司		0	1		
+收窄	compound	39	22	9.833	收|窄		0	1		
+连续主力	compound	44	22	8.726	连续|主力		0	1		
+高质量发展	compound	25	22	8.831	高质量|发展		0	1		
+提醒投资者	compound	21	21	9.671	提醒|投资者		1	1		
+研报	compound	33	21	8.182	研|报		1	1		
+下调至	compound	40	21	7.254	下调|至		0	1		
+二级市场	compound+rejected	21	21	8.114	二级|市场	0	0	1		
+佰维	compound+unknown	37	21	11.657	佰|维		0	1		
+创新药	compound	60	21	9.581	创新|药		0	1		
+环比下降	compound	38	21	7.581	环比|下降		0	1		
+维存储	compound	37	21	10.294	维|存储		0	1		
+表示美国	compound	29	21	3.294	表示|美国		0	1		
+金额为	rejected	21	21			0	0	1		
+国内生产总值	compound+rejected	20	20	10.572	国内|生产总值	0	1	1		
+指数期货	compound	63	20	7.662	指数|期货		1	1		
+上涨至	compound	41	20	4.78	上涨|至		0	1		
+人民币兑美元	rejected	20	20			0	0	1		
+人民币经营范围	compound	20	20	8.431	人民币|经营范围		0	1		
+企业管理	compound+rejected	20	20	6.193	企业|管理	0	0	1		
+企查查	compound	58	20	10.995	企|查查		0	1		
+低于预期	compound+rejected	20	20	7.855	低于|预期	0	0	1		
+公司总	compound	25	20	4.077	公司|总		0	1		
+密切关注	compound+rejected	20	20	10.797	密切|关注	0	0	1		
+成立法定代表	compound	35	20	9.532	成立|法定代表		0	1		
+查查显示	compound	39	20	8.291	查查|显示		0	1		
+涨近	compound	37	20	5.853	涨|近		0	1		
+端侧	compound	49	20	10.952	端|侧		0	1		
+美股盘	compound	39	20	8.733	美股|盘		0	1		
+跌现	compound	48	20	7.204	跌|现		0	1		
+上证报	compound	19	19	8.601	上证|报		1	1		
+业绩增长	compound+rejected	19	19	4.249	业绩|增长	0	1	1		
+业绩预告	compound	29	19	9.056	业绩|预告		1	1		
+资产投资	rejected	19	19			0	1	1		
+逆回购	compound	55	19	9.2	逆|回购		1	1		
+全资持股	compound	19	19	7.981	全资|持股		0	1		
+国网	compound+rejected	19	19	7.304	国|网	0	0	1		
+实际控制	compound	31	19	9.877	实际|控制		0	1		
+截至公告	compound	19	19	4.706	截至|公告		0	1		
+消息面上	compound+rejected	19	19	9.273	消息|面上	0	0	1		
+环比增长	compound	25	19	5.582	环比|增长		0	1		
+管理有限公司	compound+rejected	19	19	6.171	管理|有限公司	0	0	1		
+美国中央	compound	30	19	6.092	美国|中央		0	1		
+净利润预计	compound	32	18	5.436	净利润|预计		1	1		
+查查股权	compound	18	18	8.907	查查|股权		1	1		
+经常性损益	compound	21	18	13.135	经常性|损益		1	1		
+美国国债	compound+rejected	18	18	5.996	美国|国债	0	1	1		
+股东信息	compound	18	18	6.883	股东|信息		1	1		
+股权穿透	compound	18	18	10.595	股权|穿透		1	1		
+跌幅扩大	compound	38	18	8.279	跌幅|扩大		1	1		
+限售股	rejected	18	18			0	1	1		
+加拿大央行	compound	36	18	9.054	加拿大|央行		0	1		
+央行行长	compound	35	18	9.097	央行|行长		0	1		
+指数涨	compound	42	18	4.788	指数|涨		0	1		
+收涨	compound	63	18	6.181	收|涨		0	1		
+监管机构	compound+rejected	18	18	8.216	监管|机构	0	0	1		
+穿透显示	compound	18	18	8.863	穿透|显示		0	1		
+袭击了	compound	30	18	5.807	袭击|了		0	1		
+谷歌	compound	42	18	12.168	谷|歌		0	1		
+创业板指	compound	32	17	11.1	创业板|指		1	1		
+大通证券	compound+rejected	17	17	8.646	大通|证券	0	1	1		
+指数涨幅	compound+rejected	17	17	5.766	指数|涨幅	0	1	1		
+金融统计	rejected	17	17			0	1	1		
+一致行动	compound	37	17	10.229	一致|行动		0	1		
+举行例行	compound	31	17	10.122	举行|例行		0	1		
+企业有限	compound	28	17	8.518	企业|有限		0	1		
+例行新闻	compound	31	17	8.879	例行|新闻		0	1		
+净销售	rejected	17	17			0	0	1		
+凤莲	compound+unknown	19	17	12.951	凤|莲		0	1		
+发言人朱	compound	19	17	9.835	发言人|朱		0	1		
+提振	compound	26	17	12.028	提|振		0	1		
+新公司	compound	34	17	3.293	新|公司		0	1		
+显示截至	compound	24	17	5.523	显示|截至		0	1		
+朱凤	compound	19	17	11.806	朱|凤		0	1		
+正式发布	compound+rejected	17	17	6.419	正式|发布	0	0	1		
+涨报	compound	45	17	5.022	涨|报		0	1		
+生产经营	compound	21	17	8.662	生产|经营		0	1		
+经营范围包含	compound	25	17	11.454	经营范围|包含		0	1		
+经营范围含	compound	17	17	9.438	经营范围|含		0	1		
+统计司	compound	26	17	10.98	统计|司		0	1		
+贝莱德	compound	47	17	11.572	贝|莱德		0	1		
+高管	compound	35	17	8.5	高|管		0	1		
+公司净利润	compound	16	16	2.959	公司|净利润		1	1		
+国债收益率	compound	31	16	10.417	国债|收益率		1	1		
+增持	compound	43	16	9.632	增|持		1	1		
+投资增长	compound+rejected	16	16	3.707	投资|增长	0	1	1		
+股票交易异常	compound	25	16	10.537	股票交易|异常		1	1		
+人工智能服务	compound	37	16	6.752	人工智能|服务		0	1		
+关联交易	compound+rejected	16	16	8.539	关联|交易	0	0	1		
+副局长毛	compound	22	16	11.884	副局长|毛		0	1		
+司司长	compound	24	16	11.864	司|司长		0	1		
+地产市场	rejected	16	16			0	0	1		
+持有公司	compound	20	16	4.667	持有|公司		0	1		
+据此计算	compound	16	16	11.415	据此|计算		0	1		
+智能体	compound	48	16	9.173	智能|体		0	1		
+概念震荡	compound	44	16	10.136	概念|震荡		0	1		
+毛盛	compound	26	16	10.975	毛|盛		0	1		
+海上封锁	compound	22	16	10.969	海上|封锁		0	1		
+生成式人工智能	compound	37	16	9.458	生成式|人工智能		0	1		
+盛勇	compound	26	16	11.058	盛|勇		0	1		
+经营正常	compound	23	16	9.518	经营|正常		0	1		
+英伟达	compound	38	16	11.385	英|伟达		0	1		
+行动人	compound	35	16	8.09	行动|人		0	1		
+表示目前	compound	23	16	4.585	表示|目前		0	1		
+规模以上	compound	35	16	8.074	规模|以上		0	1		
+债券发行	compound+rejected	15	15	8.255	债券|发行	0	1	1		
+投资者注意	compound	15	15	9.025	投资者|注意		1	1		
+涨幅居前	rejected	15	15			0	1	1		
+融资规模	compound+rejected	15	15	6.537	融资|规模	0	1	1		
+计算净利润	compound	15	15	7.599	计算|净利润		1	1		
+通胀数据	compound	26	15	6.02	通胀|数据		1	1		
+金融企业	compound+rejected	15	15	5.79	金融|企业	0	1	1		
+不低于	rejected	15	15			0	0	1		
+伊朗革命	compound	30	15	7.01	伊朗|革命		0	1		
+公募	compound+rejected	15	15	11.486	公|募	0	0	1		
+冠华	rejected	15	15			0	0	1		
+古尔斯比	compound	33	15	9.965	古尔斯|比		0	1		
+实控	compound	19	15	10.652	实|控		0	1		
+小财注	compound	15	15	13.347	小财|注		0	1		
+成立新	compound	30	15	6.126	成立|新		0	1		
+报告期内	compound	16	15	10.359	报告|期内		0	1		
+昭衍	compound+unknown	28	15	12.787	昭|衍		0	1		
+景气周期	compound+rejected	15	15	9.914	景气|周期	0	0	1		
+注公司	compound	15	15	6.662	注|公司		0	1		
+海力士涨	compound	23	15	5.535	海力士|涨		0	1		
+知情人士	compound	25	15	11.524	知情|人士		0	1		
+累计达	compound	24	15	6.426	累计|达		0	1		
+衍新药	compound	28	15	12.425	衍|新药		0	1		
+超财	compound	15	15	3.068	超|财		0	1		
+这家公司	compound	34	15	6.024	这家|公司		0	1		
+进行了	compound	17	15	5.39	进行|了		0	1		
+连板	compound	44	15	9.999	连|板		0	1		
+集成至	compound	29	15	7.482	集成|至		0	1		
+公司控股股东	compound	21	14	5.02	公司|控股股东		1	1		
+华泰证券	compound+rejected	14	14	9.366	华泰|证券	0	1	1		
+平均收益	rejected	14	14			0	1	1		
+平均收益率	compound+rejected	14	14	10.11	平均|收益率	0	1	1		
+曦股份	compound	23	14	8.466	曦|股份		1	1		
+母净利润	compound	21	14	9.55	母|净利润		1	1		
+他说	compound	16	14	7.359	他|说		0	1		
+价格上限	compound+rejected	14	14	8.744	价格|上限	0	0	1		
+伊朗南部	compound	21	14	6.666	伊朗|南部		0	1		
+伊朗发动	compound	32	14	7.127	伊朗|发动		0	1		
+作为能力	compound	26	14	8.931	作为|能力		0	1		
+全市场	compound	23	14	6.144	全|市场		0	1		
+具身	compound	30	14	12.262	具|身		0	1		
+员工持股	compound	16	14	9.025	员工|持股		0	1		
+员工持股计划	rejected	14	14			0	0	1		
+商品和服务	rejected	14	14			0	0	1		
+因素影响	compound	18	14	7.581	因素|影响		0	1		
+大幅增长	compound+rejected	14	14	5.363	大幅|增长	0	0	1		
+归属于母公司	compound	18	14	11.55	归属于|母公司		0	1		
+归母	compound	21	14	13.202	归|母		0	1		
+扣除非经常性	compound	14	14	13.202	扣除非|经常性		0	1		
+晶圆	compound	16	14	12.567	晶|圆		0	1		
+消费支出	rejected	14	14			0	0	1		
+研究中心	compound+rejected	14	14	7.745	研究|中心	0	0	1		
+网信	compound	22	14	9.258	网|信		0	1		
+能力集成	compound	26	14	10.021	能力|集成		0	1		
+自主研发	compound	17	14	9.546	自主|研发		0	1		
+苹果智能	compound	29	14	7.688	苹果|智能		0	1		
+集团有限公司	compound	19	14	5.688	集团|有限公司		0	1		
+预计环比	compound	18	14	5.574	预计|环比		0	1		
+业绩变动	compound	13	13	7.551	业绩|变动		1	1		
+人民币贷款	compound+rejected	13	13	6.917	人民币|贷款	0	1	1		
+力需求	compound	14	13	5.973	力|需求		1	1		
+基金管理	compound+rejected	13	13	4.978	基金|管理	0	1	1		
+收盘价格跌幅	compound	13	13	9.415	收盘价格|跌幅		1	1		
+涨幅偏离	compound	19	13	9.022	涨幅|偏离		1	1		
+深证成指	rejected	13	13			0	1	1		
+综合股价指数	rejected	13	13			0	1	1		
+跌幅偏离	compound	29	13	9.518	跌幅|偏离		1	1		
+非金融企业	rejected	13	13			0	1	1		
+两市	compound	29	13	9.939	两|市		0	1		
+主要系	compound	13	13	9.318	主要|系		0	1		
+伊斯兰革命	compound	24	13	11.502	伊斯兰|革命		0	1		
+公司产品	compound	15	13	2.725	公司|产品		0	1		
+加息预期	compound+rejected	13	13	7.471	加息|预期	0	0	1		
+半导体设备	compound	27	13	8.295	半导体|设备		0	1		
+多地	compound	23	13	7.494	多|地		0	1		
+实际增长	compound+rejected	15	13	5.479	实际|增长	0	0	1		
+对市场	rejected	13	13			0	0	1		
+属异常	compound	13	13	10.998	属|异常		0	1		
+工商变更	compound	21	13	10.785	工商|变更		0	1		
+恒生科技	compound	26	13	8.214	恒生|科技		0	1		
+持续推进	compound	17	13	6.102	持续|推进		0	1		
+控人	compound	16	13	8.423	控|人		0	1		
+标普	compound+unknown	20	13	10.173	标|普		0	1		
+此前预期	compound	23	13	6.883	此前|预期		0	1		
+母公司所有者	compound	17	13	13.135	母公司|所有者		0	1		
+盘后	rejected	13	13			0	0	1		
+科技指数	compound	26	13	4.399	科技|指数		0	1		
+美伊	compound	25	13	8.29	美|伊		0	1		
+美元桶	compound	27	13	8.513	美元|桶		0	1		
+美联储古尔斯	compound	26	13	8.434	美联储|古尔斯		0	1		
+谅解备忘录	compound	16	13	13.425	谅解|备忘录		0	1		
+通过集中	compound	17	13	8.122	通过|集中		0	1		
+预增	compound	36	13	9.663	预|增		0	1		
+人民币存款	compound+rejected	12	12	7.649	人民币|存款	0	1	1		
+以上股东	compound	36	12	8.207	以上|股东		1	1		
+价格涨幅	rejected	12	12			0	1	1		
+公司回购	compound+rejected	12	12	2.582	公司|回购	0	1	1		
+公司注册资本	compound	20	12	4.801	公司|注册资本		1	1		
+减持计划	compound	18	12	6.563	减持|计划		1	1		
+加权平均利率	compound+rejected	12	12	12.894	加权|平均利率	0	1	1		
+天风证券	rejected	12	12			0	1	1		
+存款准备金	compound+rejected	12	12	11.25	存款|准备金	0	1	1		
+投资管理	compound+rejected	12	12	4.955	投资|管理	0	1	1		
+收盘价格涨幅	compound	12	12	9.413	收盘价格|涨幅		1	1		
+本基金	compound+rejected	12	12	7.746	本|基金	0	1	1		
+涨幅扩大	compound	25	12	7.789	涨幅|扩大		1	1		
+熊猫债券	compound+rejected	12	12	10.84	熊猫|债券	0	1	1		
+目标股价	compound	24	12	7.355	目标|股价		1	1		
+美国存托凭证	rejected	12	12			0	1	1		
+股权激励	compound+rejected	12	12	9.536	股权|激励	0	1	1		
+部分股份	rejected	12	12			0	1	1		
+重大资产	compound	12	12	8.067	重大|资产		1	1		
+金融统计数据	compound	17	12	10.141	金融|统计数据		1	1		
+上投	rejected	12	12			0	0	1		
+上期所	rejected	12	12			0	0	1		
+下一步	compound	13	12	10.265	下|一步		0	1		
+举行新闻	compound	23	12	6.875	举行|新闻		0	1		
+伊朗伊斯兰	compound	22	12	7.84	伊朗|伊斯兰		0	1		
+侧生成式	compound	21	12	10.856	侧|生成式		0	1		
+光科技	compound	21	12	5.79	光|科技		0	1		
+公司发布	compound	18	12	2.73	公司|发布		0	1		
+冲高	compound+rejected	12	12	8.955	冲|高	0	0	1		
+净卖出	compound+rejected	12	12	9.628	净|卖出	0	0	1		
+发布数据	compound	18	12	4.775	发布|数据		0	1		
+发生工商	compound	20	12	9.68	发生|工商		0	1		
+可支配收入	rejected	12	12			0	0	1		
+同比上涨	compound+rejected	12	12	3.097	同比|上涨	0	0	1		
+国际社会	compound+rejected	12	12	7.476	国际|社会	0	0	1		
+基本持平	compound+rejected	12	12	10.507	基本|持平	0	0	1		
+夜盘	compound	31	12	10.017	夜|盘		0	1		
+大宗交易	compound+rejected	12	12	7.7	大宗|交易	0	0	1		
+大幅提升	compound+rejected	12	12	7.302	大幅|提升	0	0	1		
+平稳运行	compound+rejected	12	12	9.6	平稳|运行	0	0	1		
+手机端	compound	21	12	9.422	手机|端		0	1		
+打击行动	compound	19	12	7.588	打击|行动		0	1		
+持续提升	compound+rejected	12	12	5.147	持续|提升	0	0	1		
+持股以上	compound	36	12	8.5	持股|以上		0	1		
+持股计划	compound	14	12	5.856	持股|计划		0	1		
+提质	compound	16	12	10.926	提|质		0	1		
+服务备案	compound	17	12	7.821	服务|备案		0	1		
+沃什我	compound	24	12	6.582	沃什|我		0	1		
+沃什表示	compound	20	12	4.514	沃什|表示		0	1		
+沐曦	compound	21	12	12.894	沐|曦		0	1		
+特定对象	compound	27	12	12.18	特定|对象		0	1		
+环比上涨	compound	36	12	7.2	环比|上涨		0	1		
+竞价方式	compound	16	12	10.124	竞价|方式		0	1		
+管理公司	rejected	12	12			0	0	1		
+美元下调	compound	24	12	7.32	美元|下调		0	1		
+美元指数	compound+rejected	12	12	3.727	美元|指数	0	0	1		
+自主创新	compound+rejected	12	12	7.906	自主|创新	0	0	1		
+至苹果	compound	19	12	5.312	至|苹果		0	1		
+莲表示	compound	12	12	7.454	莲|表示		0	1		
+记者问	compound	21	12	8.739	记者|问		0	1		
+超预期	compound	21	12	4.847	超|预期		0	1		
+还表示	compound	12	12	4.947	还|表示		0	1		
+适用于	rejected	12	12			0	0	1		
+重大事项	compound	22	12	9.437	重大|事项		0	1		
+首次公开	compound+rejected	12	12	8.995	首次|公开	0	0	1		
+临时停牌	rejected	11	11			0	1	1		
+人民币汇率	compound+rejected	11	11	9.087	人民币|汇率	0	1	1		
+利率不变	compound+rejected	11	11	8.987	利率|不变	0	1	1		
+募资	compound+unknown	21	11	11.003	募|资		1	1		
+发行股份	compound	21	11	5.75	发行|股份		1	1		
+回购价格	compound+rejected	11	11	5.314	回购|价格	0	1	1		
+回购操作	compound	26	11	7.704	回购|操作		1	1		
+国海证券	rejected	11	11			0	1	1		
+小麦期货	compound+rejected	11	11	8.627	小麦|期货	0	1	1		
+期货连续	compound	33	11	7.38	期货|连续		1	1		
+涨停财	compound	11	11	4.314	涨停|财		1	1		
+维持利率不变	rejected	11	11			0	1	1		
+股价跌幅	compound	21	11	6.937	股价|跌幅		1	1		
+高通胀	compound+rejected	11	11	5.009	高|通胀	0	1	1		
+伊朗副外长	compound	22	11	8.081	伊朗|副外长		0	1		
+伊朗方面	compound	17	11	5.124	伊朗|方面		0	1		
+光启	compound	17	11	10.724	光|启		0	1		
+公开市场操作	compound+rejected	11	11	10.884	公开市场|操作	0	0	1		
+共同出资	compound+rejected	11	11	9.235	共同|出资	0	0	1		
+十五五	compound	17	11	12.894	十五|五		0	1		
+华海	compound+rejected	11	11	7.905	华|海	0	0	1		
+变动主要	compound	11	11	7.662	变动|主要		0	1		
+可再生能源	rejected	11	11			0	0	1		
+国通	rejected	11	11			0	0	1		
+实施完毕	compound	14	11	9.743	实施|完毕		0	1		
+报告显示	compound	14	11	5.605	报告|显示		0	1		
+持续走高	compound+rejected	11	11	6.658	持续|走高	0	0	1		
+指数下跌	compound+rejected	11	11	5.53	指数|下跌	0	0	1		
+指跌	compound	30	11	7.7	指|跌		0	1		
+提供了	compound	11	11	4.945	提供|了		0	1		
+收跌	compound	24	11	5.902	收|跌		0	1		
+新浪科技	compound	12	11	8.268	新浪|科技		0	1		
+普指数	compound	16	11	6.41	普|指数		0	1		
+有限公司共同	compound	13	11	6.869	有限公司|共同		0	1		
+本次交易	compound	13	11	6.873	本次|交易		0	1		
+永辉超市	rejected	11	11			0	0	1		
+消费者物价指数	compound+rejected	11	11	12.103	消费者|物价指数	0	0	1		
+深两	compound	23	11	10.051	深|两		0	1		
+目前南向	compound	22	11	8.217	目前|南向		0	1		
+目前正	compound	15	11	4.97	目前|正		0	1		
+睿智医药	compound	17	11	10.518	睿智|医药		0	1		
+经营范围包括	compound	15	11	8.838	经营范围|包括		0	1		
+继续保持	compound+rejected	11	11	7.124	继续|保持	0	0	1		
+股占	compound	15	11	5.29	股|占		0	1		
+航天科技	rejected	11	11			0	0	1		
+董事会秘书	compound+rejected	11	11	10.945	董事会|秘书	0	0	1		
+讨论了	compound	14	11	6.183	讨论|了		0	1		
+跌近	compound	20	11	6.079	跌|近		0	1		
+跟跌	compound	15	11	7.128	跟|跌		0	1		
+连续三个	compound	14	11	8.728	连续|三个		0	1		
+重大影响	compound	11	11	6.413	重大|影响		0	1		
+针对伊朗	compound	19	11	5.759	针对|伊朗		0	1		
+预计未来	compound+rejected	11	11	4.77	预计|未来	0	0	1		
+高市	compound	21	11	7.366	高|市		0	1		
+高景气	compound	14	11	7.837	高|景气		0	1		
+默茨	compound+unknown	37	11	12.09	默|茨		0	1		
+交易风险	compound	12	10	6.173	交易|风险		1	1		
+减持公司	compound	14	10	3.833	减持|公司		1	1		
+发言人国民经济	compound	16	10	10.073	发言人|国民经济		1	1		
+国民经济综合	compound	16	10	10.733	国民经济|综合		1	1		
+研报称	compound	19	10	11.572	研|报称		1	1		
+跌幅居前	rejected	10	10			0	1	1		
+主力资金	rejected	10	10			0	0	1		
+买卖公司	compound	10	10	6.238	买卖|公司		0	1		
+产品结构	compound+rejected	10	10	6.879	产品|结构	0	0	1		
+人受伤	compound	18	10	9.143	人|受伤		0	1		
+人形机器人	compound	28	10	10.855	人形|机器人		0	1		
+人民币增至	compound	12	10	8.765	人民币|增至		0	1		
+他表示	compound	10	10	4.259	他|表示		0	1		
+他还	compound	10	10	6.982	他|还		0	1		
+价齐	compound	19	10	10.679	价|齐		0	1		
+伊拉克总理	compound	19	10	9.342	伊拉克|总理		0	1		
+伊朗港口	compound	11	10	7.081	伊朗|港口		0	1		
+何评论	compound	10	10	13.109	何|评论		0	1		
+公司全资	compound	14	10	4.271	公司|全资		0	1		
+公布了	compound	11	10	5.352	公布|了		0	1		
+共赢	compound	14	10	10.751	共|赢		0	1		
+净流出	compound+rejected	10	10	10.291	净|流出	0	0	1		
+创指数	compound	20	10	5.626	创|指数		0	1		
+发展有限公司	compound	13	10	5.135	发展|有限公司		0	1		
+发布消息	compound	17	10	4.917	发布|消息		0	1		
+发言人副行长	compound	14	10	9.032	发言人|副行长		0	1		
+同比降	compound	35	10	6.297	同比|降		0	1		
+含税	compound	13	10	10.858	含|税		0	1		
+增长增速	compound	17	10	6.125	增长|增速		0	1		
+增长至	compound	13	10	2.031	增长|至		0	1		
+备案信息	compound	15	10	8.328	备案|信息		0	1		
+多重因素	compound	10	10	10.688	多重|因素		0	1		
+大摩	compound+rejected	10	10	9.152	大|摩	0	0	1		
+央行副行长	compound	15	10	7.764	央行|副行长		0	1		
+失守美元	compound	20	10	8.51	失守|美元		0	1		
+威廉姆斯表示	compound	19	10	5.826	威廉姆斯|表示		0	1		
+市早	compound	20	10	9.483	市|早		0	1		
+披露重大	compound	18	10	7.57	披露|重大		0	1		
+控股公告	compound	18	10	5.658	控股|公告		0	1		
+提供手机	compound	17	10	8.515	提供|手机		0	1		
+政策执行	compound	14	10	8.008	政策|执行		0	1		
+早苗	compound	20	10	11.328	早|苗		0	1		
+更好地	compound	12	10	9.406	更好|地		0	1		
+有色金属合金	compound	10	10	12.951	有色金属|合金		0	1		
+有限公司全资	compound	10	10	6.377	有限公司|全资		0	1		
+构成重大	compound	11	10	9.323	构成|重大		0	1		
+款提供	compound	17	10	9.278	款|提供		0	1		
+民进党当局	compound	28	10	12.451	民进党|当局		0	1		
+沪指	compound+rejected	10	10	8.327	沪|指	0	0	1		
+波动情形	compound	10	10	9.535	波动|情形		0	1		
+特朗普表示	compound	19	10	4.452	特朗普|表示		0	1		
+王冠华	compound	15	10	10.712	王冠|华		0	1		
+现货白银	compound	18	10	11.05	现货|白银		0	1		
+研究报告	compound+rejected	10	10	5.849	研究|报告	0	0	1		
+科技跌	compound	25	10	4.396	科技|跌		0	1		
+积电	compound	21	10	10.657	积|电		0	1		
+纽约期	compound	20	10	9.096	纽约|期		0	1		
+纽约联储	compound	22	10	10.944	纽约|联储		0	1		
+统计数据情况	compound	13	10	10.09	统计数据|情况		0	1		
+综合统计	compound	16	10	9.94	综合|统计		0	1		
+美军中央	compound	17	10	7.454	美军|中央		0	1		
+补贴资金	rejected	10	10			0	0	1		
+走弱	compound	27	10	12.157	走|弱		0	1		
+量价	compound	19	10	9.141	量|价		0	1		
+金种子酒	compound	15	10	12.273	金种子|酒		0	1		
+长飞	compound	30	10	8.919	长|飞		0	1		
+韩国指数	compound	20	10	5.358	韩国|指数		0	1		
+飞光纤	compound	28	10	11.309	飞|光纤		0	1		
+齐升	compound	19	10	11.759	齐|升		0	1		
+伊迪	compound+unknown	15	9	9.619	伊|迪		0	1		
+限售	compound+unknown	22	8	12.392	限|售		1	1		
+涨逾	compound+unknown	10	6	5.93	涨|逾		1	1		
+惠誉	compound+unknown	12	6	11.525	惠|誉		0	1		
+普惠	compound+unknown	30	6	9.933	普|惠		0	1		
+历峰	compound+unknown	10	5	12.84	历|峰		0	1		
+筑牢	compound+unknown	5	5	15.01	筑|牢		0	1		
+鲍曼	compound+unknown	17	5	12.679	鲍|曼		0	1		
+仁勋	compound+unknown	9	4	14.135	仁|勋		0	1		
+杰富瑞	unknown	7	4				0	1		
+泛欧	compound+unknown	10	4	11.524	泛|欧		0	1		
+玻纤	compound+unknown	5	4	15.273	玻|纤		0	1		
+申赎	rejected+unknown	4	4			0	0	1		
+疾控	compound+unknown	4	4	12.237	疾|控		0	1		
+贤丰	compound+unknown	17	4	12.404	贤|丰		0	1		
+跌逾	compound+unknown	7	4	6.529	跌|逾		0	1		
+佩泽希	unknown	5	3				0	1		
+削峰	compound+unknown	3	3	12.84	削|峰		0	1		
+品涨	compound+unknown	4	3	5.573	品|涨		0	1		
+栏延	compound+unknown	3	3	14.536	栏|延		0	1		
+汛限	compound+unknown	3	3	12.84	汛|限		0	1		
+董监	compound+unknown	3	3	13.787	董|监		0	1		
+谱涨	compound+unknown	4	3	6.058	谱|涨		0	1		
+贝森	compound+unknown	8	3	9.572	贝|森		0	1		
+财季	compound+unknown	10	3	6.585	财|季		0	1		
+钻针	compound+unknown	6	3	13.595	钻|针		0	1		
+际旭	compound+unknown	7	3	12.08	际|旭		0	1		
+亨贾姆	unknown	7	2				0	1		
+勇担	unknown	2	2				0	1		
+卓航	unknown	7	2				0	1		
+友驰	unknown	2	2				0	1		
+吉融	unknown	3	2				0	1		
+哈撒韦	unknown	4	2				0	1		
+唑酮	unknown	6	2				0	1		
+固息	unknown	2	2				0	1		
+威瑞森	unknown	4	2				0	1		
+威腾	unknown	2	2				0	1		
+息税	unknown	4	2				0	1		
+拨备	unknown	11	2				0	1		
+昌融	unknown	10	2				0	1		
+梁宏	unknown	8	2				0	1		
+梁庆凯	unknown	6	2				0	1		
+永鑫	unknown	2	2				0	1		
+汽模	unknown	4	2				0	1		
+涉诈	unknown	4	2				0	1		
+潇雅	unknown	10	2				0	1		
+烈宏	unknown	2	2				0	1		
+盈富	unknown	2	2				0	1		
+盈硕	unknown	5	2				0	1		
+矿企	unknown	6	2				0	1		
+程砺	unknown	3	2				0	1		
+策控	unknown	2	2				0	1		
+续涨	unknown	4	2				0	1		
+舞肌	unknown	9	2				0	1		
+芯博	unknown	2	2				0	1		
+荷航	unknown	3	2				0	1		
+赌诈	unknown	2	2				0	1		
+赓续	unknown	2	2				0	1		
+迈威	unknown	2	2				0	1		
+迪梅什	unknown	4	2				0	1		
+邓迪	unknown	7	2				0	1		
+鑫耀瑞	unknown	2	2				0	1		
+锂矿	unknown	2	2				0	1		
+零碳	unknown	8	2				0	1		
+魏捷凯	unknown	8	2				0	1		
+哈药股份连	compound	16	9	11.617	哈药股份|连		1	2		
+基金份额	compound	10	9	9.172	基金|份额		1	2		
+市成交额	compound	20	9	10.525	市|成交额		1	2		
+政策利率	compound	13	9	6.716	政策|利率		1	2		
+板块震荡	compound	26	9	8.062	板块|震荡		1	2		
+每股收益	compound+rejected	9	9	10.479	每股|收益	0	1	2		
+股上市	compound+rejected	9	9	3.375	股|上市	0	1	2		
+股权登记	rejected	9	9			0	1	2		
+证券交易委员会	rejected	9	9			0	1	2		
+货币供应	rejected	9	9			0	1	2		
+资产规模	compound+rejected	9	9	6.631	资产|规模	0	1	2		
+金融服务委员会	compound	15	9	10.287	金融服务|委员会		1	2		
+上市网上	compound	12	8	8.757	上市|网上		1	2		
+上市股票	compound+rejected	9	8	5.36	上市|股票	0	1	2		
+公募基金	rejected	8	8			0	1	2		
+公司股价	compound+rejected	8	8	2.133	公司|股价	0	1	2		
+医药板块	compound+rejected	8	8	5.098	医药|板块	0	1	2		
+国金证券	rejected	8	8			0	1	2		
+基金管理有限公司	rejected	8	8			0	1	2		
+复牌	compound	14	8	12.062	复|牌		1	2		
+实现营业	compound	10	8	8.211	实现|营业		1	2		
+属于股票交易	compound	8	8	10.781	属于|股票交易		1	2		
+市值报	compound	12	8	7.13	市值|报		1	2		
+托凭证	compound	12	8	13.425	托|凭证		1	2		
+投资同比	compound	15	8	3.599	投资|同比		1	2		
+投资者交流会	compound	11	8	10.366	投资者|交流会		1	2		
+控股股东实际	compound	13	8	8.477	控股股东|实际		1	2		
+数字经济	compound	14	8	7.873	数字|经济		1	2		
+期货上涨	compound	18	8	5.937	期货|上涨		1	2		
+法国巴黎银行	compound+rejected	8	8	10.095	法国巴黎|银行	0	1	2		
+深证成	compound	13	8	12.465	深证|成		1	2		
+第二季度业绩	compound	12	8	6.397	第二季度|业绩		1	2		
+累计回购	compound	13	8	5.75	累计|回购		1	2		
+网上投资者	compound	12	8	9.044	网上|投资者		1	2		
+股份跌	compound	17	8	4.215	股份|跌		1	2		
+股票连续	compound	16	8	5.787	股票|连续		1	2		
+股股票	compound	9	8	4.172	股|股票		1	2		
+财政大臣	compound+rejected	8	8	11.737	财政|大臣	0	1	2		
+资本支出	compound+rejected	8	8	9.8	资本|支出	0	1	2		
+跌幅居	compound	10	8	8.277	跌幅|居		1	2		
+跌幅收	compound	12	8	6.238	跌幅|收		1	2		
+银行副行长	compound	12	8	7.925	银行|副行长		1	2		
+韩国交易所	compound	16	8	7.699	韩国|交易所		1	2		
+业绩预	compound	10	7	7.097	业绩|预		1	2		
+业绩预增	rejected	7	7			0	1	2		
+为股东	rejected	7	7			0	1	2		
+停牌期间	compound	9	7	9.087	停牌|期间		1	2		
+分红派息	rejected	7	7			0	1	2		
+加权股价	compound	14	7	8.831	加权|股价		1	2		
+变更注册资本	compound	10	7	8.439	变更|注册资本		1	2		
+回购专用	compound	11	7	8.656	回购|专用		1	2		
+回购公司	compound	17	7	3.085	回购|公司		1	2		
+回购股	compound	9	7	4.055	回购|股		1	2		
+国民经济运行	compound	10	7	9.337	国民经济|运行		1	2		
+对银行	rejected	7	7			0	1	2		
+年营业收入	rejected	7	7			0	1	2		
+德国商业银行	rejected	7	7			0	1	2		
+招商证券	compound+rejected	7	7	10.01	招商|证券	0	1	2		
+拟减持	compound	14	7	6.482	拟|减持		1	2		
+指数跌幅	compound	15	7	5.752	指数|跌幅		1	2		
+期货涨	compound	27	7	5.38	期货|涨		1	2		
+注意风险	compound	7	7	7.954	注意|风险		1	2		
+海力士股价	compound	14	7	6.577	海力士|股价		1	2		
+消费者价格指数	compound	11	7	11.688	消费者|价格指数		1	2		
+涨幅居	compound	15	7	8.976	涨幅|居		1	2		
+社会融资	compound	16	7	7.928	社会|融资		1	2		
+经济实现	compound	7	7	5.467	经济|实现		1	2		
+综合股价	compound	13	7	7.47	综合|股价		1	2		
+美元涨幅	compound	16	7	5.646	美元|涨幅		1	2		
+美国通胀	compound	9	7	3.355	美国|通胀		1	2		
+股价异常	compound	12	7	7.1	股价|异常		1	2		
+股份拟	compound	12	7	4.286	股份|拟		1	2		
+股权转让	compound+rejected	7	7	8.092	股权|转让	0	1	2		
+股涨停	compound	8	7	4.624	股|涨停		1	2		
+股票情况	compound	7	7	5.631	股票|情况		1	2		
+融资需求	compound+rejected	7	7	5.331	融资|需求	0	1	2		
+触及涨停	compound	18	7	8.77	触及|涨停		1	2		
+证券研	compound	14	7	7.987	证券|研		1	2		
+财报	compound	12	7	3.271	财|报		1	2		
+贷款利率	compound+rejected	7	7	5.451	贷款|利率	0	1	2		
+跌幅达	compound	14	7	6.008	跌幅|达		1	2		
+通胀预期	compound	12	7	5.272	通胀|预期		1	2		
+银行业金融机构	compound+rejected	7	7	12.01	银行业|金融机构	0	1	2		
+限售股解禁	rejected	7	7			0	1	2		
+韩国股市	compound	13	7	7.88	韩国|股市		1	2		
+韩国金融服务	compound	13	7	8.721	韩国|金融服务		1	2		
+上市计划	compound+rejected	6	6	4.44	上市|计划	0	1	2		
+业绩指引	compound	12	6	8.385	业绩|指引		1	2		
+业绩记录	compound+rejected	6	6	7.658	业绩|记录	0	1	2		
+交易所交易	compound+rejected	6	6	6.465	交易所|交易	0	1	2		
+产业投资基金	compound+rejected	6	6	9.168	产业|投资基金	0	1	2		
+全球经济	compound+rejected	6	6	4.83	全球|经济	0	1	2		
+关税政策	rejected	6	6			0	1	2		
+净值出现	compound	6	6	10.822	净值|出现		1	2		
+减持价格	compound	6	6	5.468	减持|价格		1	2		
+国内股市	compound+rejected	6	6	7.731	国内|股市	0	1	2		
+基础设施投资	compound	6	6	5.94	基础设施|投资		1	2		
+央行票据	rejected	6	6			0	1	2		
+存款业务	rejected	6	6			0	1	2		
+已发行股份	rejected	6	6			0	1	2		
+引导金融机构	compound	6	6	11.135	引导|金融机构		1	2		
+成交额超	compound	14	6	7.354	成交额|超		1	2		
+战略投资者	rejected	6	6			0	1	2		
+投资下降	compound+rejected	6	6	3.686	投资|下降	0	1	2		
+投资于	rejected	6	6			0	1	2		
+投资者关注	compound	6	6	6.475	投资者|关注		1	2		
+投资者利益	compound	6	6	8.196	投资者|利益		1	2		
+报表范围	compound	6	6	11.366	报表|范围		1	2		
+拟收购	compound+rejected	6	6	5.698	拟|收购	0	1	2		
+持股份	compound	9	6	5.643	持|股份		1	2		
+控股股东实	compound	7	6	8.194	控股股东|实		1	2		
+提高利率	compound+rejected	6	6	7.299	提高|利率	0	1	2		
+操作利率	compound	11	6	7.611	操作|利率		1	2		
+智能经济	compound+rejected	6	6	4.376	智能|经济	0	1	2		
+最大跌幅	compound+rejected	6	6	6.154	最大|跌幅	0	1	2		
+本次回购	compound	6	6	5.559	本次|回购		1	2		
+板上市	compound	10	6	6.153	板|上市		1	2		
+板块持续	compound	17	6	5.326	板块|持续		1	2		
+板块跌幅	compound	13	6	6.374	板块|跌幅		1	2		
+派发现金红利	compound	10	6	13.55	派发|现金红利		1	2		
+溢价风险	compound	6	6	7.851	溢价|风险		1	2		
+线期货	compound	11	6	7.881	线|期货		1	2		
+经济伙伴关系	compound	19	6	9.697	经济|伙伴关系		1	2		
+美国经济	compound	11	6	3.751	美国|经济		1	2		
+股份占	compound	12	6	4.72	股份|占		1	2		
+股份数量	compound+rejected	6	6	5.836	股份|数量	0	1	2		
+股份涨停	compound	20	6	5.698	股份|涨停		1	2		
+股市场	compound	9	6	2.773	股|市场		1	2		
+货币金融	compound	6	6	6.115	货币|金融		1	2		
+贷款余额	compound	11	6	8.054	贷款|余额		1	2		
+资产管理公司	compound	10	6	5.518	资产管理|公司		1	2		
+资金需求	compound+rejected	6	6	4.366	资金|需求	0	1	2		
+赎回业务	compound	9	6	8.583	赎回|业务		1	2		
+跌创业板	compound	7	6	6.677	跌|创业板		1	2		
+通胀指标	compound	12	6	7.407	通胀|指标		1	2		
+金融投资协会	compound	9	6	12.237	金融投资|协会		1	2		
+金融行业	rejected	6	6			0	1	2		
+银行监管	compound+rejected	6	6	6.614	银行|监管	0	1	2		
+需求增长	compound	11	6	3.661	需求|增长		1	2		
+非净利润	compound	7	6	5.915	非|净利润		1	2		
+韩国金融投资	compound	9	6	9.606	韩国|金融投资		1	2		
+高于基金	compound	6	6	7.468	高于|基金		1	2		
+黄金期货	compound+rejected	6	6	7.592	黄金|期货	0	1	2		
+上涨涨幅	compound	10	5	5.363	上涨|涨幅		1	2		
+上证指数跌	compound	9	5	8.664	上证指数|跌		1	2		
+与银行	rejected	5	5			0	1	2		
+专用账户	compound	6	5	10.578	专用|账户		1	2		
+中信证券研	compound	9	5	9.935	中信证券|研		1	2		
+交易基金	compound	5	5	4.824	交易|基金		1	2		
+产品投资	compound	7	5	3.909	产品|投资		1	2		
+人民币债券	compound	5	5	6.654	人民币|债券		1	2		
+价格指数同比	compound	8	5	6.678	价格指数|同比		1	2		
+债收益率	compound	15	5	9.37	债|收益率		1	2		
+停牌财	compound	6	5	4.314	停牌|财		1	2		
+停牌预计	compound	5	5	4.41	停牌|预计		1	2		
+公司盈利	rejected	5	5			0	1	2		
+公司营业	compound	6	5	4.196	公司|营业		1	2		
+净利同比	compound	19	5	7.39	净利|同比		1	2		
+减持原因	compound	5	5	7.691	减持|原因		1	2		
+初步核算	compound	6	5	12.124	初步|核算		1	2		
+利益基金	compound	5	5	7.876	利益|基金		1	2		
+募基金	compound	8	5	7.817	募|基金		1	2		
+合并报表	compound	6	5	12.688	合并|报表		1	2		
+合计减持	compound	7	5	6.766	合计|减持		1	2		
+回购金额	compound	16	5	7.05	回购|金额		1	2		
+国债期货	compound	9	5	7.337	国债|期货		1	2		
+国内期货	compound+rejected	5	5	5.554	国内|期货	0	1	2		
+基金有权	compound	5	5	10.046	基金|有权		1	2		
+如果盲目投资	compound	5	5	11.747	如果|盲目投资		1	2		
+存储板块	compound	15	5	7.005	存储|板块		1	2		
+审计净资产	compound	6	5	12.328	审计|净资产		1	2		
+审计机构	rejected	5	5			0	1	2		
+成交总金额	compound	5	5	11.01	成交|总金额		1	2		
+成立注册资本	compound	8	5	6.494	成立|注册资本		1	2		
+战略投资	compound	12	5	5.721	战略|投资		1	2		
+所持股份	rejected	5	5			0	1	2		
+投资协议来	compound	7	5	10.688	投资协议|来		1	2		
+投资基金合伙	compound	5	5	9.669	投资基金|合伙		1	2		
+投资者如果	compound	5	5	7.103	投资者|如果		1	2		
+提示投资者	compound	5	5	8.228	提示|投资者		1	2		
+方式减持	compound	6	5	7.158	方式|减持		1	2		
+最高成交价	compound	5	5	10.19	最高|成交价		1	2		
+杠杆型	compound	8	5	9.085	杠杆|型		1	2		
+消费板块	compound	10	5	6.186	消费|板块		1	2		
+港交所公告	compound	10	5	6.95	港交所|公告		1	2		
+牌停牌	compound	9	5	9.202	牌|停牌		1	2		
+理性投资	compound	5	5	8.286	理性|投资		1	2		
+盲目投资可能	compound	5	5	10.046	盲目投资|可能		1	2		
+科技板块	compound	5	5	2.849	科技|板块		1	2		
+科股份	compound	17	5	4.502	科|股份		1	2		
+第二轮通胀	compound	10	5	9.101	第二轮|通胀		1	2		
+终止上市	compound	10	5	8.494	终止|上市		1	2		
+经营业绩	compound+rejected	5	5	5.488	经营|业绩	0	1	2		
+维护投资者	compound	5	5	7.643	维护|投资者		1	2		
+美元债券	rejected	5	5			0	1	2		
+股价盘	compound	10	5	5.469	股价|盘		1	2		
+股减持	compound	5	5	4.235	股|减持		1	2		
+股成交	compound	5	5	6.628	股|成交		1	2		
+股权投资合伙	compound	13	5	10.799	股权投资|合伙		1	2		
+股票策略	compound	10	5	8.273	股票|策略		1	2		
+股股份	compound	5	5	2.261	股|股份		1	2		
+获批上市	compound	7	5	8.494	获批|上市		1	2		
+警示风险	compound	5	5	9.016	警示|风险		1	2		
+证券投资	rejected	5	5			0	1	2		
+资产配置	compound+rejected	5	5	9.098	资产|配置	0	1	2		
+轮融资	compound	15	5	9.115	轮|融资		1	2		
+通胀效应	compound	8	5	8.545	通胀|效应		1	2		
+酒涨停	compound	6	5	7.591	酒|涨停		1	2		
+金融环境	compound+rejected	5	5	6.997	金融|环境	0	1	2		
+金融衍生品	compound+rejected	5	5	9.112	金融|衍生品	0	1	2		
+银金融	compound	6	5	7.317	银|金融		1	2		
+长江证券	rejected	5	5			0	1	2		
+非银行业	compound	7	5	10.152	非|银行业		1	2		
+韩国上市	compound	6	5	4.675	韩国|上市		1	2		
+韩国券商	compound	12	5	7.463	韩国|券商		1	2		
+韩国财政部	compound	9	5	7.528	韩国|财政部		1	2		
+韩国金融	compound	8	5	5.387	韩国|金融		1	2		
+风险具体	compound	5	5	7.859	风险|具体		1	2		
+风险投资者	compound	5	5	5.488	风险|投资者		1	2		
+首席经济学家	compound	6	5	12.322	首席|经济学家		1	2		
+一线城市	compound	24	9	10.434	一线|城市		0	3		
+三个月	rejected	9	9			0	0	3		
+三星电子涨	compound	12	9	5.769	三星电子|涨		0	3		
+上海电力	rejected	9	9			0	0	3		
+上涨报	compound	13	9	4.373	上涨|报		0	3		
+下降财	compound	9	9	3.106	下降|财		0	3		
+人工智能技术	compound	10	9	5.561	人工智能|技术		0	3		
+以色列总理	compound	16	9	8.567	以色列|总理		0	3		
+会议审议	compound	12	9	8.336	会议|审议		0	3		
+位于巴林	compound	15	9	9.643	位于|巴林		0	3		
+低开	compound+rejected	9	9	8.788	低|开	0	0	3		
+低硫燃料油	compound	17	9	12.507	低硫|燃料油		0	3		
+兑美元	compound	24	9	8.596	兑|美元		0	3		
+全球最大	compound	14	9	6.829	全球|最大		0	3		
+关联公司	compound+rejected	9	9	4.925	关联|公司	0	0	3		
+创历史	compound	20	9	8.173	创|历史		0	3		
+削弱伊朗	compound	13	9	7.137	削弱|伊朗		0	3		
+及其一致	compound	19	9	10.766	及其|一致		0	3		
+发动新一轮	compound	22	9	10.193	发动|新一轮		0	3		
+古井贡酒	compound	14	9	12.08	古井贡|酒		0	3		
+司长谢	compound	14	9	12.614	司长|谢		0	3		
+合金制造	compound	9	9	10.935	合金|制造		0	3		
+哲医药	compound	16	9	9.763	哲|医药		0	3		
+商品住宅销售价格	compound	36	9	11.951	商品住宅|销售价格		0	3		
+城市商品住宅	compound	17	9	9.854	城市|商品住宅		0	3		
+基础设施建设	compound	10	9	7.997	基础设施|建设		0	3		
+大指数	compound	20	9	4.904	大|指数		0	3		
+子公司拟	compound	17	9	6.33	子公司|拟		0	3		
+对象发行	compound	12	9	8.894	对象|发行		0	3		
+布伦特原油	compound	15	9	10.06	布伦特|原油		0	3		
+影响公司	compound	9	9	2.219	影响|公司		0	3		
+德国总理默	compound	19	9	11.806	德国总理|默		0	3		
+扎伊	compound	15	9	10.712	扎|伊		0	3		
+打击了	compound	12	9	4.613	打击|了		0	3		
+持续优化	compound	9	9	6.267	持续|优化		0	3		
+政策司	compound	14	9	8.066	政策|司		0	3		
+新动能	compound	25	9	8.048	新|动能		0	3		
+明泰铝业	rejected	9	9			0	0	3		
+有限公司发生	compound	15	9	6.513	有限公司|发生		0	3		
+极紫外	compound	16	9	12.061	极|紫外		0	3		
+标志着	compound	9	9	12.781	标志|着		0	3		
+欧洲央行管委	compound	20	9	11.664	欧洲央行|管委		0	3		
+正处于	compound	12	9	6.4	正|处于		0	3		
+注意交易	compound	9	9	7.709	注意|交易		0	3		
+港股通	compound+rejected	9	9	8.509	港股|通	0	0	3		
+独立董事	compound+rejected	9	9	10.894	独立|董事	0	0	3		
+用于员工	compound	14	9	9.482	用于|员工		0	3		
+盘初	compound	24	9	9.432	盘|初		0	3		
+相关工作	compound	10	9	5.258	相关|工作		0	3		
+科技创新	compound	19	9	5.15	科技|创新		0	3		
+管理办法	compound+rejected	9	9	9.733	管理|办法	0	0	3		
+管理咨询	compound	11	9	8.594	管理|咨询		0	3		
+纳斯达克指数	compound	15	9	8.177	纳斯达克|指数		0	3		
+美元股	compound	15	9	3.915	美元|股		0	3		
+美团	compound	31	9	9.313	美|团		0	3		
+美国东部	compound	14	9	6.077	美国|东部		0	3		
+美国官员	compound	15	9	5.67	美国|官员		0	3		
+芯片股	compound	16	9	5.49	芯片|股		0	3		
+谢光	compound	15	9	10.544	谢|光		0	3		
+较快增长	rejected	9	9			0	0	3		
+达属	compound	9	9	8.463	达|属		0	3		
+运行情况	compound	11	9	7.499	运行|情况		0	3		
+进展顺利	compound	12	9	10.98	进展|顺利		0	3		
+迪哲	compound	16	9	10.84	迪|哲		0	3		
+重大信息	compound	17	9	7.729	重大|信息		0	3		
+钯金	compound	19	9	9.585	钯|金		0	3		
+销售价格环比	compound	37	9	10.083	销售价格|环比		0	3		
+震荡反弹	compound	30	9	9.82	震荡|反弹		0	3		
+领涨	compound	16	9	6.921	领|涨		0	3		
+一财	compound	8	8	3.441	一|财		0	3		
+下阶段	compound	12	8	8.008	下|阶段		0	3		
+东山精密	compound	16	8	12.507	东山|精密		0	3		
+中信建投	rejected	8	8			0	0	3		
+九州通	rejected	8	8			0	0	3		
+五粮	rejected	8	8			0	0	3		
+产生重大	compound	8	8	8.66	产生|重大		0	3		
+人士透露	compound	12	8	9.749	人士|透露		0	3		
+人民币兑	compound	22	8	9.846	人民币|兑		0	3		
+仍将保持	rejected	8	8			0	0	3		
+以下简称	compound+rejected	8	8	11.813	以下|简称	0	0	3		
+伊朗打击	compound	15	8	4.553	伊朗|打击		0	3		
+传出爆炸声	compound	25	8	12.236	传出|爆炸声		0	3		
+例行记者会	compound	12	8	11.846	例行|记者会		0	3		
+公司天眼	compound	16	8	5.096	公司|天眼		0	3		
+公司成立	compound	8	8	2.426	公司|成立		0	3		
+公司提醒	compound	8	8	4.916	公司|提醒		0	3		
+公司自主	compound	10	8	4.833	公司|自主		0	3		
+公司通过	compound	9	8	2.544	公司|通过		0	3		
+公告为准	compound	8	8	7.682	公告|为准		0	3		
+其中包括	compound	9	8	6.391	其中|包括		0	3		
+凯文沃什	compound	14	8	9.229	凯文|沃什		0	3		
+博瑞	compound	10	8	9.44	博|瑞		0	3		
+发布款	compound	11	8	7.185	发布|款		0	3		
+发文说	compound	16	8	9.732	发文|说		0	3		
+发行股	compound	10	8	4.927	发行|股		0	3		
+发言人林	compound	12	8	9.395	发言人|林		0	3		
+受影响	compound	13	8	6.573	受|影响		0	3		
+台积电	rejected	8	8			0	0	3		
+台风巴	compound	12	8	11.273	台风|巴		0	3		
+号台风	compound	13	8	10.74	号|台风		0	3		
+各领域	compound	12	8	7.898	各|领域		0	3		
+哈塞特	compound	16	8	12.465	哈|塞特		0	3		
+国家发展	compound	14	8	4.971	国家|发展		0	3		
+埃博拉	compound	24	8	12.507	埃|博拉		0	3		
+外交部发言人	compound	12	8	9.707	外交部|发言人		0	3		
+多家机构	compound+rejected	8	8	7.697	多家|机构	0	0	3		
+央行发布	compound+rejected	8	8	4.169	央行|发布	0	0	3		
+媒体发文	compound	14	8	9.98	媒体|发文		0	3		
+存托	compound	12	8	9.661	存|托		0	3		
+巴威	compound	17	8	10.917	巴|威		0	3		
+开仓	rejected	8	8			0	0	3		
+德明	compound	19	8	9.293	德|明		0	3		
+情况并	compound	12	8	5.75	情况|并		0	3		
+成指	compound	13	8	9.88	成|指		0	3		
+成立经营范围	compound	15	8	7.947	成立|经营范围		0	3		
+战略主管	compound	16	8	9.445	战略|主管		0	3		
+扣非	compound	10	8	11.152	扣|非		0	3		
+拉响	compound	24	8	12.122	拉|响		0	3		
+持续至	compound	12	8	2.88	持续|至		0	3		
+持续走低	rejected	8	8			0	0	3		
+指涨	compound	19	8	5.928	指|涨		0	3		
+政策工具	compound+rejected	8	8	6.896	政策|工具	0	0	3		
+新一轮打击	compound	17	8	8.341	新一轮|打击		0	3		
+无买卖	compound	8	8	9.968	无|买卖		0	3		
+构成关联	compound	10	8	10.624	构成|关联		0	3		
+林剑	compound	25	8	12.314	林|剑		0	3		
+棕榈油出口量	compound	14	8	11.701	棕榈油|出口量		0	3		
+橙色预警	compound	18	8	10.289	橙色|预警		0	3		
+欧线	compound	13	8	9.655	欧|线		0	3		
+正确政绩观	compound	12	8	13.273	正确|政绩观		0	3		
+每桶美元	compound	18	8	8.712	每桶|美元		0	3		
+油价上涨	compound+rejected	8	8	6.897	油价|上涨	0	0	3		
+海南海药	compound+rejected	8	8	13.202	海南|海药	0	0	3		
+海外市场	compound+rejected	8	8	5.783	海外|市场	0	0	3		
+消息伊朗	compound	15	8	3.666	消息|伊朗		0	3		
+燃料油连续	compound	24	8	9.173	燃料油|连续		0	3		
+现货黄金	compound	16	8	10.762	现货|黄金		0	3		
+瑞医药	compound	10	8	8.007	瑞|医药		0	3		
+电子布	compound	21	8	9.975	电子|布		0	3		
+盘收	compound	20	8	6.578	盘|收		0	3		
+相关规定	compound	8	8	7.388	相关|规定		0	3		
+科技集团	compound	13	8	3.814	科技|集团		0	3		
+科技预计	compound	16	8	3.154	科技|预计		0	3		
+稀土金属冶炼	compound	12	8	13.507	稀土金属|冶炼		0	3		
+稀有稀土金属	compound	12	8	14.01	稀有|稀土金属		0	3		
+窄至	compound	13	8	6.325	窄|至		0	3		
+竞价交易方式	compound	10	8	11.32	竞价|交易方式		0	3		
+管理人	rejected	8	8			0	0	3		
+累计超	compound	11	8	4.555	累计|超		0	3		
+美国存	compound	12	8	4.15	美国|存		0	3		
+联储主席	compound	19	8	8.732	联储|主席		0	3		
+表示他	compound	16	8	4.937	表示|他		0	3		
+证指数	compound	21	8	7.486	证|指数		0	3		
+资管	compound	23	8	10.719	资|管		0	3		
+超警	compound	18	8	8.635	超|警		0	3		
+跌至	compound+rejected	8	8	2.394	跌|至	0	0	3		
+践行正确	compound	12	8	12.536	践行|正确		0	3		
+过高	compound	15	8	8.14	过|高		0	3		
+连续涨	compound	61	8	5.977	连续|涨		0	3		
+通科	rejected	8	8			0	0	3		
+隔夜逆	compound	17	8	10.264	隔夜|逆		0	3		
+韩国综合	compound	15	8	7.559	韩国|综合		0	3		
+领域合作	compound	9	8	5.569	领域|合作		0	3		
+一份报告	compound	10	7	8.763	一份|报告		0	3		
+上涨空间	compound+rejected	7	7	6.666	上涨|空间	0	0	3		
+不会导致	compound	7	7	8.791	不会|导致		0	3		
+严重违纪	compound	8	7	11.545	严重|违纪		0	3		
+中国人寿	compound+rejected	7	7	8.703	中国|人寿	0	0	3		
+中国西电	rejected	7	7			0	0	3		
+主席凯文	compound	12	7	8.866	主席|凯文		0	3		
+主席威廉姆斯	compound	13	7	6.69	主席|威廉姆斯		0	3		
+主持例行	compound	11	7	11.458	主持|例行		0	3		
+习近平总书记	compound	11	7	11.636	习近平|总书记		0	3		
+了位于	compound	11	7	6.064	了|位于		0	3		
+了美国	compound	10	7	2.103	了|美国		0	3		
+人工智能相关	compound	11	7	4.837	人工智能|相关		0	3		
+他认为	compound	10	7	6.982	他|认为		0	3		
+以上工业	compound	12	7	7.33	以上|工业		0	3		
+以来最大	compound	15	7	7.823	以来|最大		0	3		
+伊朗境内	compound	10	7	5.472	伊朗|境内		0	3		
+会上表示	compound	10	7	7.046	会上|表示		0	3		
+先东	compound	11	7	10.663	先|东		0	3		
+全社会	compound	22	7	8.958	全|社会		0	3		
+全行业	compound	14	7	7.176	全|行业		0	3		
+全链条	compound	12	7	10.793	全|链条		0	3		
+公司业务	rejected	7	7			0	0	3		
+公司企	compound	14	7	4.21	公司|企		0	3		
+公司经营	compound	7	7	3.319	公司|经营		0	3		
+公布第二季度	compound	12	7	7.764	公布|第二季度		0	3		
+兹拉克	compound	10	7	13.787	兹|拉克		0	3		
+净销售额	compound	17	7	8.545	净|销售额		0	3		
+出现了	compound	10	7	5.427	出现|了		0	3		
+分配方案	rejected	7	7			0	0	3		
+创新高	compound+rejected	7	7	4.718	创新|高	0	0	3		
+制裁法案	compound	13	7	10.097	制裁|法案		0	3		
+前高	rejected	7	7			0	0	3		
+力芯片	compound	11	7	6.038	力|芯片		0	3		
+半导体制造	compound	11	7	7.651	半导体|制造		0	3		
+博通	rejected	7	7			0	0	3		
+原油库存	compound	14	7	8.413	原油|库存		0	3		
+发力	compound	7	7	7.502	发|力		0	3		
+发布会介绍	compound	11	7	8.136	发布会|介绍		0	3		
+发布声明	compound	10	7	6.474	发布|声明		0	3		
+发表声明说	compound	9	7	8.25	发表声明|说		0	3		
+发言人调查	compound	10	7	7.732	发言人|调查		0	3		
+台积	compound	8	7	10.407	台|积		0	3		
+司副司长	compound	9	7	11.98	司|副司长		0	3		
+司长闫	compound	10	7	12.757	司长|闫		0	3		
+合计持股	compound	11	7	7.074	合计|持股		0	3		
+同比多	compound	21	7	4.734	同比|多		0	3		
+周三公布	compound	11	7	8.577	周三|公布		0	3		
+回落至	compound	10	7	5.504	回落|至		0	3		
+增至约	compound	9	7	7.775	增至|约		0	3		
+增资扩股	compound+rejected	7	7	12.425	增资|扩股	0	0	3		
+增长主要	compound	7	7	3.238	增长|主要		0	3		
+增长其中	compound	8	7	3.329	增长|其中		0	3		
+复合增长率	compound+rejected	7	7	14.273	复合|增长率	0	0	3		
+多增	compound	9	7	5.887	多|增		0	3		
+大宗交易方式	compound	8	7	12.337	大宗|交易方式		0	3		
+头部企业	compound	11	7	7.304	头部|企业		0	3		
+安全管理	rejected	7	7			0	0	3		
+官员表示	compound	12	7	5.552	官员|表示		0	3		
+导致公司	compound	7	7	4.287	导致|公司		0	3		
+工商变更登记	compound	15	7	12.347	工商|变更登记		0	3		
+市场传闻	compound	7	7	6.944	市场|传闻		0	3		
+市场情绪	compound+rejected	7	7	6.459	市场|情绪	0	0	3		
+市场拓展	compound	7	7	5.829	市场|拓展		0	3		
+市场波动	compound+rejected	7	7	4.256	市场|波动	0	0	3		
+应急响应	compound	20	7	11.55	应急|响应		0	3		
+开盘上涨	compound	14	7	7.031	开盘|上涨		0	3		
+快增长	compound	9	7	6.231	快|增长		0	3		
+总统李	compound	16	7	8.912	总统|李		0	3		
+恒生指数涨	compound	16	7	7.38	恒生指数|涨		0	3		
+意大利罗马	compound	9	7	11.742	意大利|罗马		0	3		
+截至发稿	compound	8	7	9.085	截至|发稿		0	3		
+技术研发	compound	8	7	6.693	技术|研发		0	3		
+持续加大	compound	11	7	6.658	持续|加大		0	3		
+指数开盘	compound	13	7	6.843	指数|开盘		0	3		
+捷科技	compound	8	7	6.568	捷|科技		0	3		
+摧毁了	compound	11	7	7.6	摧毁|了		0	3		
+政策目标	compound+rejected	7	7	5.727	政策|目标	0	0	3		
+无人机袭击	compound	12	7	7.109	无人机|袭击		0	3		
+明利	compound	16	7	9.897	明|利		0	3		
+显著高于	compound	8	7	9.846	显著|高于		0	3		
+最高气温	compound	14	7	10.435	最高|气温		0	3		
+机构调研	compound	11	7	8.787	机构|调研		0	3		
+权益变动	compound	10	7	10.065	权益|变动		0	3		
+框架协议	compound	13	7	8.297	框架|协议		0	3		
+此轮	compound	9	7	11.05	此|轮		0	3		
+每股美元	compound	10	7	6.449	每股|美元		0	3		
+沃什我们	compound	14	7	6.102	沃什|我们		0	3		
+泽连斯基	compound	13	7	12.84	泽|连斯基		0	3		
+流动性管理	compound+rejected	7	7	7.094	流动性|管理	0	0	3		
+海泰	rejected	7	7			0	0	3		
+消息以色列	compound	11	7	5.813	消息|以色列		0	3		
+消息美国	compound	12	7	3.176	消息|美国		0	3		
+涨恒生	compound	15	7	7.117	涨|恒生		0	3		
+涨标	compound	9	7	6.006	涨|标		0	3		
+溢价幅度	compound	11	7	11.067	溢价|幅度		0	3		
+的话报道	compound	10	7	10.087	的话|报道		0	3		
+相关业务	compound	13	7	5.518	相关|业务		0	3		
+相关安排	compound	7	7	6.698	相关|安排		0	3		
+石油公司	compound	13	7	4.196	石油|公司		0	3		
+社媒	compound	17	7	12.227	社|媒		0	3		
+突破美元	compound	13	7	6.346	突破|美元		0	3		
+签署了	compound	10	7	4.952	签署|了		0	3		
+签署战略	compound	20	7	7.934	签署|战略		0	3		
+管理暂行办法	compound	8	7	10.264	管理|暂行办法		0	3		
+约台	compound	12	7	7.369	约|台		0	3		
+结构持续	compound	7	7	6.087	结构|持续		0	3		
+联社记者	compound	7	7	3.894	联社|记者		0	3		
+股总	compound	12	7	4.906	股|总		0	3		
+股本比例	compound	8	7	7.805	股本|比例		0	3		
+自查公司	compound	8	7	6.003	自查|公司		0	3		
+表示下	compound	8	7	4.174	表示|下		0	3		
+表示如果	compound	10	7	5.854	表示|如果		0	3		
+表示截至	compound	11	7	3.651	表示|截至		0	3		
+袭击伊朗	compound	14	7	4.326	袭击|伊朗		0	3		
+计算同比	compound	7	7	4.95	计算|同比		0	3		
+记者表示	compound	7	7	3.785	记者|表示		0	3		
+设备制造	compound	10	7	7.249	设备|制造		0	3		
+说美国	compound	9	7	4.028	说|美国		0	3		
+调查统计	compound	10	7	8.646	调查|统计		0	3		
+财富管理	compound	15	7	9.171	财富|管理		0	3		
+货运企业	rejected	7	7			0	0	3		
+资金总额	compound	9	7	7.555	资金|总额		0	3		
+身智能	compound	13	7	8.422	身|智能		0	3		
+违纪违法	compound	10	7	12.04	违纪|违法		0	3		
+连续两个	compound	9	7	8.261	连续|两个		0	3		
+逻辑芯片	compound	11	7	8.846	逻辑|芯片		0	3		
+道指	compound+rejected	7	7	8.869	道|指	0	0	3		
+道通	rejected	7	7			0	0	3		
+重点关注	rejected	7	7			0	0	3		
+长电	compound+rejected	7	7	5.757	长|电	0	0	3		
+闫先	compound	11	7	13.507	闫|先		0	3		
+防灾减灾	compound	17	7	13.135	防灾|减灾		0	3		
+阿兹	compound	10	7	12.251	阿|兹		0	3		
+随着市场	compound	7	7	5.027	随着|市场		0	3		
+非经常性	compound	7	7	9.567	非|经常性		0	3		
+预喜	compound	12	7	11.712	预|喜		0	3		
+预警信号	compound	16	7	10.261	预警|信号		0	3		
+预计今年	rejected	7	7			0	0	3		
+黄色预警	compound	15	7	11.119	黄色|预警		0	3		
+一二三线	compound	8	6	11.762	一二三|线		0	3		
+一名以色列	compound	7	6	7.839	一名|以色列		0	3		
+一明	compound	15	6	7.482	一|明		0	3		
+一波	compound	12	6	8.142	一|波		0	3		
+三线城市	compound	12	6	10.936	三线|城市		0	3		
+上涨二	compound	8	6	7.107	上涨|二		0	3		
+下游市场	compound	7	6	5.757	下游|市场		0	3		
+世界人工智能	compound	11	6	7.869	世界|人工智能		0	3		
+业内人士表示	compound	6	6	6.614	业内人士|表示		0	3		
+业务发展	compound+rejected	6	6	4.098	业务|发展	0	0	3		
+个股上涨	compound	8	6	6.552	个股|上涨		0	3		
+中东冲突	compound	9	6	10.057	中东|冲突		0	3		
+中东多	compound	10	6	7.799	中东|多		0	3		
+中国常驻	compound	12	6	8.703	中国|常驻		0	3		
+中国用户	compound	7	6	5.925	中国|用户		0	3		
+中国稀土	compound	20	6	7.703	中国|稀土		0	3		
+临床试验批准	compound	12	6	10.259	临床试验|批准		0	3		
+二三线	compound	8	6	12.01	二|三线		0	3		
+交易业务	rejected	6	6			0	0	3		
+交易价格溢价	compound	11	6	11.465	交易价格|溢价		0	3		
+人士表示	compound	7	6	5.017	人士|表示		0	3		
+人工智能大会	compound	11	6	7.827	人工智能|大会		0	3		
+人死亡	compound	11	6	8.286	人|死亡		0	3		
+伊朗军队	compound	12	6	7.496	伊朗|军队		0	3		
+伊朗袭击	compound	10	6	3.841	伊朗|袭击		0	3		
+伙伴关系框架	compound	19	6	11.461	伙伴关系|框架		0	3		
+低数值孔径	compound	11	6	10.784	低|数值孔径		0	3		
+供应业	compound	6	6	8.376	供应|业		0	3		
+信办	compound	7	6	11.098	信|办		0	3		
+信联	rejected	6	6			0	0	3		
+兆易	compound	16	6	12.273	兆|易		0	3		
+光刻机产能	compound	11	6	9.17	光刻机|产能		0	3		
+党中央国务院	compound	6	6	11.965	党中央|国务院		0	3		
+全球半导体	compound	12	6	6.557	全球|半导体		0	3		
+全球市场	compound	8	6	3.579	全球|市场		0	3		
+公司持股	compound+rejected	6	6	2.266	公司|持股	0	0	3		
+公司生产	compound	6	6	2.755	公司|生产		0	3		
+关注二级	compound	6	6	9.119	关注|二级		0	3		
+决策部署	compound	6	6	10.15	决策|部署		0	3		
+制造设备	compound	10	6	7.249	制造|设备		0	3		
+前一个	rejected	6	6			0	0	3		
+副司长王冠	compound	8	6	13.518	副司长|王冠		0	3		
+副总裁董事会	compound	8	6	9.842	副总裁|董事会		0	3		
+力拓	compound	15	6	8.933	力|拓		0	3		
+办发布	compound	7	6	8.959	办|发布		0	3		
+加大逆	compound	14	6	9.451	加大|逆		0	3		
+医疗科技	compound	12	6	5.899	医疗|科技		0	3		
+医药公告	compound	9	6	4.476	医药|公告		0	3		
+博拉疫情	compound	17	6	12.19	博拉|疫情		0	3		
+去化	compound	12	6	10.359	去|化		0	3		
+及其他	compound	7	6	7.9	及其|他		0	3		
+发展提供	compound	6	6	5.042	发展|提供		0	3		
+发布研	compound	11	6	6.589	发布|研		0	3		
+发布高温	compound	18	6	7.391	发布|高温		0	3		
+发行定价	compound	12	6	8.468	发行|定价		0	3		
+发行规模	rejected	6	6			0	0	3		
+发行费用	compound+rejected	6	6	7.987	发行|费用	0	0	3		
+召开会议	compound	8	6	7.605	召开|会议		0	3		
+可能导致	compound	6	6	7.371	可能|导致		0	3		
+可能遭受	compound	6	6	9.194	可能|遭受		0	3		
+合伙成立	compound	10	6	7.091	合伙|成立		0	3		
+合资公司	rejected	6	6			0	0	3		
+同期下降	compound	20	6	7.24	同期|下降		0	3		
+同比增	compound	11	6	4.241	同比|增		0	3		
+同比降幅	compound	11	6	6.505	同比|降幅		0	3		
+周期调节	compound	14	6	10.539	周期|调节		0	3		
+国务院决策	compound	6	6	11.177	国务院|决策		0	3		
+国家石油	compound	9	6	5.985	国家|石油		0	3		
+国际油价	compound+rejected	6	6	7.675	国际|油价	0	0	3		
+国际空间站	compound	16	6	10.3	国际|空间站		0	3		
+地方政府	compound+rejected	6	6	9.679	地方|政府	0	0	3		
+城市同比	compound	6	6	3.927	城市|同比		0	3		
+城市环比	compound	8	6	6.86	城市|环比		0	3		
+基础化工	compound+rejected	6	6	10.452	基础|化工	0	0	3		
+增加了	compound	6	6	3.79	增加|了		0	3		
+增募	compound	9	6	8.053	增|募		0	3		
+增资至	compound	12	6	6.325	增资|至		0	3		
+增速比	compound	7	6	6.795	增速|比		0	3		
+大单	compound	12	6	6.879	大|单		0	3		
+大幅度溢价	compound	6	6	12.465	大幅度|溢价		0	3		
+大规模进攻	compound	10	6	12.507	大规模|进攻		0	3		
+好势头	compound	8	6	10.294	好|势头		0	3		
+存储跌	compound	12	6	5.909	存储|跌		0	3		
+孙磊	compound	11	6	12.737	孙|磊		0	3		
+完成备案	compound	14	6	7.656	完成|备案		0	3		
+实施打击	compound	8	6	5.893	实施|打击		0	3		
+实施海上	compound	7	6	7.778	实施|海上		0	3		
+实验猴	compound	21	6	12.232	实验|猴		0	3		
+尚节能	compound	13	6	11.54	尚|节能		0	3		
+工银瑞信	rejected	6	6			0	0	3		
+巨人网络	compound+rejected	6	6	12.202	巨人|网络	0	0	3		
+已经结束	compound+rejected	6	6	8.868	已经|结束	0	0	3		
+市场交易价格	compound	18	6	8.017	市场|交易价格		0	3		
+市场正	compound	7	6	2.638	市场|正		0	3		
+常驻联合国	compound	12	6	12.595	常驻|联合国		0	3		
+并取得	compound	7	6	6.533	并|取得		0	3		
+并表示	compound	7	6	2.377	并|表示		0	3		
+幸福蓝海	compound	12	6	14.01	幸福|蓝海		0	3		
+影视院线	compound	16	6	12.922	影视|院线		0	3		
+德国指数	compound	9	6	6.005	德国|指数		0	3		
+总体继续	compound	11	6	8.262	总体|继续		0	3		
+恒尚	compound	14	6	11.103	恒|尚		0	3		
+成立人工智能	compound	12	6	5.504	成立|人工智能		0	3		
+我们认为	compound	8	6	6.465	我们|认为		0	3		
+打击伊朗	compound	15	6	4.553	打击|伊朗		0	3		
+报指出	compound	11	6	6.812	报|指出		0	3		
+报道美国	compound	9	6	3.954	报道|美国		0	3		
+拟发行	compound+rejected	6	6	4.952	拟|发行	0	0	3		
+持公司	compound	6	6	3.418	持|公司		0	3		
+持平一二三	compound	7	6	12.314	持平|一二三		0	3		
+持续升温	compound	8	6	7.98	持续|升温		0	3		
+持续升级	compound	9	6	5.757	持续|升级		0	3		
+持续发展	compound	6	6	3.405	持续|发展		0	3		
+持续扩大	compound	8	6	4.596	持续|扩大		0	3		
+指数收	compound	13	6	4.964	指数|收		0	3		
+指数欧	compound	11	6	6.677	指数|欧		0	3		
+指数跌	compound	17	6	4.596	指数|跌		0	3		
+据悉正	compound	12	6	7.06	据悉|正		0	3		
+提升公司	compound	6	6	2.17	提升|公司		0	3		
+提高最低	compound	6	6	9.028	提高|最低		0	3		
+收入占	compound	6	6	5.729	收入|占		0	3		
+收入同比	compound	10	6	4.38	收入|同比		0	3		
+数值孔径极	compound	10	6	11.383	数值孔径|极		0	3		
+新发展	compound	7	6	3.444	新|发展		0	3		
+新能源汽车	compound	12	6	8.756	新能源|汽车		0	3		
+易创新	compound	16	6	8.906	易|创新		0	3		
+普涨	compound+rejected	6	6	3.935	普|涨	0	0	3		
+智谱	compound	15	6	11.347	智|谱		0	3		
+有限公司拟	compound	8	6	4.652	有限公司|拟		0	3		
+服务管理	compound	7	6	5.117	服务|管理		0	3		
+期金	compound	12	6	7.121	期|金		0	3		
+本次权益	compound	6	6	8.52	本次|权益		0	3		
+朱一	compound	15	6	8.43	朱|一		0	3		
+材料销售	compound	6	6	8.351	材料|销售		0	3		
+框架协定	compound	24	6	11.567	框架|协定		0	3		
+正考虑	compound	13	6	7.61	正|考虑		0	3		
+此前报道	compound	7	6	6.217	此前|报道		0	3		
+此期间	compound	6	6	10.309	此|期间		0	3		
+此次打击	compound	6	6	7.072	此次|打击		0	3		
+水生产	compound	6	6	8.823	水|生产		0	3		
+沃什美联储	compound	12	6	4.438	沃什|美联储		0	3		
+消息人士透露	compound	10	6	9.721	消息人士|透露		0	3		
+消费品零售总额	compound	9	6	11.81	消费品|零售总额		0	3		
+澎湃新闻	compound	6	6	8.936	澎湃|新闻		0	3		
+热力燃气	compound	6	6	14.135	热力|燃气		0	3		
+物价稳定	compound	9	6	10.048	物价|稳定		0	3		
+特朗普说	compound	6	6	5.211	特朗普|说		0	3		
+环比看	compound	7	6	7.418	环比|看		0	3		
+现代化建设	compound	7	6	9.828	现代化|建设		0	3		
+现涨	compound	12	6	4.091	现|涨		0	3		
+用于治疗	compound	9	6	9.092	用于|治疗		0	3		
+用卡	rejected	6	6			0	0	3		
+用电负荷	compound	16	6	11.749	用电|负荷		0	3		
+电力热力	compound	6	6	11.294	电力|热力		0	3		
+皖能	rejected	6	6			0	0	3		
+盛美	compound	14	6	7.186	盛|美		0	3		
+目前公司	compound	10	6	2.27	目前|公司		0	3		
+目前生产	compound	9	6	5.876	目前|生产		0	3		
+相关研究	compound	8	6	4.796	相关|研究		0	3		
+相关部门	compound+rejected	6	6	5.757	相关|部门	0	0	3		
+研发投入	compound	6	6	7.47	研发|投入		0	3		
+社会消费品	compound	9	6	9.401	社会|消费品		0	3		
+社会用电量	compound	20	6	9.953	社会|用电量		0	3		
+科技副总裁	compound	9	6	6.794	科技|副总裁		0	3		
+科技涨	compound	13	6	2.339	科技|涨		0	3		
+科技科	compound	9	6	3.209	科技|科		0	3		
+科技董事长	compound	8	6	5.946	科技|董事长		0	3		
+秘书袁	compound	8	6	13.595	秘书|袁		0	3		
+积极影响	compound	6	6	6.225	积极|影响		0	3		
+稀土集团	compound	20	6	8.44	稀土|集团		0	3		
+系公司	compound	6	6	5.196	系|公司		0	3		
+紫外光刻机	compound	12	6	12.025	紫外|光刻机		0	3		
+约旦阿	compound	8	6	11.213	约旦|阿		0	3		
+线城市	compound	12	6	8.688	线|城市		0	3		
+经营情况	compound+rejected	6	6	6.805	经营|情况	0	0	3		
+经营活动	compound+rejected	6	6	7.71	经营|活动	0	0	3		
+结构性行情	compound	6	6	10.447	结构性|行情		0	3		
+继续收	compound	11	6	5.858	继续|收		0	3		
+综合指数	compound+rejected	6	6	5.655	综合|指数	0	0	3		
+罗马举行	compound	9	6	9.064	罗马|举行		0	3		
+美上海	compound	14	6	5.828	美|上海		0	3		
+美债	compound	12	6	7.026	美|债		0	3		
+美联储巴尔	compound	12	6	8.662	美联储|巴尔		0	3		
+美股存储	compound	16	6	8.27	美股|存储		0	3		
+联合国代表团	compound	11	6	11.41	联合国|代表团		0	3		
+股股	compound	10	6	3.509	股|股		0	3		
+至岁	compound	14	6	6.432	至|岁		0	3		
+至报	compound	12	6	3.06	至|报		0	3		
+花旗维持	compound	11	6	9.266	花旗|维持		0	3		
+董事长朱	compound	8	6	9.88	董事长|朱		0	3		
+衡量指标	compound	10	6	10.48	衡量|指标		0	3		
+补充流动资金	compound	7	6	12.188	补充|流动资金		0	3		
+表现活跃	compound+rejected	6	6	10.395	表现|活跃	0	0	3		
+表示美联储	compound	9	6	2.47	表示|美联储		0	3		
+袁园	compound	8	6	14.273	袁|园		0	3		
+规模最大	compound	10	6	6.364	规模|最大		0	3		
+计划实施	compound	8	6	5.104	计划|实施		0	3		
+说美军	compound	7	6	5.847	说|美军		0	3		
+请问对此	compound	6	6	12.05	请问|对此		0	3		
+调节力度	compound	14	6	11.293	调节|力度		0	3		
+谋独	compound	6	6	14.595	谋|独		0	3		
+财产安全	compound+rejected	6	6	10.518	财产|安全	0	0	3		
+贯彻落实党中央	compound	6	6	13.398	贯彻落实|党中央		0	3		
+赫尔通讯社	compound	13	6	11.844	赫尔|通讯社		0	3		
+跑赢	compound	10	6	13.01	跑|赢		0	3		
+转型升级	compound	8	6	9.158	转型|升级		0	3		
+达公告	compound	10	6	3.49	达|公告		0	3		
+迈赫尔	compound	13	6	11.481	迈|赫尔		0	3		
+进一步削弱	compound	7	6	8.692	进一步|削弱		0	3		
+进入高	compound	8	6	5.444	进入|高		0	3		
+进攻计划	compound	10	6	9.371	进攻|计划		0	3		
+远超	compound	6	6	7.132	远|超		0	3		
+逆周期	compound	14	6	8.892	逆|周期		0	3		
+通讯社消息	compound	12	6	8.05	通讯社|消息		0	3		
+通过发行	compound+rejected	6	6	5.265	通过|发行	0	0	3		
+遭受重大损失	compound	6	6	13.894	遭受|重大损失		0	3		
+重大变化	compound+rejected	6	6	7.765	重大|变化	0	0	3		
+金额合计	compound	11	6	7.857	金额|合计		0	3		
+金额超	compound	13	6	5.796	金额|超		0	3		
+金额达	compound+rejected	6	6	5.426	金额|达	0	0	3		
+防汛抢险	compound	12	6	11.249	防汛|抢险		0	3		
+防空系统	compound	9	6	9.84	防空|系统		0	3		
+阿里巴巴美股	compound	13	6	9.266	阿里巴巴|美股		0	3		
+降幅总体	compound	11	6	10.742	降幅|总体		0	3		
+集团旗下	compound	8	6	6.31	集团|旗下		0	3		
+集运指数	compound	11	6	8.784	集运|指数		0	3		
+非银	compound	7	6	8.315	非|银		0	3		
+韩国总统	compound	15	6	6.415	韩国|总统		0	3		
+预警预计	compound	8	6	5.005	预警|预计		0	3		
+领跌	compound+rejected	6	6	6.619	领|跌	0	0	3		
+高温天气	compound	10	6	10.342	高温|天气		0	3		
+一份声明	compound	7	5	9.314	一份|声明		0	3		
+上提	rejected	5	5			0	0	3		
+上涨城市	compound	13	5	6.149	上涨|城市		0	3		
+上涨美元	compound	12	5	3.809	上涨|美元		0	3		
+下跌报	compound	9	5	5.376	下跌|报		0	3		
+下跌约	compound	9	5	5.728	下跌|约		0	3		
+下降降幅	compound	11	5	7.915	下降|降幅		0	3		
+不变价格计算	compound	5	5	11.737	不变价格|计算		0	3		
+不断深化	compound	5	5	9.381	不断|深化		0	3		
+业内人士认为	compound	5	5	9.074	业内人士|认为		0	3		
+业务企	compound	10	5	6.658	业务|企		0	3		
+业务照常	compound	6	5	9.936	业务|照常		0	3		
+两岸同胞	compound	5	5	11.559	两岸|同胞		0	3		
+严重影响	compound	5	5	6.234	严重|影响		0	3		
+个股方面	compound+rejected	5	5	7.318	个股|方面	0	0	3		
+中国指数	compound	10	5	3.455	中国|指数		0	3		
+中央纪委国家	compound	10	5	9.323	中央纪委|国家		0	3		
+中方愿	compound	5	5	10.747	中方|愿		0	3		
+临床研究	compound	6	5	7.693	临床|研究		0	3		
+主席冯	compound	9	5	8.998	主席|冯		0	3		
+主要原因	compound	5	5	7.084	主要|原因		0	3		
+主要集中	compound	5	5	6.401	主要|集中		0	3		
+买入评级	compound	18	5	8.154	买入|评级		0	3		
+买断式逆	compound	16	5	11.425	买断式|逆		0	3		
+了为止	compound	7	5	7.948	了|为止		0	3		
+云南锗业	rejected	5	5			0	0	3		
+五规划	compound	7	5	10.087	五|规划		0	3		
+交易人	rejected	5	5			0	0	3		
+交易委员会	compound	9	5	6.328	交易|委员会		0	3		
+交易构成	compound	5	5	7.065	交易|构成		0	3		
+交易费用	compound	5	5	7.202	交易|费用		0	3		
+交易预计	compound	7	5	3.481	交易|预计		0	3		
+交流合作	compound	5	5	6.67	交流|合作		0	3		
+交通运输部	compound	12	5	12.479	交通运输|部		0	3		
+产供	compound	17	5	11.156	产|供		0	3		
+产能扩张	compound	8	5	8.53	产能|扩张		0	3		
+产能持续	compound	8	5	5.003	产能|持续		0	3		
+人同比	compound	11	5	3.646	人|同比		0	3		
+人士认为	compound	5	5	7.255	人士|认为		0	3		
+人工智能基础	compound	7	5	6.576	人工智能|基础		0	3		
+人工智能基础设施	compound	6	5	6.151	人工智能|基础设施		0	3		
+人工智能大	compound	9	5	4.224	人工智能|大		0	3		
+以来美国	compound	5	5	3.402	以来|美国		0	3		
+价值约	compound	7	5	6.366	价值|约		0	3		
+价格下跌	compound	9	5	6.076	价格|下跌		0	3		
+价格区间	compound	5	5	7.228	价格|区间		0	3		
+价格持续	compound	5	5	3.567	价格|持续		0	3		
+价格计算	rejected	5	5			0	0	3		
+任期至	compound	5	5	6.531	任期|至		0	3		
+伊朗军方	compound	10	5	5.911	伊朗|军方		0	3		
+伊朗实施	compound	6	5	3.399	伊朗|实施		0	3		
+伊朗总统	compound	12	5	4.568	伊朗|总统		0	3		
+伊朗战争	compound	10	5	6.595	伊朗|战争		0	3		
+伊朗达成协议	compound	7	5	6.133	伊朗|达成协议		0	3		
+伊朗迈	compound	11	5	6.37	伊朗|迈		0	3		
+会同有关部门	compound	6	5	12.572	会同|有关部门		0	3		
+伯克	compound	10	5	12.103	伯|克		0	3		
+位于约旦	compound	10	5	10.535	位于|约旦		0	3		
+低于市场	compound	7	5	5.307	低于|市场		0	3		
+住宅销售价格	compound	12	5	11.214	住宅|销售价格		0	3		
+体手机	compound	11	5	8.777	体|手机		0	3		
+使用规模	compound	10	5	6.717	使用|规模		0	3		
+供链	compound	17	5	11.951	供|链		0	3		
+供需格局	compound	7	5	11.126	供需|格局		0	3		
+供需紧张	compound	5	5	11.055	供需|紧张		0	3		
+依规	compound	5	5	9.981	依|规		0	3		
+侧大	compound	9	5	6.439	侧|大		0	3		
+俄罗斯制裁	compound	7	5	8.086	俄罗斯|制裁		0	3		
+俄美	compound	10	5	7.207	俄|美		0	3		
+保持了	compound	5	5	4.427	保持|了		0	3		
+信中国	compound	9	5	5.569	信|中国		0	3		
+信息服务	compound+rejected	5	5	3.959	信息|服务	0	0	3		
+偏高	compound	5	5	8.599	偏|高		0	3		
+做好台风	compound	8	5	10.273	做好|台风		0	3		
+健康委	compound	9	5	9.61	健康|委		0	3		
+健康稳定	compound	5	5	7.38	健康|稳定		0	3		
+储能系统	compound	5	5	8.407	储能|系统		0	3		
+儒意	compound	9	5	13.347	儒|意		0	3		
+光模块	compound	14	5	10.532	光|模块		0	3		
+光线传媒	compound	7	5	13.688	光线|传媒		0	3		
+克希尔	compound	10	5	12.951	克|希尔		0	3		
+公司含	compound	10	5	4.058	公司|含		0	3		
+公司披露	compound	9	5	2.665	公司|披露		0	3		
+公司控股	compound	8	5	3.108	公司|控股		0	3		
+公司此前	compound	9	5	3.118	公司|此前		0	3		
+公司治理	compound+rejected	5	5	3.967	公司|治理	0	0	3		
+公告拟	compound	10	5	3.762	公告|拟		0	3		
+公告显示	compound	7	5	2.459	公告|显示		0	3		
+公开发行	rejected	5	5			0	0	3		
+共同发展	compound	11	5	6.468	共同|发展		0	3		
+其中一个	compound	5	5	6.53	其中|一个		0	3		
+再次拉	compound	12	5	10.122	再次|拉		0	3		
+军事目标	compound	7	5	7.72	军事|目标		0	3		
+冯德	compound	12	5	11.27	冯|德		0	3		
+决定用	compound	7	5	8.919	决定|用		0	3		
+冶炼有色金属	compound	5	5	11.185	冶炼|有色金属		0	3		
+净投放	compound	9	5	9.001	净|投放		0	3		
+准备好	compound	14	5	9.343	准备|好		0	3		
+凌晨发表声明	compound	7	5	9.516	凌晨|发表声明		0	3		
+减灾救灾	compound	8	5	11.6	减灾|救灾		0	3		
+初创企业	compound	8	5	9.202	初创|企业		0	3		
+初步测算	compound	5	5	9.811	初步|测算		0	3		
+剑主持	compound	9	5	11.84	剑|主持		0	3		
+剑表示	compound	5	5	5.684	剑|表示		0	3		
+力服务器	compound	5	5	7.547	力|服务器		0	3		
+功夫女足	compound	11	5	13.787	功夫|女足		0	3		
+功能材料	compound	5	5	9.244	功能|材料		0	3		
+加沙地带	compound	12	5	12.913	加沙|地带		0	3		
+北交	compound	16	5	11.489	北|交		0	3		
+区域实施	compound	6	5	6.959	区域|实施		0	3		
+医药股	compound	6	5	4.399	医药|股		0	3		
+午间收盘	compound	6	5	10.405	午间|收盘		0	3		
+华天科技	compound	9	5	8.268	华天|科技		0	3		
+华峰	compound	7	5	8.764	华|峰		0	3		
+华海药业	rejected	5	5			0	0	3		
+协同发展	compound+rejected	5	5	6.233	协同|发展	0	0	3		
+卫生健康	compound	9	5	11.536	卫生|健康		0	3		
+印度央行	compound	10	5	6.027	印度|央行		0	3		
+发展动力	compound	5	5	6.364	发展|动力		0	3		
+发展带动	compound	7	5	6.816	发展|带动		0	3		
+发展改革	compound	11	5	7.194	发展|改革		0	3		
+发展注入	compound	6	5	8.02	发展|注入		0	3		
+发布关于	compound	8	5	6.174	发布|关于		0	3		
+发布暴雨	compound	15	5	7.737	发布|暴雨		0	3		
+发挥了	compound	5	5	6.03	发挥|了		0	3		
+取得新	compound	6	5	6.06	取得|新		0	3		
+受灾群众	compound	5	5	11.216	受灾|群众		0	3		
+变更新增	compound	8	5	7.82	变更|新增		0	3		
+另一个	compound	5	5	9.262	另|一个		0	3		
+召集会议	compound+rejected	5	5	10.494	召集|会议	0	0	3		
+台湾民众	compound	11	5	10.24	台湾|民众		0	3		
+合作共同	compound	5	5	5.67	合作|共同		0	3		
+合作成果	compound	5	5	7.238	合作|成果		0	3		
+合作框架	compound	11	5	7.376	合作|框架		0	3		
+合理增长	compound	5	5	5.53	合理|增长		0	3		
+同意注册	compound	5	5	9.38	同意|注册		0	3		
+同比上升	compound	12	5	5.857	同比|上升		0	3		
+含交易	compound	5	5	5.842	含|交易		0	3		
+周二公布	compound	8	5	7.875	周二|公布		0	3		
+哔哩	compound	16	5	13.595	哔|哩		0	3		
+哩哔	compound	8	5	12.595	哩|哔		0	3		
+回暖迹象	compound+rejected	5	5	12.244	回暖|迹象	0	0	3		
+国台办民进党	compound	10	5	10.702	国台办|民进党		0	3		
+国家卫生	compound	9	5	9.171	国家|卫生		0	3		
+国家监委	compound	10	5	8.121	国家|监委		0	3		
+国家防灾	compound	8	5	7.864	国家|防灾		0	3		
+国防部长赫	compound	8	5	13.465	国防部长|赫		0	3		
+地区国家	compound	7	5	5.142	地区|国家		0	3		
+基药	compound	12	5	8.897	基|药		0	3		
+塞思	compound	8	5	13.103	塞|思		0	3		
+增长制造业	compound	5	5	5.25	增长|制造业		0	3		
+增长约	compound	9	5	3.103	增长|约		0	3		
+外部势力	compound	6	5	12.197	外部|势力		0	3		
+够了	compound	9	5	8.463	够|了		0	3		
+大幅上涨	compound+rejected	5	5	4.969	大幅|上涨	0	0	3		
+大幅增加	compound	5	5	6.2	大幅|增加		0	3		
+大消费	compound	10	5	5.485	大|消费		0	3		
+大范围	compound	9	5	6.83	大|范围		0	3		
+大趋势	compound	5	5	6.666	大|趋势		0	3		
+天板	compound	17	5	7.776	天|板		0	3		
+太阳能发电	compound	9	5	11.152	太阳能|发电		0	3		
+姆岛	compound	13	5	11.803	姆|岛		0	3		
+威廉姆斯预计	compound	9	5	5.112	威廉姆斯|预计		0	3		
+媒宵禁	compound	8	5	11.309	媒|宵禁		0	3		
+存不确定性	compound	10	5	7.76	存|不确定性		0	3		
+孢子虫	compound	13	5	13.894	孢子|虫		0	3		
+学习教育	compound	9	5	11.907	学习|教育		0	3		
+完成了	compound	6	5	3.208	完成|了		0	3		
+完成新一轮	compound	8	5	6.848	完成|新一轮		0	3		
+定期报告	compound	6	5	10.306	定期|报告		0	3		
+实施空袭	compound	7	5	8.181	实施|空袭		0	3		
+实现归属于	compound	9	5	7.697	实现|归属于		0	3		
+宽基	compound	16	5	11.867	宽|基		0	3		
+小组支援	compound	8	5	11.6	小组|支援		0	3		
+小鹏	compound	14	5	10.795	小|鹏		0	3		
+尚需提交	compound	5	5	12.162	尚|需提交		0	3		
+峰测控	compound	7	5	12.477	峰|测控		0	3		
+峰集团	compound	10	5	8.007	峰|集团		0	3		
+巴林内政部	compound	10	5	11.595	巴林|内政部		0	3		
+市场价格	rejected	5	5			0	0	3		
+市场普遍	compound	5	5	6.236	市场|普遍		0	3		
+市场环境	compound	7	5	5.414	市场|环境		0	3		
+市场监管总局	compound	13	5	11.955	市场监管|总局		0	3		
+市场警示	compound	5	5	6.928	市场|警示		0	3		
+希捷	compound	5	5	11.129	希|捷		0	3		
+常态化	compound	9	5	10.891	常态|化		0	3		
+并答记者问	compound	8	5	9.048	并|答记者问		0	3		
+应急管理部	compound	7	5	11.813	应急|管理部		0	3		
+强生公司	compound	9	5	5.649	强生|公司		0	3		
+当天凌晨	compound	6	5	8.505	当天|凌晨		0	3		
+往返伊朗	compound	6	5	6.759	往返|伊朗		0	3		
+德莱恩	compound	12	5	11.385	德|莱恩		0	3		
+总理阿里	compound	7	5	8.486	总理|阿里		0	3		
+恒立	rejected	5	5			0	0	3		
+情况下	compound	8	5	6.769	情况|下		0	3		
+意电影	compound	9	5	12.195	意|电影		0	3		
+愿同	compound	5	5	10.669	愿|同		0	3		
+我认为	compound	10	5	6.489	我|认为		0	3		
+战略产业	compound	7	5	6.241	战略|产业		0	3		
+扎实推进	compound+rejected	5	5	9.491	扎实|推进	0	0	3		
+批准通知书	compound	6	5	10.44	批准|通知书		0	3		
+折合人民币	compound	7	5	9.572	折合|人民币		0	3		
+披露信息	compound	7	5	5.627	披露|信息		0	3		
+拓荆	compound	9	5	12.64	拓|荆		0	3		
+拟通过	compound	6	5	4.608	拟|通过		0	3		
+持续攀升	compound	8	5	7.588	持续|攀升		0	3		
+持续放量	compound	6	5	6.477	持续|放量		0	3		
+持续走强	compound+rejected	5	5	6.395	持续|走强	0	0	3		
+指数集体	compound	12	5	7.44	指数|集体		0	3		
+按年	rejected	5	5			0	0	3		
+排排网	compound	8	5	11.103	排排|网		0	3		
+接受采访	compound	7	5	10.662	接受|采访		0	3		
+推动算	compound	5	5	5.74	推动|算		0	3		
+推高	compound	7	5	9.085	推|高		0	3		
+提升至	compound	8	5	3.492	提升|至		0	3		
+支持小组	compound	11	5	8.817	支持|小组		0	3		
+收同比	compound	6	5	2.824	收|同比		0	3		
+收盘上涨	compound	9	5	6.087	收盘|上涨		0	3		
+改革委	compound	11	5	10.106	改革|委		0	3		
+政策举措	compound	5	5	7.388	政策|举措		0	3		
+救灾委员会	compound	8	5	9.058	救灾|委员会		0	3		
+敦促伊朗	compound	7	5	6.03	敦促|伊朗		0	3		
+数智	compound	7	5	8.373	数|智		0	3		
+文涛	compound	15	5	10.99	文|涛		0	3		
+文锋	compound	13	5	11.198	文|锋		0	3		
+新华百货	compound+rejected	5	5	14.135	新华|百货	0	0	3		
+新质	compound	5	5	5.909	新|质		0	3		
+无人机打击	compound	9	5	6.822	无人机|打击		0	3		
+无重大	compound	5	5	6.691	无|重大		0	3		
+明显高于	compound	5	5	9.281	明显|高于		0	3		
+易基	rejected	5	5			0	0	3		
+景气度	compound	6	5	9.887	景气|度		0	3		
+智算	compound	7	5	6.897	智|算		0	3		
+智能音箱	compound	12	5	9.676	智能|音箱		0	3		
+暴雨洪涝灾害	compound	10	5	11.595	暴雨|洪涝灾害		0	3		
+更加注重	compound	9	5	12.233	更加|注重		0	3		
+最新数据	compound	9	5	6.068	最新|数据		0	3		
+有关情况	compound	7	5	7.661	有关|情况		0	3		
+服务合同	compound+rejected	5	5	7.104	服务|合同	0	0	3		
+期逆	compound	11	5	8.129	期|逆		0	3		
+期间无	compound	5	5	8.092	期间|无		0	3		
+未来几天	compound	5	5	9.287	未来|几天		0	3		
+来取代	compound	7	5	10.518	来|取代		0	3		
+核心产品	compound	7	5	5.436	核心|产品		0	3		
+根据公司	compound	7	5	2.868	根据|公司		0	3		
+根据协议	compound+rejected	5	5	5.834	根据|协议	0	0	3		
+根据此前	compound	5	5	5.919	根据|此前		0	3		
+格塞	compound	8	5	12.518	格|塞		0	3		
+梁文	compound	13	5	9.976	梁|文		0	3		
+次低	rejected	5	5			0	0	3		
+止跌反弹	compound+rejected	5	5	11.405	止跌|反弹	0	0	3		
+正增长	rejected	5	5			0	0	3		
+正寻求	compound	8	5	7.418	正|寻求		0	3		
+正常内外部	compound	5	5	11.223	正常|内外部		0	3		
+正接受	compound	6	5	5.871	正|接受		0	3		
+汽车整车	compound	8	5	9.778	汽车|整车		0	3		
+沪铅	compound+rejected	5	5	10.291	沪|铅	0	0	3		
+法国指数	compound	7	5	6.745	法国|指数		0	3		
+波动剧烈	compound	7	5	9.637	波动|剧烈		0	3		
+注意防范	compound	7	5	10.347	注意|防范		0	3		
+洪水防御	compound	11	5	10.961	洪水|防御		0	3		
+海军舰艇	compound	7	5	12.232	海军|舰艇		0	3		
+海力士跌	compound	11	5	5.584	海力士|跌		0	3		
+海岸防御	compound	6	5	12.202	海岸|防御		0	3		
+消息当地	compound	8	5	5.342	消息|当地		0	3		
+消费领域	compound	5	5	5.553	消费|领域		0	3		
+涉嫌严重	compound	6	5	9.697	涉嫌|严重		0	3		
+涨纳指	compound	7	5	7.313	涨|纳指		0	3		
+涨道	compound	7	5	5.525	涨|道		0	3		
+照常办理	compound	6	5	13.202	照常|办理		0	3		
+特此提示	compound	5	5	12.872	特此|提示		0	3		
+率同比	compound	5	5	4.678	率|同比		0	3		
+王文	compound	15	5	9.919	王|文		0	3		
+环境下	compound	6	5	7.537	环境|下		0	3		
+环孢子	compound	13	5	13.425	环|孢子		0	3		
+现货价格	compound+rejected	5	5	6.597	现货|价格	0	0	3		
+甘省	compound	8	5	11.85	甘|省		0	3		
+生猪价格	compound	11	5	7.962	生猪|价格		0	3		
+用户带来	compound	5	5	8.401	用户|带来		0	3		
+用电量同比	compound	6	5	5.031	用电量|同比		0	3		
+申请破产	compound+rejected	5	5	10.577	申请|破产	0	0	3		
+申请获	compound	11	5	8.558	申请|获		0	3		
+疫情防控	compound	8	5	11.44	疫情|防控		0	3		
+监委消息	compound	8	5	7.749	监委|消息		0	3		
+监察调查	compound	7	5	9.745	监察|调查		0	3		
+盘开盘	compound	11	5	7.594	盘|开盘		0	3		
+盘收盘	compound	10	5	7.149	盘|收盘		0	3		
+目标水平	compound	7	5	7.162	目标|水平		0	3		
+相关国家	compound	5	5	3.526	相关|国家		0	3		
+相关行动	compound	6	5	5.24	相关|行动		0	3		
+看第一产业	compound	7	5	11.688	看|第一产业		0	3		
+看跌评级	compound	11	5	10.867	看跌|评级		0	3		
+知识产权产品	compound	7	5	9.41	知识产权|产品		0	3		
+研发生产	compound	6	5	6.703	研发|生产		0	3		
+私募排排	compound	8	5	11.894	私募|排排		0	3		
+科威特军方	compound	10	5	9.38	科威特|军方		0	3		
+科赫尔	compound	12	5	8.307	科|赫尔		0	3		
+积极应对	compound	5	5	8.393	积极|应对		0	3		
+积极构建	compound	5	5	8.707	积极|构建		0	3		
+稀土功能	compound	5	5	9.01	稀土|功能		0	3		
+稳定发展	compound	5	5	5.127	稳定|发展		0	3		
+突发事件管理	compound	11	5	10.264	突发事件|管理		0	3		
+第二季度净	compound	13	5	7.146	第二季度|净		0	3		
+第二季度财	compound	8	5	4.275	第二季度|财		0	3		
+第五舰队	compound	15	5	13.507	第五|舰队		0	3		
+管理支持	compound	11	5	6.573	管理|支持		0	3		
+累计上涨	compound	7	5	4.375	累计|上涨		0	3		
+累计超过	compound	5	5	4.838	累计|超过		0	3		
+纪律审查	compound	8	5	11.781	纪律|审查		0	3		
+结束了	compound	5	5	4.83	结束|了		0	3		
+继续推进	compound	9	5	6.364	继续|推进		0	3		
+网数据	compound	8	5	5.556	网|数据		0	3		
+罗马会谈	compound	10	5	11.262	罗马|会谈		0	3		
+美军第五	compound	10	5	9.51	美军|第五		0	3		
+美双方	compound	5	5	5.661	美|双方		0	3		
+美国敦促	compound	7	5	5.863	美国|敦促		0	3		
+美国福克斯	compound	10	5	7.535	美国|福克斯		0	3		
+美联储加息	compound	8	5	6.134	美联储|加息		0	3		
+美联储理事	compound	7	5	8.778	美联储|理事		0	3		
+美股三	compound	12	5	7.895	美股|三		0	3		
+群众转移	compound	6	5	10.225	群众|转移		0	3		
+职工董事	compound+rejected	5	5	12.425	职工|董事	0	0	3		
+股最低	compound	5	5	6.083	股|最低		0	3		
+股评级	compound	7	5	4.97	股|评级		0	3		
+背景下	compound	6	5	9.778	背景|下		0	3		
+能源公告	compound	9	5	4.983	能源|公告		0	3		
+至左右	compound	10	5	5.424	至|左右		0	3		
+至欧元	compound	10	5	4.243	至|欧元		0	3		
+至现	compound	10	5	3.772	至|现		0	3		
+至约	compound	7	5	2.635	至|约		0	3		
+良率	compound	9	5	11.951	良|率		0	3		
+芯片业务	compound	10	5	5.857	芯片|业务		0	3		
+英国富	compound	7	5	8.258	英国|富		0	3		
+苹果正	compound	11	5	5.733	苹果|正		0	3		
+荆科技	compound	9	5	8.268	荆|科技		0	3		
+药物临床试验	compound	7	5	10.227	药物|临床试验		0	3		
+药目录	compound	10	5	10.04	药|目录		0	3		
+董事会审议	compound	5	5	7.579	董事会|审议		0	3		
+虫病	compound	8	5	13.194	虫|病		0	3		
+行业景气	compound	5	5	7.129	行业|景气		0	3		
+行业进入	compound	7	5	6.03	行业|进入		0	3		
+表示人工智能	compound	8	5	3.019	表示|人工智能		0	3		
+表示人民	compound	6	5	4.593	表示|人民		0	3		
+表示当前	compound	7	5	4.715	表示|当前		0	3		
+表示我们	compound	8	5	3.742	表示|我们		0	3		
+表示未来	compound	6	5	3.532	表示|未来		0	3		
+表示美军	compound	5	5	2.939	表示|美军		0	3		
+袭击事件	compound	10	5	8.106	袭击|事件		0	3		
+袭击造成	compound	6	5	6.551	袭击|造成		0	3		
+规模达	compound	7	5	4.48	规模|达		0	3		
+认为随着	compound	5	5	7.074	认为|随着		0	3		
+讨论提高	compound	9	5	8.655	讨论|提高		0	3		
+记者获悉	compound	7	5	7.404	记者|获悉		0	3		
+设备更新	compound+rejected	5	5	7.757	设备|更新	0	0	3		
+说够	compound	9	5	10.539	说|够		0	3		
+豆包手机	compound	11	5	10.957	豆包|手机		0	3		
+质效	compound	6	5	11.8	质|效		0	3		
+质生产力	compound	5	5	11.248	质|生产力		0	3		
+资金净流入	compound	9	5	6.787	资金|净流入		0	3		
+赫格	compound	8	5	12.032	赫|格		0	3		
+超三星电子	compound	6	5	5.438	超|三星电子		0	3		
+超倍	compound	10	5	6.827	超|倍		0	3		
+跌佰	compound	10	5	7.008	跌|佰		0	3		
+跌海力士	compound	5	5	4.447	跌|海力士		0	3		
+跌超财	compound	5	5	4.466	跌超|财		0	3		
+跨周期	compound	13	5	10.2	跨|周期		0	3		
+达成一致	compound+rejected	5	5	7.295	达成|一致	0	0	3		
+达成合作	compound	9	5	6.815	达成|合作		0	3		
+运营阶段	compound	5	5	7.029	运营|阶段		0	3		
+还指出	compound	5	5	7.354	还|指出		0	3		
+这件事	compound	5	5	13.688	这件|事		0	3		
+进一步强化	compound	5	5	8.15	进一步|强化		0	3		
+违法目前	compound	6	5	6.57	违法|目前		0	3		
+逐步提升	compound	5	5	6.717	逐步|提升		0	3		
+重返谈判桌	compound	6	5	13.479	重返|谈判桌		0	3		
+钯连续	compound	9	5	7.891	钯|连续		0	3		
+铠侠	compound	5	5	15.273	铠|侠		0	3		
+银华	rejected	5	5			0	0	3		
+防御系统	compound	6	5	8.617	防御|系统		0	3		
+防汛抗旱	compound	8	5	11.664	防汛|抗旱		0	3		
+阿里巴巴涨	compound	6	5	5.091	阿里巴巴|涨		0	3		
+阿里扎	compound	7	5	9.688	阿里|扎		0	3		
+降幅比	compound	9	5	8.181	降幅|比		0	3		
+随着美国	compound	7	5	4.633	随着|美国		0	3		
+集体收	compound	11	5	8.123	集体|收		0	3		
+集团产业	compound	5	5	4.75	集团|产业		0	3		
+集团公告	compound	10	5	3.55	集团|公告		0	3		
+零售额同比	compound	7	5	5.164	零售额|同比		0	3		
+霍尔木兹甘	compound	11	5	14.01	霍尔木兹|甘		0	3		
+韩国芯片	compound	6	5	4.79	韩国|芯片		0	3		
+音箱作为	compound	9	5	10.804	音箱|作为		0	3		
+预期寿命	rejected	5	5			0	0	3		
+预警财	compound	5	5	3.967	预警|财		0	3		
+风口研	compound	5	5	11.572	风口|研		0	3		
+首次公开发行	rejected	5	5			0	0	3		
+首次突破	compound	9	5	8.129	首次|突破		0	3		
+高增长	rejected	5	5			0	0	3		
+高技术制造业	compound	5	5	11.507	高技术|制造业		0	3		
+高科	compound	7	5	3.856	高|科		0	3		
+高端算	compound	22	5	9.042	高端|算		0	3		
+高速发展	compound+rejected	5	5	7.757	高速|发展	0	0	3		
+鸿海	rejected	5	5			0	0	3		
+麦预计	compound	9	5	4.756	麦|预计		0	3		
+黎巴嫩南部	compound	7	5	8.894	黎巴嫩|南部		0	3		
+黎巴嫩消息人士	compound	6	5	8.807	黎巴嫩|消息人士		0	3		
+黑石集团	compound	10	5	9.44	黑石|集团		0	3		
+上市地位	compound	6	4	8.963	上市|地位		1	3		
+专用证券	compound	6	4	8.395	专用|证券		1	3		
+业绩下滑	compound	7	4	7.942	业绩|下滑		1	3		
+业绩报告	compound+rejected	5	4	4.914	业绩|报告	0	1	3		
+东吴证券	rejected	4	4			0	1	3		
+个股杠杆	compound	5	4	8.607	个股|杠杆		1	3		
+中百涨停	compound	9	4	10.328	中百|涨停		1	3		
+中长期贷款	compound	8	4	9.554	中长期|贷款		1	3		
+交易所启动	compound	8	4	8.212	交易所|启动		1	3		
+交易所收盘	rejected	4	4			0	1	3		
+交易方式减持	compound	4	4	8.447	交易方式|减持		1	3		
+人工智能投资	compound	7	4	3.996	人工智能|投资		1	3		
+从事投资	compound	4	4	7.199	从事|投资		1	3		
+份额净值	compound	5	4	12.457	份额|净值		1	3		
+优化供给	compound	4	4	8.32	优化|供给		1	3		
+伦敦金属交易所	rejected	4	4			0	1	3		
+信贷结构	compound	4	4	9.572	信贷|结构		1	3		
+债券交易	rejected	4	4			0	1	3		
+光大证券	rejected	4	4			0	1	3		
+公司利润	compound	4	4	4.049	公司|利润		1	3		
+其他货币	compound	4	4	7.226	其他|货币		1	3		
+净利润约	compound	4	4	3.468	净利润|约		1	3		
+创业投资合伙	compound	5	4	9.581	创业投资|合伙		1	3		
+利率招标	compound	4	4	9.737	利率|招标		1	3		
+利率附近	compound	4	4	7.277	利率|附近		1	3		
+券商讨论	compound	8	4	8.779	券商|讨论		1	3		
+回购价	compound	4	4	5.379	回购|价		1	3		
+回购协议	rejected	4	4			0	1	3		
+国债价格	rejected	4	4			0	1	3		
+基金净	compound	7	4	5.813	基金|净		1	3		
+增量需求	compound	8	4	6.999	增量|需求		1	3		
+增长基金	compound	11	4	4.189	增长|基金		1	3		
+外币贷款	compound	6	4	10.724	外币|贷款		1	3		
+存储需求	compound	6	4	5.611	存储|需求		1	3		
+存款余额	compound	9	4	8.613	存款|余额		1	3		
+存款要求	compound	11	4	8.492	存款|要求		1	3		
+宠股份	compound	10	4	8.506	宠|股份		1	3		
+客户需求	compound	8	4	6.441	客户|需求		1	3		
+对象发行股票	compound	14	4	12.314	对象|发行股票		1	3		
+市值蒸发	compound	5	4	11.98	市值|蒸发		1	3		
+布伦特原油期货	compound	5	4	11.309	布伦特|原油期货		1	3		
+影响股价	compound	4	4	3.77	影响|股价		1	3		
+总投资	compound+rejected	4	4	3.716	总|投资	0	1	3		
+投资成立	compound	8	4	4.709	投资|成立		1	3		
+投资活动	compound+rejected	4	4	5.309	投资|活动	0	1	3		
+投资者保护措施	compound	4	4	10.366	投资者|保护措施		1	3		
+投资长	compound	7	4	4.319	投资|长		1	3		
+投资需求	compound	4	4	3.472	投资|需求		1	3		
+担保额	rejected	4	4			0	1	3		
+担心需求	compound	4	4	9.781	担心|需求		1	3		
+拟定增	compound	7	4	10.013	拟定|增		1	3		
+推动经济	compound	4	4	5.054	推动|经济		1	3		
+推动货币	compound	4	4	5.83	推动|货币		1	3		
+提交上市	compound	8	4	8.125	提交|上市		1	3		
+提供担保	compound	6	4	8.295	提供|担保		1	3		
+收购公司	compound+rejected	5	4	2.786	收购|公司	0	1	3		
+散户投资者	compound	5	4	8.688	散户|投资者		1	3		
+方式回购	compound	5	4	5.866	方式|回购		1	3		
+最低保证金	rejected	4	4			0	1	3		
+最低存款	compound	11	4	9.902	最低|存款		1	3		
+最低成交价	compound	4	4	11.006	最低|成交价		1	3		
+有限公司股权	compound	8	4	5.595	有限公司|股权		1	3		
+服务业通胀	compound	10	4	8.331	服务业|通胀		1	3		
+服务板块	compound	10	4	5.221	服务|板块		1	3		
+期间赎回	compound	5	4	10.108	期间|赎回		1	3		
+本次减持	compound	5	4	6.325	本次|减持		1	3		
+杠杆产品	compound	4	4	5.655	杠杆|产品		1	3		
+来评估	compound	5	4	8.202	来|评估		1	3		
+板块走高	compound	16	4	8.072	板块|走高		1	3		
+欧交易所	compound	10	4	9.202	欧|交易所		1	3		
+此类杠杆	compound	4	4	10.38	此类|杠杆		1	3		
+海通证券	rejected	4	4			0	1	3		
+涨停光线	compound	5	4	9.842	涨停|光线		1	3		
+涨停古井贡	compound	5	4	8.65	涨停|古井贡		1	3		
+涨停此前	compound	5	4	5.594	涨停|此前		1	3		
+涨幅达	compound	8	4	5.314	涨幅|达		1	3		
+灾害风险	compound	9	4	8.52	灾害|风险		1	3		
+生产总值同比	compound	4	4	5.678	生产总值|同比		1	3		
+生产总值增长	compound	4	4	5.693	生产总值|增长		1	3		
+电影涨停	compound	7	4	8.813	电影|涨停		1	3		
+白银期货	compound	4	4	7.125	白银|期货		1	3		
+直接投资	rejected	4	4			0	1	3		
+相关板块	rejected	4	4			0	1	3		
+破产重组	rejected	4	4			0	1	3		
+经济板块	rejected	4	4			0	1	3		
+经济现代	compound	8	4	9.388	经济|现代		1	3		
+经济表现	rejected	4	4			0	1	3		
+经济部门	compound+rejected	4	4	5.669	经济|部门	0	1	3		
+经济金融	compound	4	4	4.753	经济|金融		1	3		
+维持利率	compound	11	4	7.496	维持|利率		1	3		
+联合银行	rejected	4	4			0	1	3		
+股价暴跌	rejected	4	4			0	1	3		
+股份比例	compound	4	4	4.453	股份|比例		1	3		
+股份用于	compound	6	4	4.556	股份|用于		1	3		
+股权并	compound	4	4	4.048	股权|并		1	3		
+股权投资基金	compound	4	4	8.595	股权|投资基金		1	3		
+股票募集	compound	4	4	6.42	股票|募集		1	3		
+股票型	compound	12	4	7.536	股票|型		1	3		
+股票溢价	compound+rejected	4	4	6.577	股票|溢价	0	1	3		
+融资成本	rejected	4	4			0	1	3		
+融资金额	rejected	4	4			0	1	3		
+西部证券	rejected	4	4			0	1	3		
+触及要约收购	compound	4	4	10.867	触及|要约收购		1	3		
+证券账户	compound	6	4	7.578	证券|账户		1	3		
+贷款增加	compound	17	4	7.554	贷款|增加		1	3		
+跌幅高达	rejected	4	4			0	1	3		
+跌深证	compound	5	4	7.7	跌|深证		1	3		
+跨境贸易	compound	6	4	9.954	跨境|贸易		1	3		
+通胀衡量	compound	6	4	8.059	通胀|衡量		1	3		
+通胀走势	compound	6	4	7.992	通胀|走势		1	3		
+通过回购	compound	5	4	4.282	通过|回购		1	3		
+配售新	rejected	4	4			0	1	3		
+金属板块	rejected	4	4			0	1	3		
+金融形势	compound+rejected	4	4	8.053	金融|形势	0	1	3		
+金融政策	compound+rejected	4	4	4.654	金融|政策	0	1	3		
+银行体系	compound+rejected	4	4	6.422	银行|体系	0	1	3		
+银行承兑	rejected	4	4			0	1	3		
+院线板块	compound	12	4	9.351	院线|板块		1	3		
+隔夜利率	compound+rejected	4	4	7.489	隔夜|利率	0	1	3		
+需求主要	compound	8	4	5.196	需求|主要		1	3		
+需求持续	compound	6	4	3.751	需求|持续		1	3		
+需求爆发	compound	6	4	7.459	需求|爆发		1	3		
+预告净利润	compound	5	4	6.413	预告|净利润		1	3		
+预告预计	compound	4	4	5.021	预告|预计		1	3		
+预计停牌	compound	4	4	4.089	预计|停牌		1	3		
+领域投资	compound	14	4	5.719	领域|投资		1	3		
+风险防范	rejected	4	4			0	1	3		
+香港上市	rejected	4	4			0	1	3		
+一个位于	compound	4	4	8.036	一个|位于		0	3		
+一个毗邻	compound	4	4	11.894	一个|毗邻		0	3		
+一名美国	compound	7	4	5.077	一名|美国		0	3		
+一季度国内	compound	4	4	7.987	一季度|国内		0	3		
+一度大跌	compound	5	4	11.747	一度|大跌		0	3		
+三部门	compound	7	4	7.384	三|部门		0	3		
+上海考察	compound	10	4	9.502	上海|考察		0	3		
+上涨此前	compound	8	4	5.051	上涨|此前		0	3		
+下周打击	compound	5	4	8.16	下周|打击		0	3		
+下游补	compound	4	4	11.652	下游|补		0	3		
+下降趋势	rejected	4	4			0	0	3		
+不会影响	compound	5	4	5.875	不会|影响		0	3		
+不利影响	compound	6	4	9.418	不利|影响		0	3		
+专项工作组	compound	8	4	10.596	专项|工作组		0	3		
+世界杯决赛	compound	10	4	12.366	世界杯|决赛		0	3		
+东北地区全力	compound	6	4	14.05	东北地区|全力		0	3		
+东证	rejected	4	4			0	0	3		
+两个区域	compound	4	4	9.055	两个|区域		0	3		
+两大	compound	4	4	4.942	两|大		0	3		
+个人资金	compound	4	4	7.273	个人|资金		0	3		
+个数比	compound	4	4	9.965	个数|比		0	3		
+中东局势	compound	6	4	9.633	中东|局势		0	3		
+中国人工智能	compound	7	4	3.412	中国|人工智能		0	3		
+中国代表	compound	8	4	6.148	中国|代表		0	3		
+中国卫星	compound	15	4	7.086	中国|卫星		0	3		
+中国大陆	compound	24	4	7.673	中国|大陆		0	3		
+中国巨石	compound	9	4	8.413	中国|巨石		0	3		
+中国科学技术	compound	6	4	8.288	中国|科学技术		0	3		
+中标方式	compound	4	4	8.55	中标|方式		0	3		
+丰控股	compound	12	4	9.53	丰|控股		0	3		
+为主线	compound	4	4	10.061	为主|线		0	3		
+为保护	rejected	4	4			0	0	3		
+为期两天	compound	5	4	13.595	为期|两天		0	3		
+主管侯赛因	compound	5	4	12.109	主管|侯赛因		0	3		
+主要产品	compound	6	4	4.41	主要|产品		0	3		
+主要内容	compound	9	4	7.595	主要|内容		0	3		
+主要受	compound	8	4	6.241	主要|受		0	3		
+主要由	rejected	4	4			0	0	3		
+之间存	compound	4	4	7.117	之间|存		0	3		
+乙二醇连续	compound	6	4	9.261	乙二醇|连续		0	3		
+了一项	compound	6	4	5.621	了|一项		0	3		
+了安全	compound	4	4	3.971	了|安全		0	3		
+了相关	compound	4	4	2.344	了|相关		0	3		
+了科威特	compound	6	4	5.003	了|科威特		0	3		
+了艘	compound	7	4	6.57	了|艘		0	3		
+了针对	compound	6	4	4.478	了|针对		0	3		
+事务合伙人	compound	5	4	13.046	事务|合伙人		0	3		
+二季度国内	compound	4	4	6.618	二季度|国内		0	3		
+二季度增速	compound	8	4	8.663	二季度|增速		0	3		
+二季度增长	compound	4	4	4.061	二季度|增长		0	3		
+互联网数据服务	compound	5	4	13.135	互联网|数据服务		0	3		
+五矿发展	rejected	4	4			0	0	3		
+交易方式累计	compound	4	4	7.885	交易方式|累计		0	3		
+产业体系	compound	4	4	6.911	产业|体系		0	3		
+产业化项目	compound	7	4	8.625	产业化|项目		0	3		
+产业看	compound	5	4	6.998	产业|看		0	3		
+产品获	compound	8	4	5.668	产品|获		0	3		
+产生影响	compound	10	4	7.714	产生|影响		0	3		
+产生积极	compound	4	4	8.347	产生|积极		0	3		
+产线	compound	9	4	9.049	产|线		0	3		
+产能去	compound	4	4	7.862	产能|去		0	3		
+产能扩建	compound	4	4	9.447	产能|扩建		0	3		
+产能预计	compound	5	4	3.825	产能|预计		0	3		
+产量同比	compound	7	4	4.253	产量|同比		0	3		
+产量增长	compound	4	4	3.461	产量|增长		0	3		
+人员受伤	compound	7	4	10.237	人员|受伤		0	3		
+人工智能应用软件	compound	4	4	8.912	人工智能|应用软件		0	3		
+人工智能数据中心	compound	5	4	5.986	人工智能|数据中心		0	3		
+人工智能模型	compound	9	4	5.409	人工智能|模型		0	3		
+人核实	compound	4	4	9.196	人|核实		0	3		
+人民城市	compound	8	4	7.828	人民|城市		0	3		
+人民币增幅	compound	4	4	7.279	人民币|增幅		0	3		
+今世缘	compound	5	4	15.273	今世|缘		0	3		
+仍将有	rejected	4	4			0	0	3		
+代工报价	compound	10	4	12.084	代工|报价		0	3		
+以上高技术	compound	4	4	9.33	以上|高技术		0	3		
+以军撤军	compound	4	4	10.478	以军|撤军		0	3		
+以军部署	compound	4	4	8.604	以军|部署		0	3		
+以来新高	compound	7	4	7.984	以来|新高		0	3		
+以色列官员	compound	4	4	6.526	以色列|官员		0	3		
+以色列官方	compound	4	4	7.975	以色列|官方		0	3		
+以色列当地	compound	5	4	6.067	以色列|当地		0	3		
+以色列目前	compound	4	4	4.62	以色列|目前		0	3		
+以色列美国	compound	4	4	2.994	以色列|美国		0	3		
+价位中标	compound	4	4	11.273	价位|中标		0	3		
+价格因素	compound	9	4	6.801	价格|因素		0	3		
+价格波动	compound+rejected	4	4	4.587	价格|波动	0	0	3		
+企业级存储	compound	6	4	9.84	企业级|存储		0	3		
+伊拉克叙利亚	compound	7	4	9.84	伊拉克|叙利亚		0	3		
+伊斯兰堡谅解	compound	6	4	13.595	伊斯兰堡|谅解		0	3		
+伊朗卫生部	compound	5	4	6.943	伊朗|卫生部		0	3		
+伊朗大规模	compound	8	4	5.993	伊朗|大规模		0	3		
+伊朗媒体	compound	10	4	4.788	伊朗|媒体		0	3		
+伊朗战事	compound	4	4	7.081	伊朗|战事		0	3		
+伊朗政权	compound	8	4	7.911	伊朗|政权		0	3		
+伊朗超过	compound	4	4	2.542	伊朗|超过		0	3		
+伊朗进行	compound	7	4	3.728	伊朗|进行		0	3		
+伊朗重返	compound	6	4	6.965	伊朗|重返		0	3		
+伊朗陆军	compound	8	4	7.496	伊朗|陆军		0	3		
+优先认购权	rejected	4	4			0	0	3		
+会同国家	compound	5	4	7.738	会同|国家		0	3		
+会议强调	compound	4	4	7.935	会议|强调		0	3		
+会议讨论	compound	10	4	8.214	会议|讨论		0	3		
+会谈结束	compound	8	4	9.686	会谈|结束		0	3		
+会谈进展	compound	4	4	9.026	会谈|进展		0	3		
+传来爆炸声	compound	7	4	11.984	传来|爆炸声		0	3		
+伦敦金	rejected	4	4			0	0	3		
+位于以色列	compound	4	4	6.818	位于|以色列		0	3		
+位于科威特	compound	5	4	8.014	位于|科威特		0	3		
+低碳	compound	4	4	8.817	低|碳		0	3		
+低轨	compound	4	4	10.765	低|轨		0	3		
+低配	compound	4	4	9.665	低|配		0	3		
+余额比	compound	8	4	6.836	余额|比		0	3		
+使用社交	compound	9	4	8.342	使用|社交		0	3		
+使用自有	compound	8	4	9.149	使用|自有		0	3		
+侠跌	compound	4	4	8.757	侠|跌		0	3		
+侯赛因克尔曼	compound	5	4	14.787	侯赛因|克尔曼		0	3		
+便利境外	compound	6	4	11.132	便利|境外		0	3		
+促进区域	compound	6	4	8.903	促进|区域		0	3		
+俄制裁	compound	8	4	9.307	俄|制裁		0	3		
+俄罗斯第一副	compound	5	4	10.244	俄罗斯|第一副		0	3		
+信息传输	compound	6	4	9.743	信息|传输		0	3		
+信息署	compound	7	4	9.813	信息|署		0	3		
+信通电子	compound	4	4	11.291	信|通电子		0	3		
+做好受灾	compound	4	4	10.572	做好|受灾		0	3		
+做好防汛	compound	8	4	9.342	做好|防汛		0	3		
+储备局	compound	4	4	11.103	储备|局		0	3		
+储能项目	compound	5	4	7.554	储能|项目		0	3		
+先进封装	compound	7	4	12.192	先进|封装		0	3		
+光纤光缆	compound	13	4	12.01	光纤|光缆		0	3		
+克尔曼普尔	compound	5	4	14.273	克尔曼|普尔		0	3		
+党组书记局长	compound	5	4	11.872	党组书记|局长		0	3		
+党组成员	compound	5	4	13.162	党组|成员		0	3		
+全力开展	compound	6	4	9.781	全力|开展		0	3		
+全国网上	compound	7	4	8.473	全国|网上		0	3		
+全面低于	compound	9	4	8.313	全面|低于		0	3		
+全面加强	compound	4	4	7.223	全面|加强		0	3		
+全面恢复	compound	8	4	7.491	全面|恢复		0	3		
+全面战略伙伴	compound	4	4	10.951	全面|战略伙伴		0	3		
+全面践行	compound	7	4	9.436	全面|践行		0	3		
+公共关系主管	compound	5	4	11.916	公共关系|主管		0	3		
+公司下属	compound	6	4	5.129	公司|下属		0	3		
+公司价值	rejected	4	4			0	0	3		
+公司前期	compound	4	4	4.755	公司|前期		0	3		
+公司增资	compound	8	4	4.833	公司|增资		0	3		
+公司开展	compound	5	4	2.248	公司|开展		0	3		
+公司控制权	compound	4	4	4.916	公司|控制权		0	3		
+公司累计	compound	6	4	2.049	公司|累计		0	3		
+公司营	compound	6	4	3.522	公司|营		0	3		
+公告持股	compound	8	4	4.061	公告|持股		0	3		
+公布数据	compound	6	4	5.063	公布|数据		0	3		
+共同推动	compound	4	4	6.249	共同|推动		0	3		
+共识其中	compound	4	4	7.323	共识|其中		0	3		
+其中北京	compound	4	4	5.153	其中|北京		0	3		
+其中国内	compound	4	4	4.886	其中|国内		0	3		
+其中提出	compound	5	4	6.838	其中|提出		0	3		
+其他地区	compound	4	4	7.082	其他|地区		0	3		
+内外部环境	compound	4	4	11.309	内外部|环境		0	3		
+内容生成	compound	4	4	11.01	内容|生成		0	3		
+再度出手	compound	4	4	12.309	再度|出手		0	3		
+再度升温	compound	5	4	10.631	再度|升温		0	3		
+军事打击	compound	8	4	7.432	军事|打击		0	3		
+军事部署	compound	4	4	8.085	军事|部署		0	3		
+军队持续	compound	5	4	7.132	军队|持续		0	3		
+冲高回落	rejected	4	4			0	0	3		
+准备工作	compound+rejected	4	4	6.596	准备|工作	0	0	3		
+减少至	compound	8	4	3.876	减少|至		0	3		
+凝聚共识	compound	6	4	11.894	凝聚|共识		0	3		
+出席参议院	compound	8	4	10.645	出席|参议院		0	3		
+击中了	compound	6	4	6.878	击中|了		0	3		
+分配预案	rejected	4	4			0	0	3		
+切换即可	compound	4	4	12.688	切换|即可		0	3		
+创始人梁	compound	5	4	11.328	创始人|梁		0	3		
+创造了	compound	4	4	6.003	创造|了		0	3		
+初步共识	compound	4	4	9.762	初步|共识		0	3		
+制定联合	compound	8	4	8.953	制定|联合		0	3		
+制造业增加值	compound	6	4	11.77	制造业|增加值		0	3		
+制造数字	compound	10	4	8.502	制造|数字		0	3		
+制造电子	compound	4	4	6.204	制造|电子		0	3		
+前提下	compound	4	4	10.33	前提|下		0	3		
+剔除食品	compound	4	4	10.951	剔除|食品		0	3		
+副总统	compound	6	4	7.59	副|总统		0	3		
+力度持续	compound	4	4	5.395	力度|持续		0	3		
+力爆发	compound	6	4	7.658	力|爆发		0	3		
+力积	compound	13	4	9.221	力|积		0	3		
+办公室应急	compound	6	4	9.041	办公室|应急		0	3		
+加力支持	compound	8	4	10.123	加力|支持		0	3		
+劲方	compound	9	4	10.59	劲|方		0	3		
+勇表示	compound	4	4	5.029	勇|表示		0	3		
+募集配套	compound	4	4	10.139	募集|配套		0	3		
+包含人工智能	compound	6	4	7.274	包含|人工智能		0	3		
+包括提高	compound	4	4	6.886	包括|提高		0	3		
+包括智能	compound	4	4	4.989	包括|智能		0	3		
+包括稀有	compound	8	4	10.323	包括|稀有		0	3		
+化工产品销售	compound	4	4	12.01	化工|产品销售		0	3		
+北证	compound	6	4	9.001	北|证		0	3		
+北部打死	compound	8	4	12.395	北部|打死		0	3		
+区域另	compound	4	4	8.686	区域|另		0	3		
+医疗服务	compound	12	4	7.271	医疗|服务		0	3		
+医药博	compound	6	4	7.459	医药|博		0	3		
+医药睿智	compound	4	4	8.43	医药|睿智		0	3		
+十年期	rejected	4	4			0	0	3		
+午评	compound	8	4	12.502	午|评		0	3		
+半导体产业	compound	4	4	5.689	半导体|产业		0	3		
+华为小艺	compound	4	4	13.787	华为|小艺		0	3		
+华联控股	compound	12	4	9.892	华联|控股		0	3		
+华鼎	rejected	4	4			0	0	3		
+协议相关	compound	4	4	4.336	协议|相关		0	3		
+南方航空	rejected	4	4			0	0	3		
+卫生部公共关系	compound	5	4	13.457	卫生部|公共关系		0	3		
+厚杰	compound	8	4	11.998	厚|杰		0	3		
+去库存	compound	5	4	8.914	去|库存		0	3		
+参保人	rejected	4	4			0	0	3		
+参保人数	rejected	4	4			0	0	3		
+参股公司	compound	9	4	6.851	参股|公司		0	3		
+参议院审议	compound	6	4	9.427	参议院|审议		0	3		
+双方围绕	compound	5	4	9.142	双方|围绕		0	3		
+双方计划	compound	4	4	5.181	双方|计划		0	3		
+双方还	compound	4	4	6.65	双方|还		0	3		
+发动导弹	compound	4	4	8.181	发动|导弹		0	3		
+发展态势	compound	4	4	7.042	发展|态势		0	3		
+发展繁荣	compound	4	4	7.187	发展|繁荣		0	3		
+发展道路	compound	4	4	7.265	发展|道路		0	3		
+发生级	compound	10	4	8.284	发生|级		0	3		
+发生超	compound	6	4	4.231	发生|超		0	3		
+发行价格	compound+rejected	4	4	4.574	发行|价格	0	0	3		
+取得积极	compound	4	4	8.273	取得|积极		0	3		
+取得阶段性	compound	6	4	11.273	取得|阶段性		0	3		
+受近期	compound	6	4	6.753	受|近期		0	3		
+变动情况	compound	5	4	7.226	变动|情况		0	3		
+可能成为	compound	7	4	6.625	可能|成为		0	3		
+可能申请	compound	6	4	7.139	可能|申请		0	3		
+司负责人	compound	7	4	9.617	司|负责人		0	3		
+各项工作	compound	4	4	7.968	各项|工作		0	3		
+合作共	compound	8	4	6.708	合作|共		0	3		
+合作推动	compound	4	4	4.856	合作|推动		0	3		
+合理区间	compound	6	4	10.418	合理|区间		0	3		
+合计持有	compound	4	4	6.278	合计|持有		0	3		
+同业拆借	rejected	4	4			0	0	3		
+同业竞争	rejected	4	4			0	0	3		
+同比下滑	compound	6	4	6.062	同比|下滑		0	3		
+同比变动	compound	7	4	5.0	同比|变动		0	3		
+同比大幅	compound	4	4	3.541	同比|大幅		0	3		
+同比扭亏为盈	compound	6	4	6.337	同比|扭亏为盈		0	3		
+向上触及	compound	6	4	10.452	向上|触及		0	3		
+否则美军	compound	5	4	9.417	否则|美军		0	3		
+听证会并	compound	8	4	7.524	听证会|并		0	3		
+告诉记者	compound	4	4	9.455	告诉|记者		0	3		
+周二表示	compound	6	4	4.552	周二|表示		0	3		
+和合	rejected	4	4			0	0	3		
+响防空警报	compound	13	4	12.071	响|防空警报		0	3		
+唐纳德特朗普	compound	5	4	9.682	唐纳德|特朗普		0	3		
+商业运营	compound	6	4	8.236	商业|运营		0	3		
+商务部部长	compound	6	4	11.858	商务部|部长		0	3		
+商品零售额	compound	12	4	9.581	商品|零售额		0	3		
+因素共同	compound	4	4	6.939	因素|共同		0	3		
+国务卿鲁	compound	6	4	12.72	国务卿|鲁		0	3		
+国家增长	compound	11	4	3.203	国家|增长		0	3		
+国家疾	compound	4	4	9.323	国家|疾		0	3		
+国家粮食	compound	5	4	8.186	国家|粮食		0	3		
+国家防总	compound	16	4	9.153	国家|防总		0	3		
+国新	compound	4	4	3.413	国|新		0	3		
+国际机构	rejected	4	4			0	0	3		
+图像理解	compound	4	4	12.951	图像|理解		0	3		
+图罗	compound	5	4	11.524	图|罗		0	3		
+地区局势	compound	7	4	8.326	地区|局势		0	3		
+地带北部	compound	9	4	12.565	地带|北部		0	3		
+地满足	compound	4	4	7.771	地|满足		0	3		
+地缘政治	compound	5	4	11.813	地缘|政治		0	3		
+地获得	compound	5	4	6.741	地|获得		0	3		
+地震震源	compound	6	4	13.202	地震|震源		0	3		
+坚持稳中求进	compound	4	4	13.01	坚持|稳中求进		0	3		
+城市个数	compound	4	4	10.936	城市|个数		0	3		
+城市理念	compound	7	4	10.422	城市|理念		0	3		
+城镇调查	compound	15	4	10.288	城镇|调查		0	3		
+基本生活	compound	4	4	9.152	基本|生活		0	3		
+基本面没	compound	4	4	9.652	基本面|没		0	3		
+增加值同比	compound	4	4	6.678	增加值|同比		0	3		
+增幅约	compound	12	4	8.29	增幅|约		0	3		
+增超	compound	7	4	4.223	增|超		0	3		
+增长二季度	compound	4	4	4.061	增长|二季度		0	3		
+增长预估	compound	5	4	5.089	增长|预估		0	3		
+增长预期	compound	8	4	2.835	增长|预期		0	3		
+多人	compound	4	4	4.123	多|人		0	3		
+多家公司	compound	6	4	4.003	多家|公司		0	3		
+多数上涨	compound	6	4	8.232	多数|上涨		0	3		
+大普	compound	10	4	5.859	大|普		0	3		
+大股指	compound	8	4	8.451	大|股指		0	3		
+大陆市场	compound	24	4	7.277	大陆|市场		0	3		
+天期	compound	7	4	6.989	天|期		0	3		
+天气影响	compound	6	4	7.581	天气|影响		0	3		
+夫秘书处	compound	5	4	14.01	夫|秘书处		0	3		
+央行截至	compound	8	4	4.687	央行|截至		0	3		
+央行数据	compound	6	4	3.65	央行|数据		0	3		
+奠定了	compound	4	4	7.463	奠定|了		0	3		
+奥飞	compound	5	4	9.65	奥|飞		0	3		
+媒体报道市场	compound	4	4	6.137	媒体报道|市场		0	3		
+子公司北京	compound	7	4	6.238	子公司|北京		0	3		
+存储代工	compound	10	4	9.914	存储|代工		0	3		
+存储概念股	compound	8	4	9.752	存储|概念股		0	3		
+存储行业	compound	6	4	5.885	存储|行业		0	3		
+季度看	compound	4	4	9.6	季度|看		0	3		
+宁波中百	compound	9	4	12.64	宁波|中百		0	3		
+安全保障	compound	4	4	7.22	安全|保障		0	3		
+安排部署	compound	7	4	9.036	安排|部署		0	3		
+安迪	compound	7	4	7.817	安|迪		0	3		
+官员证实	compound	6	4	10.03	官员|证实		0	3		
+官方尚未	compound	4	4	9.765	官方|尚未		0	3		
+定投	rejected	4	4			0	0	3		
+实施了	compound	5	4	3.518	实施|了		0	3		
+实施社	compound	6	4	8.743	实施|社		0	3		
+实现了	compound	4	4	3.15	实现|了		0	3		
+实现归	compound	6	4	8.474	实现|归		0	3		
+实现扭亏为盈	compound	9	4	9.204	实现|扭亏为盈		0	3		
+实益达	rejected	4	4			0	0	3		
+审核委员会	compound	11	4	9.295	审核|委员会		0	3		
+宣布达成	compound	7	4	7.164	宣布|达成		0	3		
+密集披露	compound	10	4	9.087	密集|披露		0	3		
+富瑞	compound	8	4	8.807	富|瑞		0	3		
+导弹袭击	compound	6	4	7.158	导弹|袭击		0	3		
+封板	compound	8	4	9.44	封|板		0	3		
+小微	compound	9	4	8.385	小|微		0	3		
+小艺大	compound	4	4	9.152	小艺|大		0	3		
+尚未实施	compound	4	4	7.198	尚未|实施		0	3		
+局长艾萨克	compound	4	4	13.01	局长|艾萨克		0	3		
+展开合作	compound	7	4	7.724	展开|合作		0	3		
+展开无人机	compound	5	4	8.551	展开|无人机		0	3		
+属于异常	compound	4	4	9.063	属于|异常		0	3		
+山洪灾害	compound	20	4	12.349	山洪|灾害		0	3		
+岁以下	compound	5	4	10.172	岁|以下		0	3		
+工业发电量	compound	16	4	9.88	工业|发电量		0	3		
+工业机器人	compound	7	4	7.036	工业|机器人		0	3		
+工作财	compound	4	4	2.582	工作|财		0	3		
+左右巴林	compound	7	4	8.595	左右|巴林		0	3		
+巴尔人工智能	compound	8	4	8.796	巴尔|人工智能		0	3		
+巴菲特表示	compound	8	4	6.869	巴菲特|表示		0	3		
+市场出现	compound	6	4	4.534	市场|出现		0	3		
+市场监督管理	compound	7	4	7.944	市场|监督管理		0	3		
+市场竞争力	compound	5	4	6.307	市场|竞争力		0	3		
+市场资金	compound	4	4	2.307	市场|资金		0	3		
+市场销售额	compound	6	4	5.059	市场|销售额		0	3		
+希望通过	compound	4	4	6.506	希望|通过		0	3		
+带动下	compound	4	4	7.226	带动|下		0	3		
+带动数据中心	compound	6	4	8.92	带动|数据中心		0	3		
+带来智能	compound	4	4	5.745	带来|智能		0	3		
+平开	rejected	4	4			0	0	3		
+平衡状态	compound	8	4	10.679	平衡|状态		0	3		
+并实施	compound	4	4	3.781	并|实施		0	3		
+并实现	compound	8	4	4.735	并|实现		0	3		
+并推进	compound	4	4	4.082	并|推进		0	3		
+并签署	compound	4	4	4.215	并|签署		0	3		
+并补充	compound	4	4	6.003	并|补充		0	3		
+并认为	compound	4	4	4.293	并|认为		0	3		
+库存减少	compound	23	4	8.837	库存|减少		0	3		
+库存增加	compound	7	4	6.897	库存|增加		0	3		
+库存股	rejected	4	4			0	0	3		
+应用软件开发	compound	4	4	11.337	应用软件|开发		0	3		
+应用间	compound	4	4	9.96	应用|间		0	3		
+康达	rejected	4	4			0	0	3		
+延续涨势	compound	8	4	10.94	延续|涨势		0	3		
+延长至	compound	8	4	6.517	延长|至		0	3		
+开始实施	compound+rejected	4	4	5.988	开始|实施	0	0	3		
+开展合作	compound+rejected	4	4	4.698	开展|合作	0	0	3		
+开展防汛	compound	6	4	7.172	开展|防汛		0	3		
+开盘涨跌	compound	8	4	10.39	开盘|涨跌		0	3		
+当前全球	compound	5	4	5.979	当前|全球		0	3		
+形成了	compound	4	4	5.605	形成|了		0	3		
+征收通行费	compound	5	4	13.688	征收|通行费		0	3		
+微信	compound	14	4	8.741	微|信		0	3		
+总书记关于	compound	5	4	9.691	总书记|关于		0	3		
+总体来看	compound	4	4	8.482	总体|来看		0	3		
+总净	compound	6	4	5.306	总|净		0	3		
+总理扎	compound	5	4	8.901	总理|扎		0	3		
+总理曼	compound	5	4	9.053	总理|曼		0	3		
+总销售额	compound	4	4	6.192	总|销售额		0	3		
+恢复交易	compound	8	4	6.328	恢复|交易		0	3		
+恰巴哈尔	compound	8	4	14.595	恰|巴哈尔		0	3		
+情感陪伴	compound	4	4	13.273	情感|陪伴		0	3		
+惠科	compound	15	4	7.318	惠|科		0	3		
+成都路桥	rejected	4	4			0	0	3		
+我们必须	compound	8	4	7.728	我们|必须		0	3		
+我说	compound	6	4	5.452	我|说		0	3		
+战情室	compound	5	4	15.01	战情|室		0	3		
+战略伙伴关系	compound	4	4	12.64	战略伙伴|关系		0	3		
+战略发展	rejected	4	4			0	0	3		
+截至收盘	compound	5	4	5.802	截至|收盘		0	3		
+戴厚	compound	8	4	13.617	戴|厚		0	3		
+所得款项	rejected	4	4			0	0	3		
+所有条款	compound	4	4	11.688	所有|条款		0	3		
+手订单	compound	12	4	9.491	手|订单		0	3		
+打击地区	compound	6	4	5.756	打击|地区		0	3		
+打击并	compound	4	4	3.613	打击|并		0	3		
+打击美军	compound	8	4	5.66	打击|美军		0	3		
+打击财	compound	4	4	2.686	打击|财		0	3		
+扣除发行	compound	4	4	8.609	扣除|发行		0	3		
+执行事务	compound	5	4	10.544	执行|事务		0	3		
+扩大内需优化	compound	4	4	10.39	扩大内需|优化		0	3		
+扩大高水平	compound	6	4	8.889	扩大|高水平		0	3		
+技术服务	compound	4	4	4.383	技术|服务		0	3		
+技术领域	compound	4	4	4.962	技术|领域		0	3		
+投入生产	compound	7	4	7.503	投入|生产		0	3		
+投入约	compound	4	4	5.446	投入|约		0	3		
+投票通过	compound	7	4	8.313	投票|通过		0	3		
+抗旱指挥部	compound	7	4	14.402	抗旱|指挥部		0	3		
+抢险排涝	compound	6	4	13.372	抢险|排涝		0	3		
+报价上调	compound	10	4	9.244	报价|上调		0	3		
+报道说	compound	5	4	5.732	报道|说		0	3		
+披露事项	compound	5	4	6.478	披露|事项		0	3		
+招金	rejected	4	4			0	0	3		
+持续低迷	compound	4	4	7.173	持续|低迷		0	3		
+持续航空	compound	8	4	5.713	持续|航空		0	3		
+持续迭代	compound	5	4	7.98	持续|迭代		0	3		
+持评级	compound	9	4	7.867	持|评级		0	3		
+指数收盘	compound	8	4	5.835	指数|收盘		0	3		
+排涝工作	compound	6	4	9.833	排涝|工作		0	3		
+接受中央纪委	compound	5	4	10.762	接受|中央纪委		0	3		
+接近翻倍	compound	5	4	11.968	接近|翻倍		0	3		
+控制局	compound	7	4	8.266	控制|局		0	3		
+控制智能家居	compound	4	4	11.366	控制|智能家居		0	3		
+控局	compound	4	4	8.33	控|局		0	3		
+控股有限公司	compound+rejected	4	4	4.7	控股|有限公司	0	0	3		
+推出针对	compound	5	4	7.08	推出|针对		0	3		
+推进城市更新	compound	7	4	10.266	推进|城市更新		0	3		
+推进算	compound	6	4	5.956	推进|算		0	3		
+提供搜索	compound	6	4	9.617	提供|搜索		0	3		
+提高芯片	compound	9	4	7.341	提高|芯片		0	3		
+搜索功能	compound	8	4	11.425	搜索|功能		0	3		
+搬起石头砸	compound	8	4	14.595	搬起|石头砸		0	3		
+摩尔线程	compound	7	4	14.787	摩尔|线程		0	3		
+撤军调整	compound	4	4	8.893	撤军|调整		0	3		
+撤出伊拉克	compound	9	4	10.372	撤出|伊拉克		0	3		
+操作量	compound	16	4	8.518	操作|量		0	3		
+支持伊拉克	compound	8	4	7.053	支持|伊拉克		0	3		
+支持吉林	compound	8	4	8.087	支持|吉林		0	3		
+收入持续增长	compound	6	4	9.778	收入|持续增长		0	3		
+收盘恒生指数	compound	6	4	9.405	收盘|恒生指数		0	3		
+改造升级	compound	4	4	9.617	改造|升级		0	3		
+敌对无人机	compound	7	4	11.087	敌对|无人机		0	3		
+救灾工作	compound	8	4	8.149	救灾|工作		0	3		
+数据中心企业级	compound	6	4	10.762	数据中心|企业级		0	3		
+数据公布	compound	5	4	4.8	数据|公布		0	3		
+数据截至	compound	6	4	3.708	数据|截至		0	3		
+数据来看	compound	6	4	5.878	数据|来看		0	3		
+文化中国	compound	5	4	6.217	文化|中国		0	3		
+文旅	compound	5	4	10.557	文|旅		0	3		
+断链	compound	4	4	11.922	断|链		0	3		
+新一轮空袭	compound	11	4	10.193	新一轮|空袭		0	3		
+新一轮谈判	compound	4	4	7.733	新一轮|谈判		0	3		
+新产品	compound	6	4	3.197	新|产品		0	3		
+新加坡航空	compound	12	4	10.055	新加坡|航空		0	3		
+新天	rejected	4	4			0	0	3		
+新建商品住宅	compound	18	4	11.071	新建|商品住宅		0	3		
+新材料技术	compound	4	4	8.25	新材料|技术		0	3		
+新模式	compound	7	4	6.475	新|模式		0	3		
+新闻频道专访	compound	7	4	13.647	新闻频道|专访		0	3		
+新项目	compound	5	4	3.512	新|项目		0	3		
+新高总	compound	5	4	6.762	新高|总		0	3		
+方医药	compound	9	4	7.6	方|医药		0	3		
+方式购买	compound	5	4	8.702	方式|购买		0	3		
+方面发布	compound	5	4	4.429	方面|发布		0	3		
+施策	compound	4	4	15.273	施|策		0	3		
+旗下公司	compound	7	4	3.681	旗下|公司		0	3		
+无屏幕	compound	4	4	10.733	无|屏幕		0	3		
+显示贝	compound	8	4	5.841	显示|贝		0	3		
+显著增长	compound	8	4	5.693	显著|增长		0	3		
+显著提升	compound	6	4	7.44	显著|提升		0	3		
+普微	compound	10	4	7.944	普|微		0	3		
+普遍猜测	compound	4	4	12.88	普遍|猜测		0	3		
+智能体验	compound	4	4	6.975	智能|体验		0	3		
+智能提供	compound	6	4	5.283	智能|提供		0	3		
+智能终端	compound	6	4	7.453	智能|终端		0	3		
+暂无回应	compound	4	4	9.135	暂无|回应		0	3		
+曼到访	compound	4	4	11.67	曼|到访		0	3		
+曼图	compound	5	4	10.769	曼|图		0	3		
+最大负荷	compound	6	4	8.012	最大|负荷		0	3		
+最近一期	compound	4	4	12.617	最近|一期		0	3		
+有所回落	compound	4	4	8.545	有所|回落		0	3		
+有所提升	compound+rejected	4	4	6.855	有所|提升	0	0	3		
+有所缓解	compound	6	4	10.951	有所|缓解		0	3		
+有效期至	compound	5	4	7.232	有效期|至		0	3		
+有望成为	rejected	4	4			0	0	3		
+有望达到	compound	6	4	7.538	有望|达到		0	3		
+有望进一步	compound	4	4	6.379	有望|进一步		0	3		
+服务零售额	compound	13	4	7.697	服务|零售额		0	3		
+期临床试验	compound	7	4	8.56	期|临床试验		0	3		
+期内公司	compound	4	4	4.833	期内|公司		0	3		
+期银	compound	8	4	8.196	期|银		0	3		
+未来几个	compound	7	4	9.773	未来|几个		0	3		
+本届世界杯	compound	6	4	11.536	本届|世界杯		0	3		
+本次发行	compound+rejected	4	4	5.279	本次|发行	0	0	3		
+本集团	compound	9	4	6.587	本|集团		0	3		
+条河流	compound	8	4	12.087	条|河流		0	3		
+来水	compound	5	4	8.679	来|水		0	3		
+杰富	compound	8	4	9.214	杰|富		0	3		
+板迪	compound	7	4	7.154	板|迪		0	3		
+标的公司	compound	6	4	5.196	标的|公司		0	3		
+株冶集团	rejected	4	4			0	0	3		
+核准签发	compound	6	4	13.858	核准|签发		0	3		
+核查公司	compound	4	4	5.003	核查|公司		0	3		
+根据市场	compound	8	4	4.364	根据|市场		0	3		
+森特	compound	12	4	10.113	森|特		0	3		
+概念股大	compound	6	4	7.649	概念股|大		0	3		
+欧元上调	compound	8	4	6.518	欧元|上调		0	3		
+欧洲斯托克	compound	6	4	11.572	欧洲|斯托克		0	3		
+正能量	compound	4	4	8.311	正|能量		0	3		
+此外公司	compound	4	4	3.645	此外|公司		0	3		
+每吨美元	compound	8	4	8.127	每吨|美元		0	3		
+比一季度	compound	6	4	7.965	比|一季度		0	3		
+比表示	compound	7	4	3.295	比|表示		0	3		
+毗邻以军	compound	4	4	12.385	毗邻|以军		0	3		
+气温超过	compound	8	4	8.355	气温|超过		0	3		
+水位米	compound	6	4	10.27	水位|米		0	3		
+水利委员会	compound	11	4	10.425	水利|委员会		0	3		
+永久实行	compound	9	4	13.257	永久|实行		0	3		
+江丰电子	compound	8	4	10.127	江丰|电子		0	3		
+汽车制造商	compound	4	4	9.067	汽车|制造商		0	3		
+汽车科技	compound	6	4	4.496	汽车|科技		0	3		
+沃什还	compound	4	4	4.915	沃什|还		0	3		
+河流水位	compound	11	4	11.653	河流|水位		0	3		
+油气出口	compound	7	4	10.185	油气|出口		0	3		
+治理结构	compound	4	4	8.537	治理|结构		0	3		
+波动加剧	compound	5	4	7.929	波动|加剧		0	3		
+波动期间	compound	4	4	7.451	波动|期间		0	3		
+注册登记	rejected	4	4			0	0	3		
+消息截至	compound	7	4	4.155	消息|截至		0	3		
+消息欧盟	compound	8	4	6.006	消息|欧盟		0	3		
+消息美军	compound	6	4	4.358	消息|美军		0	3		
+消费品零售额	compound	11	4	10.456	消费品|零售额		0	3		
+消费新	compound	10	4	5.13	消费|新		0	3		
+涉及其他	compound	4	4	8.645	涉及|其他		0	3		
+涨丙烯	compound	5	4	7.287	涨|丙烯		0	3		
+涨沪	compound	12	4	5.246	涨|沪		0	3		
+涨海力士	compound	6	4	3.596	涨|海力士		0	3		
+涨苯乙烯	compound	5	4	7.117	涨|苯乙烯		0	3		
+涨钯	compound	7	4	5.818	涨|钯		0	3		
+深指数	compound	7	4	5.974	深|指数		0	3		
+熊猫债	compound	11	4	10.382	熊猫|债		0	3		
+特别工作组	compound	7	4	10.494	特别|工作组		0	3		
+特朗普伊朗	compound	8	4	3.168	特朗普|伊朗		0	3		
+特殊项目	rejected	4	4			0	0	3		
+率先完成	compound	7	4	8.039	率先|完成		0	3		
+现代服务	compound	8	4	9.055	现代|服务		0	3		
+现金等价物	compound+rejected	4	4	12.273	现金|等价物	0	0	3		
+现金购买	rejected	4	4			0	0	3		
+班普尔	compound	5	4	13.273	班|普尔		0	3		
+生产基地	compound	5	4	8.129	生产|基地		0	3		
+生活保障	compound	4	4	8.854	生活|保障		0	3		
+生猪市场	compound	6	4	5.534	生猪|市场		0	3		
+生益科技	rejected	4	4			0	0	3		
+用户无需	compound	4	4	9.688	用户|无需		0	3		
+电公告	compound	6	4	4.097	电|公告		0	3		
+电协同	compound	10	4	8.523	电|协同		0	3		
+电子拟	compound	8	4	5.769	电子|拟		0	3		
+电科技	compound	7	4	4.205	电|科技		0	3		
+电网负荷	compound	5	4	9.64	电网|负荷		0	3		
+界面新闻	compound	6	4	8.936	界面|新闻		0	3		
+疾病预防	compound	7	4	12.984	疾病|预防		0	3		
+益诺思	compound	6	4	13.507	益|诺思		0	3		
+盘中一度	compound	4	4	8.81	盘中|一度		0	3		
+盘中宝	compound	4	4	9.588	盘中|宝		0	3		
+盘中震荡	compound	5	4	7.81	盘中|震荡		0	3		
+目前以色列	compound	4	4	4.62	目前|以色列		0	3		
+目前控制	compound	4	4	5.31	目前|控制		0	3		
+目前经营	compound	4	4	5.047	目前|经营		0	3		
+目前预计	compound	5	4	2.747	目前|预计		0	3		
+直接体验	compound	4	4	9.765	直接|体验		0	3		
+相关产品	compound	5	4	3.613	相关|产品		0	3		
+相关人员	compound+rejected	4	4	6.118	相关|人员	0	0	3		
+相关企业	compound	5	4	3.405	相关|企业		0	3		
+相关信息	compound	4	4	4.209	相关|信息		0	3		
+相关行业	compound+rejected	4	4	3.936	相关|行业	0	0	3		
+看二季度	compound	4	4	7.733	看|二季度		0	3		
+短期流动性	compound	6	4	9.255	短期|流动性		0	3		
+石头砸自己	compound	8	4	13.135	石头砸|自己		0	3		
+石药创新	compound	4	4	10.228	石药|创新		0	3		
+研发创新	compound	8	4	6.584	研发|创新		0	3		
+硬件产品	compound	8	4	7.41	硬件|产品		0	3		
+硬科技	compound	10	4	7.268	硬|科技		0	3		
+礼来	compound	13	4	10.88	礼|来		0	3		
+社交平台	compound	7	4	7.131	社交|平台		0	3		
+社会发展	compound	4	4	5.025	社会|发展		0	3		
+禁止岁	compound	5	4	10.309	禁止|岁		0	3		
+福克斯新闻频道	compound	9	4	13.894	福克斯|新闻频道		0	3		
+离岸人民币	compound	10	4	9.708	离岸|人民币		0	3		
+科伦药业	rejected	4	4			0	0	3		
+科公告	compound	6	4	2.739	科|公告		0	3		
+科学技术大学	compound	6	4	13.18	科学技术|大学		0	3		
+科技战略	compound	7	4	3.926	科技|战略		0	3		
+科技新	compound	8	4	2.47	科技|新		0	3		
+秘书处方面	compound	5	4	10.55	秘书处|方面		0	3		
+稀土有限公司	compound	9	4	7.443	稀土|有限公司		0	3		
+空袭打死	compound	4	4	10.833	空袭|打死		0	3		
+空间站运行	compound	8	4	9.922	空间站|运行		0	3		
+第一副总理	compound	5	4	10.808	第一副|总理		0	3		
+等方式	rejected	4	4			0	0	3		
+等项目	rejected	4	4			0	0	3		
+签署框架	compound	4	4	6.904	签署|框架		0	3		
+算电	compound	10	4	6.789	算|电		0	3		
+管产品	compound	18	4	7.673	管|产品		0	3		
+管理需要	compound	4	4	6.134	管理|需要		0	3		
+类商品	compound	8	4	9.026	类|商品		0	3		
+紫外光刻	compound	6	4	12.932	紫外|光刻		0	3		
+累计达到	compound	4	4	5.564	累计|达到		0	3		
+级地震	compound	10	4	10.88	级|地震		0	3		
+纳指涨	compound	5	4	6.828	纳指|涨		0	3		
+结束消息人士	compound	8	4	8.968	结束|消息人士		0	3		
+继续发布	compound	9	4	4.887	继续|发布		0	3		
+继续增加	compound	4	4	4.903	继续|增加		0	3		
+继续直到	compound	6	4	9.575	继续|直到		0	3		
+网上商品	compound	11	4	10.193	网上|商品		0	3		
+网络安全协调	compound	10	4	11.032	网络安全|协调		0	3		
+罕见地	compound	5	4	9.491	罕见|地		0	3		
+罗夫	compound	5	4	12.332	罗|夫		0	3		
+美中央	compound	7	4	5.608	美|中央		0	3		
+美军基地发动	compound	8	4	9.553	美军基地|发动		0	3		
+美军基地展开	compound	5	4	9.971	美军基地|展开		0	3		
+美军袭击	compound	6	4	5.117	美军|袭击		0	3		
+美国原油	compound	13	4	4.872	美国|原油		0	3		
+美国提出	compound	6	4	5.106	美国|提出		0	3		
+美国撕毁	compound	5	4	7.913	美国|撕毁		0	3		
+美国海军	compound	9	4	6.498	美国|海军		0	3		
+美国能源信息	compound	7	4	10.328	美国能源|信息		0	3		
+美国运通	rejected	4	4			0	0	3		
+美银	compound	12	4	7.47	美|银		0	3		
+联合中国	compound	7	4	4.956	联合|中国		0	3		
+联合计划	compound	8	4	5.816	联合|计划		0	3		
+联电	compound+rejected	4	4	6.702	联|电	0	0	3		
+股本最高	compound	4	4	6.728	股本|最高		0	3		
+股派发	compound	4	4	6.984	股|派发		0	3		
+胁迫施压	compound	4	4	13.465	胁迫|施压		0	3		
+能力建设	compound	8	4	6.617	能力|建设		0	3		
+脱钩断	compound	4	4	15.01	脱钩|断		0	3		
+至低	compound	4	4	3.887	至|低		0	3		
+至智能	compound	9	4	3.161	至|智能		0	3		
+至每吨	compound	8	4	7.325	至|每吨		0	3		
+舍得酒业	compound	9	4	14.273	舍得|酒业		0	3		
+航空燃料	compound	10	4	10.126	航空|燃料		0	3		
+艘俄罗斯	compound	10	4	9.544	艘|俄罗斯		0	3		
+艾萨克曼	compound	4	4	12.84	艾萨克|曼		0	3		
+苯乙烯连续	compound	5	4	8.828	苯乙烯|连续		0	3		
+苹果公司罕见	compound	5	4	12.998	苹果公司|罕见		0	3		
+茨表示	compound	9	4	5.965	茨|表示		0	3		
+药业公告	compound	8	4	6.428	药业|公告		0	3		
+药物研发	compound	6	4	8.448	药物|研发		0	3		
+药物获批	compound	5	4	10.437	药物|获批		0	3		
+莱德第二季度	compound	14	4	9.002	莱德|第二季度		0	3		
+获得看跌	compound	5	4	10.248	获得|看跌		0	3		
+获证监会	compound	5	4	10.175	获|证监会		0	3		
+落地进程	compound	4	4	9.892	落地|进程		0	3		
+董事会主席	rejected	4	4			0	0	3		
+蔚来	compound	15	4	10.88	蔚|来		0	3		
+行业人士	compound	4	4	6.149	行业|人士		0	3		
+行业供需	compound	5	4	7.423	行业|供需		0	3		
+行业发展	compound	4	4	3.896	行业|发展		0	3		
+行业政策	compound	4	4	4.334	行业|政策		0	3		
+行业首个	compound	9	4	8.271	行业|首个		0	3		
+补充说	compound	4	4	7.495	补充|说		0	3		
+表示乌克兰	compound	7	4	4.385	表示|乌克兰		0	3		
+表示初步	compound	4	4	4.869	表示|初步		0	3		
+表示央行	compound	4	4	2.134	表示|央行		0	3		
+表示愿	compound	4	4	6.117	表示|愿		0	3		
+表示此	compound	4	4	5.532	表示|此		0	3		
+表示这些	compound	4	4	4.416	表示|这些		0	3		
+表示这家	compound	4	4	4.051	表示|这家		0	3		
+表示韩国	compound	7	4	2.935	表示|韩国		0	3		
+西部数据跌	compound	4	4	8.757	西部数据|跌		0	3		
+覆铜板	compound	11	4	14.135	覆|铜板		0	3		
+规模化应用	compound	4	4	9.697	规模化|应用		0	3		
+规模增量	compound	10	4	7.428	规模|增量		0	3		
+规模较小	rejected	4	4			0	0	3		
+规级	compound	4	4	7.475	规|级		0	3		
+计划国际	compound	8	4	5.076	计划|国际		0	3		
+计划尚未	compound	4	4	6.241	计划|尚未		0	3		
+计划推出	compound	7	4	5.911	计划|推出		0	3		
+计划相关	compound	5	4	3.574	计划|相关		0	3		
+认为俄罗斯	compound	8	4	7.167	认为|俄罗斯		0	3		
+认购权	rejected	4	4			0	0	3		
+认购金额	compound	10	4	9.985	认购|金额		0	3		
+训练推理	compound	4	4	14.202	训练|推理		0	3		
+记录显示	rejected	4	4			0	0	3		
+记者今天	compound	6	4	7.018	记者|今天		0	3		
+记者提问	compound	6	4	8.455	记者|提问		0	3		
+记者李	compound	4	4	6.87	记者|李		0	3		
+许可协议	compound	14	4	9.507	许可|协议		0	3		
+设备总	compound	4	4	4.865	设备|总		0	3		
+设立两个	compound	4	4	9.652	设立|两个		0	3		
+评价体系	rejected	4	4			0	0	3		
+评级下调	compound	4	4	6.889	评级|下调		0	3		
+诉讼仲裁	compound	9	4	12.55	诉讼|仲裁		0	3		
+该事件	rejected	4	4			0	0	3		
+说他	compound	4	4	5.359	说|他		0	3		
+说我	compound	4	4	4.867	说|我		0	3		
+请注意	compound	4	4	10.347	请|注意		0	3		
+诸多挑战	compound	4	4	13.425	诸多|挑战		0	3		
+调整军事	compound	4	4	7.072	调整|军事		0	3		
+调整至	compound	6	4	3.7	调整|至		0	3		
+调查失业率	compound	20	4	10.259	调查|失业率		0	3		
+调查显示	compound	6	4	4.878	调查|显示		0	3		
+谈判已经	compound	4	4	8.283	谈判|已经		0	3		
+谈判桌否则	compound	5	4	13.916	谈判桌|否则		0	3		
+谢赫伊萨	compound	5	4	15.273	谢赫|伊萨		0	3		
+豫能	rejected	4	4			0	0	3		
+负荷攀升	compound	5	4	10.202	负荷|攀升		0	3		
+负责人王冠	compound	7	4	11.325	负责人|王冠		0	3		
+负责人表示	compound	4	4	4.947	负责人|表示		0	3		
+贡献率超过	compound	6	4	9.318	贡献率|超过		0	3		
+财达	rejected	4	4			0	0	3		
+货物收取	compound	4	4	12.177	货物|收取		0	3		
+购买上海	compound	11	4	8.376	购买|上海		0	3		
+资金从事	compound	4	4	7.507	资金|从事		0	3		
+资金支持	compound	4	4	4.445	资金|支持		0	3		
+资金规模	compound+rejected	4	4	3.887	资金|规模	0	0	3		
+超出预期	compound	8	4	8.607	超出|预期		0	3		
+超大规模市场	compound	4	4	7.137	超大规模|市场		0	3		
+超现	compound	8	4	4.175	超|现		0	3		
+超过人	compound	4	4	4.242	超过|人		0	3		
+超过属于	compound	4	4	7.733	超过|属于		0	3		
+跌希	compound	4	4	6.991	跌|希		0	3		
+跌拓	compound	8	4	7.125	跌|拓		0	3		
+跌法国	compound	5	4	6.313	跌|法国		0	3		
+跌深成指	compound	5	4	8.593	跌|深成指		0	3		
+跌西部数据	compound	4	4	8.757	跌|西部数据		0	3		
+跌铠	compound	4	4	8.757	跌|铠		0	3		
+跌闪迪	compound	5	4	6.593	跌|闪迪		0	3		
+跑赢大市	rejected	4	4			0	0	3		
+践行人民	compound	7	4	9.971	践行|人民		0	3		
+转移至	compound	5	4	5.278	转移|至		0	3		
+转移避险	compound	7	4	11.747	转移|避险		0	3		
+转让协议	compound+rejected	4	4	7.368	转让|协议	0	0	3		
+轮会谈	compound	4	4	9.511	轮|会谈		0	3		
+达到了	compound	4	4	3.971	达到|了		0	3		
+达到创纪录	compound	4	4	8.643	达到|创纪录		0	3		
+达成初步	compound	4	4	8.217	达成|初步		0	3		
+运营数据	compound	8	4	5.389	运营|数据		0	3		
+运行拟	compound	8	4	5.98	运行|拟		0	3		
+运输货物	compound	4	4	10.177	运输|货物		0	3		
+运输通道	compound	4	4	10.103	运输|通道		0	3		
+近至	compound	8	4	3.588	近|至		0	3		
+进一步加剧	compound	4	4	7.399	进一步|加剧		0	3		
+进一步加强	compound	4	4	6.801	进一步|加强		0	3		
+进一步增强	rejected	4	4			0	0	3		
+进一步完善	compound	5	4	8.15	进一步|完善		0	3		
+进一步扩大	compound	4	4	5.145	进一步|扩大		0	3		
+进一步拓展	compound	4	4	7.243	进一步|拓展		0	3		
+进一步提升	compound	4	4	5.111	进一步|提升		0	3		
+进一步深化	compound	4	4	7.721	进一步|深化		0	3		
+进行投票	rejected	4	4			0	0	3		
+连续跌	compound	17	4	5.247	连续|跌		0	3		
+透露双方	compound	4	4	7.881	透露|双方		0	3		
+逐步推进以军	compound	4	4	12.385	逐步推进|以军		0	3		
+逐步显现	compound	4	4	10.228	逐步|显现		0	3		
+通信公告	compound	5	4	5.75	通信|公告		0	3		
+通过永久	compound	9	4	9.435	通过|永久		0	3		
+造成伊朗	compound	12	4	5.6	造成|伊朗		0	3		
+部长王	compound	6	4	9.465	部长|王		0	3		
+部门负责人	compound+rejected	4	4	8.121	部门|负责人	0	0	3		
+配套资金	compound	4	4	7.425	配套|资金		0	3		
+配理由	compound	4	4	11.6	配|理由		0	3		
+重大调整	compound	4	4	6.114	重大|调整		0	3		
+重要作用	compound	4	4	8.318	重要|作用		0	3		
+重要论述	compound	5	4	11.64	重要|论述		0	3		
+钼业	compound	8	4	10.906	钼|业		0	3		
+银期	rejected	4	4			0	0	3		
+销售价格同比	compound	9	4	5.526	销售价格|同比		0	3		
+销售战略	rejected	4	4			0	0	3		
+销售额占	compound	6	4	6.839	销售额|占		0	3		
+销售额预期	compound	4	4	5.582	销售额|预期		0	3		
+锂离子电池	compound	4	4	12.237	锂离子|电池		0	3		
+闪迪跌	compound	5	4	6.593	闪迪|跌		0	3		
+间切换	compound	4	4	12.366	间|切换		0	3		
+防御工作	compound	6	4	7.833	防御|工作		0	3		
+防控方案	compound	4	4	8.937	防控|方案		0	3		
+防空部队	compound	7	4	11.103	防空|部队		0	3		
+附近平稳	compound	4	4	9.228	附近|平稳		0	3		
+除非伊朗	compound	6	4	7.858	除非|伊朗		0	3		
+集成电路产业	compound	5	4	7.951	集成电路|产业		0	3		
+零售总额同比	compound	9	4	7.17	零售总额|同比		0	3		
+零售额增长	compound	8	4	5.371	零售额|增长		0	3		
+需提交公司	compound	4	4	6.418	需提交|公司		0	3		
+震源深度	compound	6	4	12.202	震源|深度		0	3		
+震荡上涨	compound	5	4	4.937	震荡|上涨		0	3		
+面壁智能	compound	17	4	9.676	面壁|智能		0	3		
+韩股	compound	8	4	6.721	韩|股		0	3		
+项目并	compound	5	4	3.762	项目|并		0	3		
+项目预计	compound+rejected	4	4	2.873	项目|预计	0	0	3		
+预期并	compound	7	4	3.675	预期|并		0	3		
+预防控制	compound	7	4	11.003	预防|控制		0	3		
+领域交流	compound	4	4	6.793	领域|交流		0	3		
+飙升至	compound	5	4	5.424	飙升|至		0	3		
+飞娱乐	compound	5	4	10.524	飞|娱乐		0	3		
+首次发行	rejected	4	4			0	0	3		
+首款智能	compound	8	4	8.354	首款|智能		0	3		
+首款硬件	compound	10	4	11.595	首款|硬件		0	3		
+高度戒备	compound	4	4	13.507	高度|戒备		0	3		
+高数值孔径	compound	8	4	8.029	高|数值孔径		0	3		
+高水平对外开放	compound	4	4	12.88	高水平|对外开放		0	3		
+高端制造	compound	10	4	8.654	高端|制造		0	3		
+高级管理人员	compound+rejected	4	4	12.518	高级|管理人员	0	0	3		
+高质量推进	compound	7	4	8.188	高质量|推进		0	3		
+鲁比奥	compound	6	4	13.135	鲁|比奥		0	3		
+鲁银	rejected	4	4			0	0	3		
+麦第二季度	compound	11	4	7.314	麦|第二季度		0	3		
+黄仁	compound	9	4	13.305	黄|仁		0	3		
+黎巴嫩当天	compound	5	4	7.968	黎巴嫩|当天		0	3		
+黎罗马	compound	8	4	11.572	黎|罗马		0	3		
+上市公司业绩	compound	3	3	4.957	上市公司|业绩		1	3		
+上市公司发布	compound	4	3	4.866	上市公司|发布		1	3		
+上市券商	compound	4	3	6.351	上市|券商		1	3		
+上市审核	compound	10	3	8.272	上市|审核		1	3		
+上市流通	compound	7	3	9.427	上市|流通		1	3		
+上市申请书	compound	7	3	10.079	上市|申请书		1	3		
+下游需求	compound	3	3	6.008	下游|需求		1	3		
+业投资	compound	8	3	6.505	业|投资		1	3		
+业绩全面	compound	6	3	5.599	业绩|全面		1	3		
+业绩大幅	compound	3	3	4.783	业绩|大幅		1	3		
+业绩显示	compound	4	3	2.927	业绩|显示		1	3		
+业绩阶段	compound	3	3	5.014	业绩|阶段		1	3		
+业绩预期	rejected	3	3			0	1	3		
+中国股票	compound	11	3	4.273	中国|股票		1	3		
+主要货币	compound	4	3	5.164	主要|货币		1	3		
+交易减持	compound	4	3	4.81	交易|减持		1	3		
+亿元贷款	rejected	3	3			0	1	3		
+价格指数报告	compound	3	3	7.792	价格指数|报告		1	3		
+企业债券净	compound	3	3	9.554	企业债券|净		1	3		
+企业存款	compound+rejected	3	3	4.765	企业|存款	0	1	3		
+企业金融服务	rejected	3	3			0	1	3		
+会计师事务所	rejected	3	3			0	1	3		
+估值令人担心	compound	5	3	11.507	估值|令人担心		1	3		
+估值差距	compound	3	3	9.285	估值|差距		1	3		
+估值洽谈	compound	8	3	10.048	估值|洽谈		1	3		
+住户存款	compound	3	3	9.987	住户|存款		1	3		
+使用金融	compound	5	3	6.205	使用|金融		1	3		
+供给推动	compound	3	3	6.868	供给|推动		1	3		
+供给收缩	compound	4	3	11.88	供给|收缩		1	3		
+保护投资者	compound	3	3	7.093	保护|投资者		1	3		
+保持稳定经济	compound	3	3	8.973	保持稳定|经济		1	3		
+信贷投放	rejected	3	3			0	1	3		
+停牌延长	compound	3	3	8.395	停牌|延长		1	3		
+全天成交金额	compound+rejected	3	3	12.398	全天|成交金额	0	1	3		
+全球基金	compound	6	3	5.166	全球|基金		1	3		
+公司合并报表	compound	3	3	13.273	公司合并|报表		1	3		
+公司控股权	rejected	3	3			0	1	3		
+公司股票交易	compound	3	3	3.096	公司|股票交易		1	3		
+净利润环比	compound	3	3	4.058	净利润|环比		1	3		
+净利润超	compound	3	3	2.175	净利润|超		1	3		
+净利润预	compound	5	3	5.989	净利润|预		1	3		
+净利预计	compound	5	3	5.945	净利|预计		1	3		
+净流入总资产	compound	5	3	11.132	净流入|总资产		1	3		
+净空头头寸	compound	3	3	9.554	净|空头头寸		1	3		
+净融资	compound	5	3	5.355	净|融资		1	3		
+减少注册资本	compound	5	3	6.36	减少|注册资本		1	3		
+减持总金额	compound	3	3	7.88	减持|总金额		1	3		
+减持期间	compound	3	3	6.917	减持|期间		1	3		
+减持股份	compound	7	3	4.473	减持|股份		1	3		
+利润影响	compound	3	3	6.271	利润|影响		1	3		
+利率水平	compound	8	3	7.451	利率|水平		1	3		
+制造业投资	compound	3	3	5.784	制造业|投资		1	3		
+募资金额	compound	5	3	12.103	募|资金额		1	3		
+医药涨停	compound	3	3	4.836	医药|涨停		1	3		
+华安证券	rejected	3	3			0	1	3		
+华福证券	rejected	3	3			0	1	3		
+单一股票	compound	5	3	7.94	单一|股票		1	3		
+印度股票	compound	8	3	5.799	印度|股票		1	3		
+印度证券	compound	6	3	5.88	印度|证券		1	3		
+原油期货结算	compound	7	3	12.495	原油期货|结算		1	3		
+双边贸易投资	compound	3	3	9.286	双边贸易|投资		1	3		
+发射需求	compound	3	3	6.278	发射|需求		1	3		
+发展经济	compound	9	3	4.983	发展|经济		1	3		
+发布业绩	compound	4	3	3.215	发布|业绩		1	3		
+可可期货	compound	6	3	9.84	可可|期货		1	3		
+可转换公司债券	rejected	3	3			0	1	3		
+售流通股	compound	3	3	12.688	售|流通股		1	3		
+售股份	compound	3	3	5.321	售|股份		1	3		
+回复投资者	compound	5	3	9.518	回复|投资者		1	3		
+回购方案	compound	6	3	5.765	回购|方案		1	3		
+回购符合	compound	3	3	7.004	回购|符合		1	3		
+国债买卖	compound	3	3	9.005	国债|买卖		1	3		
+国内商品期货	compound	8	3	9.665	国内|商品期货		1	3		
+国际资本	compound	5	3	7.037	国际|资本		1	3		
+基础通胀	compound	7	3	6.946	基础|通胀		1	3		
+基金投资	rejected	3	3			0	1	3		
+基金有限公司	compound	3	3	3.894	基金|有限公司		1	3		
+基金规模	compound	5	3	4.924	基金|规模		1	3		
+境内股票	compound	4	3	5.775	境内|股票		1	3		
+增强经济	compound	3	3	6.348	增强|经济		1	3		
+外币存款余额	compound	3	3	10.465	外币存款|余额		1	3		
+外币存款增加	compound	3	3	9.337	外币存款|增加		1	3		
+多家券商	compound	3	3	7.867	多家|券商		1	3		
+大型资产管理	compound	4	3	9.502	大型|资产管理		1	3		
+大型银行	compound	6	3	7.394	大型|银行		1	3		
+大板块	compound	3	3	2.995	大|板块		1	3		
+头部券商	compound	6	3	9.094	头部|券商		1	3		
+存储芯片板块	compound	3	3	6.153	存储芯片|板块		1	3		
+存款增加	compound	23	3	8.838	存款|增加		1	3		
+定增	compound	23	3	9.651	定|增		1	3		
+实体经济发放	compound	8	3	11.55	实体经济|发放		1	3		
+实际利率	rejected	3	3			0	1	3		
+审计评估	compound	3	3	9.787	审计|评估		1	3		
+对冲未来	compound	5	3	8.659	对冲|未来		1	3		
+对外担保	compound	3	3	10.813	对外|担保		1	3		
+寻求收购	compound	6	3	8.94	寻求|收购		1	3		
+尚需股东	compound	3	3	7.98	尚需|股东		1	3		
+工业投资	compound	3	3	3.964	工业|投资		1	3		
+巴斯夫股份公司	compound	6	3	13.595	巴斯夫|股份公司		1	3		
+年报披露	rejected	3	3			0	1	3		
+并购重组	compound	5	3	10.707	并购|重组		1	3		
+延长停牌	compound	3	3	8.395	延长|停牌		1	3		
+开发投资	compound	8	3	6.614	开发|投资		1	3		
+影响业绩	compound	3	3	3.289	影响|业绩		1	3		
+性存款	compound	3	3	8.402	性|存款		1	3		
+总资产首次	compound	7	3	11.025	总资产|首次		1	3		
+恒指期货	compound	6	3	9.67	恒指|期货		1	3		
+成交金额超	compound	3	3	6.76	成交金额|超		1	3		
+成交额突破	compound	8	3	9.441	成交额|突破		1	3		
+扩大双边贸易	compound	3	3	10.211	扩大|双边贸易		1	3		
+扭亏为盈净利润	compound	6	3	7.887	扭亏为盈|净利润		1	3		
+技术改造贷款	compound	7	3	10.362	技术改造|贷款		1	3		
+投资有限公司	compound	6	3	3.871	投资|有限公司		1	3		
+投资机构	compound	3	3	3.558	投资|机构		1	3		
+投资此类	compound	3	3	7.412	投资|此类		1	3		
+投资注意	compound	3	3	5.623	投资|注意		1	3		
+投资约	compound	5	3	3.526	投资|约		1	3		
+投资者保护	compound	3	3	7.093	投资者|保护		1	3		
+投资者咨询	rejected	3	3			0	1	3		
+投资者提问	compound	5	3	8.103	投资者|提问		1	3		
+报表示	compound	5	3	2.004	报|表示		1	3		
+报预告	compound	6	3	6.285	报|预告		1	3		
+担保总额	compound	3	3	9.063	担保|总额		1	3		
+拓展经济	compound	7	3	7.494	拓展|经济		1	3		
+损益金额	compound	3	3	8.181	损益|金额		1	3		
+控股股东中国	compound	4	3	4.328	控股股东|中国		1	3		
+提升经济	compound	10	3	5.877	提升|经济		1	3		
+提升金融服务	compound	3	3	7.177	提升|金融服务		1	3		
+支付体系	compound	6	3	9.115	支付|体系		1	3		
+收益率上升	compound	6	3	8.407	收益率|上升		1	3		
+收益率下跌	compound	5	3	6.918	收益率|下跌		1	3		
+收益率超	compound	6	3	5.175	收益率|超		1	3		
+收益率达	compound	6	3	5.921	收益率|达		1	3		
+收益美元	compound	4	3	6.011	收益|美元		1	3		
+收购东	compound	9	3	7.922	收购|东		1	3		
+收购芯片	compound	5	3	5.976	收购|芯片		1	3		
+数字资产	compound	7	3	8.069	数字|资产		1	3		
+整体业绩	compound	3	3	5.014	整体|业绩		1	3		
+新一轮融资	compound	5	3	6.752	新一轮|融资		1	3		
+新加坡交易所	rejected	3	3			0	1	3		
+新华保险	rejected	3	3			0	1	3		
+新增股东	compound	3	3	4.745	新增|股东		1	3		
+方向跌幅	compound	3	3	7.192	方向|跌幅		1	3		
+方式收购	compound	5	3	7.333	方式|收购		1	3		
+旗下基金	compound	4	3	6.18	旗下|基金		1	3		
+无限售	compound	3	3	11.688	无限|售		1	3		
+期货夜	compound	6	3	7.885	期货|夜		1	3		
+期货收	compound	7	3	5.301	期货|收		1	3		
+期货收盘	compound	6	3	6.65	期货|收盘		1	3		
+期货早	compound	6	3	6.71	期货|早		1	3		
+期货连	compound	3	3	6.032	期货|连		1	3		
+未经审计	compound	3	3	11.98	未经|审计		1	3		
+本外币存款	compound	5	3	11.087	本外币|存款		1	3		
+本期业绩	compound	3	3	7.783	本期|业绩		1	3		
+本次股权	compound	3	3	5.565	本次|股权		1	3		
+本次质押	compound	3	3	7.279	本次|质押		1	3		
+本轮杠杆	compound	3	3	8.84	本轮|杠杆		1	3		
+杠杆出	compound	3	3	8.255	杠杆|出		1	3		
+杠杆资金	compound	3	3	5.425	杠杆|资金		1	3		
+板块正	compound	4	3	3.377	板块|正		1	3		
+板块涨幅	compound	3	3	4.372	板块|涨幅		1	3		
+板块短线	compound	12	3	9.046	板块|短线		1	3		
+板块表现	compound	4	3	6.238	板块|表现		1	3		
+核销率	compound	5	3	11.688	核销|率		1	3		
+欧元债券	compound	5	3	7.173	欧元|债券		1	3		
+波动业绩	compound	6	3	5.385	波动|业绩		1	3		
+洲际交易所	compound	6	3	11.688	洲际|交易所		1	3		
+洽谈融资	compound	6	3	8.463	洽谈|融资		1	3		
+海证券	compound	11	3	7.684	海|证券		1	3		
+消费需求	compound+rejected	3	3	4.377	消费|需求	0	1	3		
+涨停东方	compound	5	3	7.65	涨停|东方		1	3		
+涨停连	compound	3	3	6.105	涨停|连		1	3		
+涨幅原因	compound	6	3	7.866	涨幅|原因		1	3		
+涨幅比	compound	6	3	5.484	涨幅|比		1	3		
+深交所审核	compound	4	3	9.942	深交所|审核		1	3		
+港交所提交	compound	7	3	10.693	港交所|提交		1	3		
+生产者价格指数	compound	7	3	12.758	生产者|价格指数		1	3		
+用贸易	compound	5	3	8.356	用|贸易		1	3		
+电力需求	compound	3	3	5.939	电力|需求		1	3		
+白糖期货	rejected	3	3			0	1	3		
+白酒板块	compound	6	3	7.914	白酒|板块		1	3		
+盈利预期	compound	4	3	5.771	盈利|预期		1	3		
+监测通胀	compound	4	3	6.912	监测|通胀		1	3		
+直接融资	rejected	3	3			0	1	3		
+相关杠杆	compound	3	3	5.306	相关|杠杆		1	3		
+私募基金管理	compound	4	3	8.456	私募基金|管理		1	3		
+私募股权	rejected	3	3			0	1	3		
+私募证券	compound	5	3	6.824	私募|证券		1	3		
+科技股价	compound	6	3	2.983	科技|股价		1	3		
+第一产业投资	compound	4	3	8.479	第一产业|投资		1	3		
+第三产业投资	compound	3	3	8.286	第三产业|投资		1	3		
+第二产业投资	compound	3	3	8.286	第二产业|投资		1	3		
+第二季度净利润	compound	5	3	5.027	第二季度|净利润		1	3		
+第二季度资产管理	compound	7	3	8.749	第二季度|资产管理		1	3		
+管理资产	compound	8	3	6.837	管理|资产		1	3		
+累计融资	compound	7	3	5.605	累计|融资		1	3		
+累计质押	compound	11	3	8.229	累计|质押		1	3		
+经济增速	compound	4	3	5.995	经济|增速		1	3		
+经济复苏	rejected	3	3			0	1	3		
+经济形势	rejected	3	3			0	1	3		
+经济持续	compound	4	3	3.358	经济|持续		1	3		
+经济稳	compound	7	3	7.735	经济|稳		1	3		
+美国关税	compound	6	3	5.975	美国|关税		1	3		
+美国证券交易委员会	rejected	3	3			0	1	3		
+美国贸易	compound	6	3	4.665	美国|贸易		1	3		
+聘请重组	compound	6	3	11.97	聘请|重组		1	3		
+股价连续	compound	6	3	4.39	股价|连续		1	3		
+股份佰	compound	3	3	4.836	股份|佰		1	3		
+股份办理	compound	3	3	5.836	股份|办理		1	3		
+股份完成	compound	6	3	3.389	股份|完成		1	3		
+股份总数	rejected	3	3			0	1	3		
+股份权益	compound	9	3	6.769	股份|权益		1	3		
+股份用途	compound	4	3	7.184	股份|用途		1	3		
+股份转让	compound	4	3	5.556	股份|转让		1	3		
+股份金额	compound	4	3	4.104	股份|金额		1	3		
+股哈药股份	compound	3	3	6.306	股|哈药股份		1	3		
+股权案	compound	8	3	9.425	股权|案		1	3		
+股杠杆	compound	6	3	5.721	股|杠杆		1	3		
+股票交易量	compound	3	3	7.196	股票交易|量		1	3		
+股票停牌	compound	6	3	5.898	股票|停牌		1	3		
+股票回购规模	compound	3	3	7.665	股票回购|规模		1	3		
+股票杠杆	compound	5	3	6.273	股票|杠杆		1	3		
+股票获得	compound	5	3	5.818	股票|获得		1	3		
+股票融资	compound+rejected	3	3	4.033	股票|融资	0	1	3		
+股股价	compound	5	3	3.342	股|股价		1	3		
+股退市	compound	3	3	5.891	股|退市		1	3		
+能源价格通胀	compound	6	3	8.364	能源价格|通胀		1	3		
+苹果股票	compound	9	3	6.03	苹果|股票		1	3		
+蓝海涨停	compound	6	3	9.328	蓝海|涨停		1	3		
+融资余额	compound	11	3	7.667	融资|余额		1	3		
+融资盘	compound	3	3	4.345	融资|盘		1	3		
+表示通胀	compound	5	3	2.711	表示|通胀		1	3		
+表示需求	compound	5	3	2.625	表示|需求		1	3		
+要约收购不会	compound	3	3	10.092	要约收购|不会		1	3		
+证券产品	compound	5	3	4.339	证券|产品		1	3		
+证券公告	compound	5	3	3.312	证券|公告		1	3		
+证券分析师	rejected	3	3			0	1	3		
+证券发布	compound	6	3	4.344	证券|发布		1	3		
+证券板块	compound	9	3	5.631	证券|板块		1	3		
+财政部长官	compound	6	3	12.347	财政部|长官		1	3		
+账户股份	compound	4	3	5.434	账户|股份		1	3		
+货币信贷	rejected	3	3			0	1	3		
+货币出资	compound	3	3	6.942	货币|出资		1	3		
+质押股份	compound	6	3	5.943	质押|股份		1	3		
+贷款折合	compound	4	3	9.402	贷款|折合		1	3		
+贸易代表	compound	6	3	8.792	贸易|代表		1	3		
+贸易投资协议	compound	5	3	11.084	贸易|投资协议		1	3		
+贸易结算	rejected	3	3			0	1	3		
+资产注入	rejected	3	3			0	1	3		
+资产管理有限公司	compound	4	3	6.787	资产管理|有限公司		1	3		
+资产管理规模	compound	7	3	7.887	资产管理|规模		1	3		
+资本净流入	compound	8	3	9.032	资本|净流入		1	3		
+资本市场研究	compound	3	3	7.252	资本市场|研究		1	3		
+赴美上市	rejected	3	3			0	1	3		
+超过股份	compound	5	3	3.426	超过|股份		1	3		
+转债	compound	18	3	10.062	转|债		1	3		
+运输业投资	compound	6	3	9.286	运输业|投资		1	3		
+退市股	compound	3	3	5.891	退市|股		1	3		
+通胀一直	compound	4	3	7.619	通胀|一直		1	3		
+通胀目标	compound	4	3	4.912	通胀|目标		1	3		
+道股票	compound	10	3	7.78	道|股票		1	3		
+邦股份	compound	7	3	7.991	邦|股份		1	3		
+配售价	compound	5	3	9.063	配售|价		1	3		
+采矿业投资	compound	3	3	8.286	采矿业|投资		1	3		
+重新评估	compound	4	3	9.309	重新|评估		1	3		
+金期货	compound	6	3	5.536	金|期货		1	3		
+金融总量	compound	3	3	7.96	金融|总量		1	3		
+金融数据	compound	6	3	4.413	金融|数据		1	3		
+金融机构存款	compound	5	3	9.309	金融机构|存款		1	3		
+银行委员会	compound	5	3	5.787	银行|委员会		1	3		
+银行理财	compound	4	3	8.925	银行|理财		1	3		
+银行进行	compound	4	3	4.935	银行|进行		1	3		
+闪迪股价	compound	5	3	7.239	闪迪|股价		1	3		
+随着通胀	compound	6	3	6.364	随着|通胀		1	3		
+需求井喷	compound	6	3	9.558	需求|井喷		1	3		
+需求呈现	compound	3	3	7.906	需求|呈现		1	3		
+需求复苏	compound	6	3	8.118	需求|复苏		1	3		
+需求恢复	compound	3	3	4.906	需求|恢复		1	3		
+需求目前	compound	3	3	3.31	需求|目前		1	3		
+韩国杠杆	compound	4	3	5.851	韩国|杠杆		1	3		
+韩国资本市场	compound	3	3	6.943	韩国|资本市场		1	3		
+预告披露	compound	4	3	6.627	预告|披露		1	3		
+预计利率	compound	6	3	4.208	预计|利率		1	3		
+预计回购	compound	3	3	2.06	预计|回购		1	3		
+预计营业	compound	3	3	4.673	预计|营业		1	3		
+风险偏好	rejected	3	3			0	1	3		
+风险挑战	compound	3	3	7.81	风险|挑战		1	3		
+风险理性	compound	3	3	8.658	风险|理性		1	3		
+风险资产	rejected	3	3			0	1	3		
+风险隐患	compound	5	3	9.909	风险|隐患		1	3		
+首次回购	compound	8	3	6.019	首次|回购		1	3		
+验业绩	compound	3	3	9.243	验|业绩		1	3		
+高控股股东	compound	3	3	4.487	高|控股股东		1	3		
+一个中国	compound	4	3	5.002	一个|中国		0	3		
+一位算	compound	3	3	8.6	一位|算		0	3		
+一体化示范区	compound	3	3	12.55	一体化|示范区		0	3		
+一切必要措施	compound	4	3	13.425	一切|必要措施		0	3		
+一号运载火箭	compound	6	3	11.787	一号|运载火箭		0	3		
+一号遥	compound	4	3	12.88	一号|遥		0	3		
+一同参与	compound	3	3	10.536	一同|参与		0	3		
+一名官员	compound	5	3	8.123	一名|官员		0	3		
+一名涉嫌	compound	5	3	9.518	一名|涉嫌		0	3		
+一图	compound	5	3	7.845	一|图		0	3		
+一字	compound	3	3	9.915	一|字		0	3		
+一季度营	compound	3	3	8.528	一季度|营		0	3		
+一家名为	compound	5	3	12.939	一家|名为		0	3		
+一家面向	compound	3	3	10.202	一家|面向		0	3		
+一度上涨	compound	6	3	6.522	一度|上涨		0	3		
+一度暴跌	compound	3	3	9.617	一度|暴跌		0	3		
+一度涨	compound	6	3	5.38	一度|涨		0	3		
+一方面高端	compound	3	3	10.425	一方面|高端		0	3		
+一款无	compound	3	3	9.47	一款|无		0	3		
+一步人民	compound	4	3	9.399	一步|人民		0	3		
+一比例	compound	3	3	5.31	一|比例		0	3		
+一第三方	compound	3	3	7.915	一|第三方		0	3		
+一系列社交	compound	4	3	10.079	一系列|社交		0	3		
+一致认为	compound	4	3	7.085	一致|认为		0	3		
+一道继续	compound	3	3	9.423	一道|继续		0	3		
+三元生猪	compound	3	3	12.237	三元|生猪		0	3		
+三市	compound	4	3	6.577	三|市		0	3		
+三星电子正	compound	4	3	5.337	三星电子|正		0	3		
+上新台阶	compound	3	3	16.01	上新|台阶		0	3		
+上映天	compound	4	3	10.936	上映|天		0	3		
+上海东部	compound	3	3	6.028	上海|东部		0	3		
+上海分行	rejected	3	3			0	0	3		
+上海原油	compound	3	3	4.93	上海|原油		0	3		
+上海开出	compound	7	3	9.724	上海|开出		0	3		
+上海有限公司	compound	3	3	3.672	上海|有限公司		0	3		
+上海虹桥	compound	3	3	10.087	上海|虹桥		0	3		
+上海跌	compound	6	3	4.156	上海|跌		0	3		
+上涨为主	compound	3	3	6.991	上涨|为主		0	3		
+上涨或许	compound	3	3	8.107	上涨|或许		0	3		
+上调租金	compound	4	3	8.922	上调|租金		0	3		
+上述新增	compound	3	3	7.552	上述|新增		0	3		
+下修	compound	5	3	9.974	下|修		0	3		
+下属公司	compound	10	3	5.866	下属|公司		0	3		
+下属子公司	compound	5	3	8.048	下属|子公司		0	3		
+下岁	compound	3	3	6.952	下|岁		0	3		
+下架	compound	7	3	8.505	下|架		0	3		
+下游客户	compound	6	3	8.482	下游|客户		0	3		
+下跌方面	compound	3	3	5.181	下跌|方面		0	3		
+下降电力	compound	3	3	5.568	下降|电力		0	3		
+不再纳入	compound	4	3	10.88	不再|纳入		0	3		
+不及预期	compound	4	3	8.83	不及|预期		0	3		
+不断增强	compound	3	3	8.242	不断|增强		0	3		
+不断提升	compound	3	3	6.034	不断|提升		0	3		
+不确定性公司	compound	3	3	2.781	不确定性|公司		0	3		
+不能使用	compound	3	3	8.987	不能|使用		0	3		
+专家一同	compound	3	3	11.77	专家|一同		0	3		
+专家到达	compound	3	3	11.77	专家|到达		0	3		
+专家前往	compound	3	3	10.185	专家|前往		0	3		
+专家组赴	compound	6	3	12.076	专家组|赴		0	3		
+专用材料	compound	3	3	9.7	专用|材料		0	3		
+专项行动	compound	7	3	8.537	专项|行动		0	3		
+世界提供	compound	3	3	7.115	世界|提供		0	3		
+世界杯半决赛	compound	6	3	12.536	世界杯|半决赛		0	3		
+丙烯连续	compound	3	3	8.261	丙烯|连续		0	3		
+业内机构	compound	3	3	9.282	业内|机构		0	3		
+业务方面	compound	4	3	4.892	业务|方面		0	3		
+业务模式	compound	3	3	6.392	业务|模式		0	3		
+业务结构优化	compound	3	3	9.199	业务|结构优化		0	3		
+业务计划	rejected	3	3			0	0	3		
+业务财	compound	3	3	2.048	业务|财		0	3		
+业有限公司	compound	3	3	5.398	业|有限公司		0	3		
+业界首个	compound	4	3	11.47	业界|首个		0	3		
+东实	compound	10	3	8.78	东|实		0	3		
+东方新	compound	5	3	6.119	东方|新		0	3		
+东方空间	compound	3	3	8.932	东方|空间		0	3		
+东方航天	compound	8	3	9.894	东方|航天		0	3		
+东方财富	compound	4	3	9.595	东方|财富		0	3		
+东方金	compound	8	3	8.291	东方|金		0	3		
+东经度	compound	5	3	12.55	东经|度		0	3		
+东部海域	compound	3	3	9.288	东部|海域		0	3		
+东部陕西	compound	3	3	9.366	东部|陕西		0	3		
+两位领导人	compound	3	3	13.894	两位|领导人		0	3		
+两名技术	compound	6	3	9.115	两名|技术		0	3		
+两场重磅	compound	6	3	15.01	两场|重磅		0	3		
+严重违法	compound	11	3	9.771	严重|违法		0	3		
+严重高于	compound	3	3	8.025	严重|高于		0	3		
+个股获	compound	6	3	7.883	个股|获		0	3		
+中信建	compound	8	3	11.688	中信|建		0	3		
+中共中央总书记	compound	4	3	12.539	中共中央|总书记		0	3		
+中国公共卫生	compound	6	3	7.48	中国|公共卫生		0	3		
+中国国家	compound	4	3	2.431	中国|国家		0	3		
+中国地震	compound	6	3	6.895	中国|地震		0	3		
+中国境内	compound	4	3	4.772	中国|境内		0	3		
+中国海事局	compound	4	3	7.703	中国|海事局		0	3		
+中国版	compound	3	3	5.644	中国|版		0	3		
+中国特色	compound	5	3	8.217	中国|特色		0	3		
+中国石油	rejected	3	3			0	0	3		
+中国西部	compound	4	3	5.455	中国|西部		0	3		
+中国运力	compound	3	3	6.288	中国|运力		0	3		
+中国铁路	compound	4	3	6.243	中国|铁路		0	3		
+中央军委主席	compound	4	3	9.528	中央军委|主席		0	3		
+中孚实业	rejected	3	3			0	0	3		
+中小企业实现	compound	3	3	9.545	中小企业|实现		0	3		
+中小微	compound	4	3	9.778	中小|微		0	3		
+中小河流	compound	4	3	11.435	中小|河流		0	3		
+中心正式	compound	6	3	7.382	中心|正式		0	3		
+中方对此	compound	3	3	9.202	中方|对此		0	3		
+中期视角	compound	3	3	12.536	中期|视角		0	3		
+中概股龙头	compound	8	3	12.572	中概股|龙头		0	3		
+中芯国际	rejected	3	3			0	0	3		
+中金公司涨	compound	8	3	7.965	中金公司|涨		0	3		
+中长期来看	compound	3	3	9.255	中长期|来看		0	3		
+中间价报	compound	8	3	9.16	中间价|报		0	3		
+丰富了	compound	3	3	5.293	丰富|了		0	3		
+丰富实战经验	compound	3	3	12.425	丰富|实战经验		0	3		
+为主真正	compound	3	3	11.231	为主|真正		0	3		
+主席习近平	compound	4	3	6.359	主席|习近平		0	3		
+主席高	compound	4	3	3.211	主席|高		0	3		
+主营产品	compound	5	3	8.732	主营|产品		0	3		
+主要出口	compound	6	3	6.465	主要|出口		0	3		
+主要来源于	compound	3	3	10.01	主要|来源于		0	3		
+主要来自	compound	7	3	8.569	主要|来自		0	3		
+举行两场	compound	6	3	10.595	举行|两场		0	3		
+举行了	compound	4	3	3.463	举行|了		0	3		
+举行会谈美国	compound	5	3	7.65	举行会谈|美国		0	3		
+举行第六轮	compound	4	3	10.595	举行|第六轮		0	3		
+之前市场	compound	3	3	5.432	之前|市场		0	3		
+之前没	compound	3	3	8.363	之前|没		0	3		
+之际近	compound	4	3	8.572	之际|近		0	3		
+乌克兰国家	compound	5	3	5.106	乌克兰|国家		0	3		
+乌冲突	compound	11	3	10.999	乌|冲突		0	3		
+乌干达协同	compound	3	3	11.656	乌干达|协同		0	3		
+乐世	compound	3	3	14.425	乐|世		0	3		
+乘用车厂商	compound	3	3	10.849	乘用车|厂商		0	3		
+乘用车市场	compound	9	3	7.669	乘用车|市场		0	3		
+乘联	compound	10	3	11.087	乘|联		0	3		
+乡村消费品	compound	4	3	11.833	乡村|消费品		0	3		
+买入超	compound	5	3	4.074	买入|超		0	3		
+了一个	compound	3	3	4.347	了|一个		0	3		
+了他	compound	3	3	2.868	了|他		0	3		
+了伊斯兰堡	compound	4	3	7.878	了|伊斯兰堡		0	3		
+了半导体	compound	3	3	3.153	了|半导体		0	3		
+了当前	compound	4	3	4.253	了|当前		0	3		
+了我	compound	5	3	3.112	了|我		0	3		
+了推出	compound	4	3	4.196	了|推出		0	3		
+了特朗普	compound	3	3	2.135	了|特朗普		0	3		
+了系统	compound	3	3	3.293	了|系统		0	3		
+了美军	compound	4	3	2.963	了|美军		0	3		
+了解本次	compound	3	3	7.041	了解|本次		0	3		
+了资金	compound	3	3	2.048	了|资金		0	3		
+了超过	compound	5	3	3.245	了|超过		0	3		
+事件持续	compound	5	3	6.054	事件|持续		0	3		
+事务委员会	compound	6	3	9.85	事务|委员会		0	3		
+事早就	compound	3	3	13.688	事|早就		0	3		
+二季度末	compound+rejected	3	3	12.595	二|季度末	0	0	3		
+二手住宅	compound	10	3	13.273	二手|住宅		0	3		
+互利共	compound	3	3	10.528	互利|共		0	3		
+互利合作	compound	3	3	8.774	互利|合作		0	3		
+互动服务	compound	3	3	5.271	互动|服务		0	3		
+互连组件	compound	7	3	13.91	互连|组件		0	3		
+井喷高端	compound	6	3	11.617	井喷|高端		0	3		
+亚太指数	compound	6	3	8.802	亚太|指数		0	3		
+亚速海航运	compound	5	3	12.202	亚速海|航运		0	3		
+亚马逊涨	compound	4	3	6.058	亚马逊|涨		0	3		
+交互对话	compound	9	3	12.61	交互|对话		0	3		
+交付周期	compound	3	3	7.255	交付|周期		0	3		
+交换意见并	compound	3	3	9.048	交换意见|并		0	3		
+交易价格严重	compound	3	3	8.992	交易价格|严重		0	3		
+交易价格明显	compound	3	3	9.511	交易价格|明显		0	3		
+交易完成	compound+rejected	3	3	3.533	交易|完成	0	0	3		
+交易尚需	compound	3	3	7.787	交易|尚需		0	3		
+交易方式合计	compound	3	3	8.351	交易方式|合计		0	3		
+交易时间	rejected	3	3			0	0	3		
+交易结构	compound	3	3	5.672	交易|结构		0	3		
+交易部	rejected	3	3			0	0	3		
+交流会举行	compound	4	3	9.135	交流会|举行		0	3		
+产业趋势	compound	3	3	7.361	产业|趋势		0	3		
+产品平均	compound	4	3	6.162	产品|平均		0	3		
+产品开展	compound	3	3	3.918	产品|开展		0	3		
+产品收入	compound	5	3	4.789	产品|收入		0	3		
+产品新	compound	4	3	2.612	产品|新		0	3		
+产品矩阵	compound	3	3	8.995	产品|矩阵		0	3		
+产品竞争力	compound	3	3	6.673	产品|竞争力		0	3		
+产品量	compound	6	3	5.503	产品|量		0	3		
+产能利用率	compound	8	3	10.617	产能|利用率		0	3		
+产能增加	compound	4	3	5.36	产能|增加		0	3		
+产能建设项目	compound	7	3	9.255	产能|建设项目		0	3		
+产量超	compound	6	3	4.665	产量|超		0	3		
+亨格	compound	6	3	11.103	亨|格		0	3		
+京召开	compound	4	3	9.132	京|召开		0	3		
+人为原因	compound	3	3	8.124	人为|原因		0	3		
+人为吴	compound	3	3	9.565	人为|吴		0	3		
+人伤亡	compound	5	3	9.518	人|伤亡		0	3		
+人口结构	compound	3	3	10.672	人口|结构		0	3		
+人合计	compound	4	3	5.123	人|合计		0	3		
+人士告诉	compound	4	3	10.688	人士|告诉		0	3		
+人工智能产业	compound	5	3	4.807	人工智能|产业		0	3		
+人工智能拟人化	compound	3	3	9.497	人工智能|拟人化		0	3		
+人工智能服务公司	compound	5	3	8.359	人工智能|服务公司		0	3		
+人工智能硬件	compound	3	3	6.081	人工智能|硬件		0	3		
+人工智能芯片	compound	7	3	4.903	人工智能|芯片		0	3		
+人工智能驱动	compound	4	3	6.452	人工智能|驱动		0	3		
+人民同	compound	11	3	9.698	人民|同		0	3		
+人民币约	rejected	3	3			0	0	3		
+人民群众	compound	4	3	8.486	人民|群众		0	3		
+人群使用	compound	4	3	10.518	人群|使用		0	3		
+人陈	compound	3	3	6.973	人|陈		0	3		
+介绍有关	compound	5	3	8.444	介绍|有关		0	3		
+仍然延续	compound	3	3	11.02	仍然|延续		0	3		
+仕佳	compound	8	3	14.425	仕|佳		0	3		
+他人谋取	compound	3	3	14.595	他人|谋取		0	3		
+他们表示	compound	3	3	4.242	他们|表示		0	3		
+他们还	compound	3	3	6.965	他们|还		0	3		
+他决定	compound	3	3	6.245	他|决定		0	3		
+他提出	compound	6	3	7.607	他|提出		0	3		
+他没	compound	3	3	5.642	他|没		0	3		
+代码库	compound	6	3	11.448	代码|库		0	3		
+代表格里尔	compound	6	3	12.04	代表|格里尔		0	3		
+以上其中	compound	3	3	4.551	以上|其中		0	3		
+以下人群	compound	4	3	12.55	以下|人群		0	3		
+以军撤出	compound	3	3	9.97	以军|撤出		0	3		
+以及巡航导弹	compound	4	3	10.025	以及|巡航导弹		0	3		
+以及总统	compound	3	3	5.512	以及|总统		0	3		
+以方官员	compound	3	3	10.03	以方|官员		0	3		
+以旧换新政策	compound	4	3	8.704	以旧换新|政策		0	3		
+以色列希望	compound	3	3	6.801	以色列|希望		0	3		
+价格大幅	compound	3	3	4.985	价格|大幅		0	3		
+价格总额	compound	3	3	6.235	价格|总额		0	3		
+价格止跌	compound	5	3	9.86	价格|止跌		0	3		
+价格继续	compound	4	3	4.425	价格|继续		0	3		
+任何证据	compound	6	3	11.025	任何|证据		0	3		
+任期届满	compound	4	3	12.194	任期|届满		0	3		
+份额持有人	compound	3	3	12.72	份额|持有人		0	3		
+企业共同	compound	4	3	4.776	企业|共同		0	3		
+企业境内	compound	4	3	5.272	企业|境内		0	3		
+企业稳	compound	3	3	5.743	企业|稳		0	3		
+伊拉克达成	compound	5	3	7.395	伊拉克|达成		0	3		
+伊朗东南部	compound	4	3	7.081	伊朗|东南部		0	3		
+伊朗举行会谈	compound	5	3	7.818	伊朗|举行会谈		0	3		
+伊朗亨	compound	6	3	6.344	伊朗|亨		0	3		
+伊朗副	compound	5	3	4.911	伊朗|副		0	3		
+伊朗导弹	compound	4	3	4.621	伊朗|导弹		0	3		
+伊朗政府发言人	compound	6	3	10.98	伊朗政府|发言人		0	3		
+伊朗沿海地区	compound	4	3	6.759	伊朗|沿海地区		0	3		
+伊朗镐	compound	6	3	7.081	伊朗|镐		0	3		
+伊朗阿巴斯港	compound	5	3	6.595	伊朗|阿巴斯港		0	3		
+优化业务	compound	3	3	5.639	优化|业务		0	3		
+优化政策	compound	7	3	6.798	优化|政策		0	3		
+优彩	compound	11	3	11.414	优|彩		0	3		
+优必选	compound	9	3	11.762	优|必选		0	3		
+优质教育	compound	3	3	10.514	优质|教育		0	3		
+会见新西兰	compound	6	3	10.963	会见|新西兰		0	3		
+会议旨	compound	3	3	7.658	会议|旨		0	3		
+伟达共同开发	compound	4	3	12.025	伟达|共同开发		0	3		
+伟达黄	compound	5	3	10.669	伟达|黄		0	3		
+传导机制	compound	3	3	9.924	传导|机制		0	3		
+传染病现场	compound	3	3	11.648	传染病|现场		0	3		
+传统文化	compound	5	3	10.939	传统|文化		0	3		
+传输业	compound	5	3	10.965	传输|业		0	3		
+传闻纯属	compound	6	3	13.202	传闻|纯属		0	3		
+估计约	compound	3	3	8.512	估计|约		0	3		
+伺服电力	compound	3	3	12.168	伺服|电力		0	3		
+位居首位	compound	4	3	14.688	位居|首位		0	3		
+低迷许久	compound	5	3	13.787	低迷|许久		0	3		
+余人	compound	3	3	9.781	余|人		0	3		
+作为具备	compound	3	3	7.345	作为|具备		0	3		
+佩泽	compound	5	3	12.162	佩|泽		0	3		
+佳光子	compound	8	3	13.894	佳|光子		0	3		
+使用一系列	compound	4	3	9.518	使用|一系列		0	3		
+供不应求格局	compound	3	3	11.858	供不应求|格局		0	3		
+供应持续	compound	3	3	4.542	供应|持续		0	3		
+供应短缺	compound	6	3	10.572	供应|短缺		0	3		
+供应紧张	compound	3	3	9.25	供应|紧张		0	3		
+供应链人士	compound	3	3	8.143	供应链|人士		0	3		
+供需缺口	compound	3	3	10.318	供需|缺口		0	3		
+依法进行	compound	3	3	7.698	依法|进行		0	3		
+侧模型	compound	5	3	6.776	侧|模型		0	3		
+促进两岸	compound	3	3	8.5	促进|两岸		0	3		
+俄乌	compound	11	3	10.603	俄|乌		0	3		
+俄罗斯总统	compound	3	3	5.409	俄罗斯|总统		0	3		
+俄罗斯粮食	compound	6	3	10.048	俄罗斯|粮食		0	3		
+俄罗斯舱	compound	3	3	10.507	俄罗斯|舱		0	3		
+保护措施包括	compound	3	3	10.493	保护措施|包括		0	3		
+保持健康	compound	3	3	6.915	保持|健康		0	3		
+保持无	compound	7	3	7.505	保持|无		0	3		
+保持独立性	compound	6	3	11.237	保持|独立性		0	3		
+保障运营	compound	4	3	7.054	保障|运营		0	3		
+信息化部	compound	6	3	11.72	信息化|部		0	3		
+信托公告	compound	6	3	6.798	信托|公告		0	3		
+信部	compound	4	3	8.291	信|部		0	3		
+修正市场	compound	3	3	5.432	修正|市场		0	3		
+债市场	compound	6	3	4.804	债|市场		0	3		
+值得关注	compound	5	3	11.119	值得|关注		0	3		
+倾向于	rejected	3	3			0	0	3		
+偏紧高端	compound	3	3	11.103	偏紧|高端		0	3		
+做优	compound	3	3	7.792	做|优		0	3		
+做准备	compound	5	3	8.902	做|准备		0	3		
+健委	compound	6	3	10.472	健|委		0	3		
+兄弟探索	compound	6	3	12.951	兄弟|探索		0	3		
+光互连	compound	9	3	10.724	光|互连		0	3		
+光伏发电	compound	4	3	10.933	光伏|发电		0	3		
+光储	compound	5	3	10.239	光|储		0	3		
+光子拟定	compound	5	3	13.046	光子|拟定		0	3		
+光纤公告	compound	3	3	4.682	光纤|公告		0	3		
+全国乘用车	compound	12	3	10.35	全国|乘用车		0	3		
+全国居民	compound	14	3	9.335	全国|居民		0	3		
+全国房地产	compound	8	3	9.25	全国|房地产		0	3		
+全国规模	compound	7	3	5.672	全国|规模		0	3		
+全国谷物	compound	6	3	10.157	全国|谷物		0	3		
+全球人工智能	compound	3	3	3.354	全球|人工智能		0	3		
+全球手	compound	4	3	6.96	全球|手		0	3		
+全球治理	compound	7	3	7.316	全球|治理		0	3		
+全球领先	compound	4	3	7.96	全球|领先		0	3		
+全球首个	compound	3	3	6.497	全球|首个		0	3		
+全球首例	compound	3	3	9.13	全球|首例		0	3		
+全球高速	compound	5	3	8.189	全球|高速		0	3		
+全部能力	compound	3	3	7.191	全部|能力		0	3		
+全面协议	compound	3	3	5.396	全面|协议		0	3		
+全面贯彻	compound	4	3	9.951	全面|贯彻		0	3		
+全面超	compound	6	3	4.576	全面|超		0	3		
+公允价值	compound+rejected	3	3	11.64	公允|价值	0	0	3		
+公共卫生专家组	compound	9	3	13.498	公共卫生|专家组		0	3		
+公共卫生合作	compound	3	3	7.552	公共卫生|合作		0	3		
+公司共	compound	4	3	2.937	公司|共		0	3		
+公司各	compound	3	3	2.681	公司|各		0	3		
+公司同意	compound	5	3	3.833	公司|同意		0	3		
+公司回应	compound	6	3	3.129	公司|回应		0	3		
+公司始终	compound	3	3	4.781	公司|始终		0	3		
+公司实际	compound	3	3	2.145	公司|实际		0	3		
+公司当前	compound	3	3	2.379	公司|当前		0	3		
+公司持有	compound	5	3	2.667	公司|持有		0	3		
+公司整体	compound	3	3	2.359	公司|整体		0	3		
+公司旗下	compound	5	3	3.196	公司|旗下		0	3		
+公司正常	compound	3	3	2.479	公司|正常		0	3		
+公司流动性	compound	6	3	3.833	公司|流动性		0	3		
+公司深耕	compound	4	3	6.003	公司|深耕		0	3		
+公司现有	compound	3	3	4.064	公司|现有		0	3		
+公司积极	compound	3	3	2.588	公司|积极		0	3		
+公司近期	compound	4	3	2.345	公司|近期		0	3		
+公告根据	compound	6	3	4.025	公告|根据		0	3		
+公开募股	compound	5	3	11.98	公开|募股		0	3		
+公示天津	compound	5	3	11.084	公示|天津		0	3		
+公示期	compound	4	3	8.592	公示|期		0	3		
+公里太阳	compound	3	3	12.273	公里|太阳		0	3		
+共同开发出	compound	4	3	12.103	共同开发|出		0	3		
+共有两名	compound	3	3	11.05	共有|两名		0	3		
+共股	compound	3	3	4.41	共|股		0	3		
+关于进一步	compound	5	3	6.873	关于|进一步		0	3		
+关系取得	compound	3	3	8.903	关系|取得		0	3		
+关键基础设施	compound	3	3	7.634	关键|基础设施		0	3		
+兴趣找到	compound	10	3	13.409	兴趣|找到		0	3		
+其中住户	compound	3	3	8.323	其中|住户		0	3		
+其中信息	compound	3	3	4.226	其中|信息		0	3		
+其中工业	compound	4	3	5.001	其中|工业		0	3		
+其中电子	compound	3	3	4.61	其中|电子		0	3		
+其中知识产权	compound	3	3	8.686	其中|知识产权		0	3		
+其中网上	compound	3	3	6.586	其中|网上		0	3		
+其中航空	compound	4	3	5.641	其中|航空		0	3		
+其中采矿业	compound	3	3	8.908	其中|采矿业		0	3		
+其他事项	compound+rejected	3	3	7.725	其他|事项	0	0	3		
+具体落实	compound	3	3	9.0	具体|落实		0	3		
+具备丰富	compound	3	3	8.965	具备|丰富		0	3		
+具备类人	compound	3	3	11.72	具备|类人		0	3		
+养殖户压	compound	3	3	16.01	养殖户|压		0	3		
+再度升级	compound	5	3	8.239	再度|升级		0	3		
+再次袭击	compound	6	3	6.917	再次|袭击		0	3		
+军事存	compound	3	3	6.103	军事|存		0	3		
+军事对抗	compound	6	3	10.751	军事|对抗		0	3		
+军事能力	compound	3	3	6.463	军事|能力		0	3		
+军队当地	compound	4	3	8.494	军队|当地		0	3		
+农业农村部	compound	5	3	12.347	农业|农村部		0	3		
+农村居民人均	compound	3	3	11.77	农村居民|人均		0	3		
+决定给予	compound	3	3	9.032	决定|给予		0	3		
+冶炼稀土	compound	3	3	9.77	冶炼|稀土		0	3		
+冶集团	compound	4	3	9.44	冶|集团		0	3		
+冻品	compound	3	3	13.202	冻|品		0	3		
+冻结了	compound	5	3	7.325	冻结|了		0	3		
+准确全面	compound	3	3	10.214	准确|全面		0	3		
+凌晨我	compound	3	3	6.081	凌晨|我		0	3		
+凯尔达	compound	8	3	9.38	凯尔|达		0	3		
+凯莱英	compound	5	3	11.385	凯莱|英		0	3		
+出口商协会	compound	6	3	12.237	出口商|协会		0	3		
+出口航道	compound	5	3	9.617	出口|航道		0	3		
+出口量预计	compound	6	3	6.365	出口量|预计		0	3		
+出台了	compound	4	3	5.819	出台|了		0	3		
+出手干预	compound	3	3	13.858	出手|干预		0	3		
+出现单边	compound	3	3	10.822	出现|单边		0	3		
+出现回暖	compound	5	3	9.471	出现|回暖		0	3		
+出现明显	compound+rejected	3	3	7.613	出现|明显	0	0	3		
+出现极	compound	3	3	7.537	出现|极		0	3		
+切实发挥	compound	3	3	11.425	切实|发挥		0	3		
+刚果金	compound	12	3	10.291	刚果|金		0	3		
+创下全球	compound	3	3	7.13	创下|全球		0	3		
+创云	compound	5	3	6.552	创|云		0	3		
+创优品	compound	4	3	13.202	创优|品		0	3		
+创办制药	compound	6	3	12.425	创办|制药		0	3		
+创新发展	compound	3	3	3.653	创新|发展		0	3		
+创新技术	compound	3	3	7.873	创|新技术		0	3		
+创智领	compound	10	3	12.55	创智|领		0	3		
+创纪录暴跌	compound	5	3	11.065	创纪录|暴跌		0	3		
+创跌超	compound	6	3	6.481	创|跌超		0	3		
+初步调查	compound	3	3	7.362	初步|调查		0	3		
+利弗莫尔中概股	compound	8	3	13.572	利弗莫尔|中概股		0	3		
+到今年	rejected	3	3			0	0	3		
+制导弹药	compound	4	3	14.273	制导|弹药		0	3		
+制度型	compound	3	3	9.177	制度|型		0	3		
+制药公司	compound	6	3	4.833	制药|公司		0	3		
+制造技术	compound	3	3	5.414	制造|技术		0	3		
+制造高性能	compound	3	3	10.087	制造|高性能		0	3		
+削弱了	compound	3	3	5.404	削弱|了		0	3		
+前往乌干达	compound	3	3	13.273	前往|乌干达		0	3		
+前期科技	compound	3	3	5.605	前期|科技		0	3		
+剑桥科技	compound	3	3	8.268	剑桥|科技		0	3		
+副书记	compound	5	3	11.84	副|书记		0	3		
+力度巩固	compound	5	3	9.688	力度|巩固		0	3		
+力服务	compound	22	3	6.485	力|服务		0	3		
+力硬件	compound	7	3	7.787	力|硬件		0	3		
+力行业	compound	3	3	4.026	力|行业		0	3		
+功能包括	compound	3	3	6.908	功能|包括		0	3		
+加入工作	compound	3	3	7.248	加入|工作		0	3		
+加剧收入	compound	5	3	7.845	加剧|收入		0	3		
+加埃	compound	7	3	10.614	加|埃		0	3		
+加大关注	compound	3	3	6.922	加大|关注		0	3		
+加快产能	compound	6	3	7.588	加快|产能		0	3		
+加快构建	compound	3	3	8.355	加快|构建		0	3		
+加速释放	compound	3	3	9.178	加速|释放		0	3		
+加量	compound	5	3	8.724	加|量		0	3		
+务实合作	compound	3	3	8.189	务实|合作		0	3		
+劳工统计局	compound	4	3	14.595	劳工|统计局		0	3		
+勇介绍	compound	3	3	8.477	勇|介绍		0	3		
+包容性增长	compound	4	3	7.693	包容性|增长		0	3		
+包括法国	compound	3	3	7.406	包括|法国		0	3		
+包括视频	compound	3	3	8.793	包括|视频		0	3		
+化商业	compound	3	3	7.828	化|商业		0	3		
+化大	compound	3	3	4.67	化|大		0	3		
+化生猪	compound	6	3	8.756	化|生猪		0	3		
+化解治理	compound	3	3	10.822	化解|治理		0	3		
+北京举行	compound	4	3	5.84	北京|举行		0	3		
+北京启程	compound	3	3	10.84	北京|启程		0	3		
+北京文化	compound	4	3	8.032	北京|文化		0	3		
+区域产	compound	5	3	8.08	区域|产		0	3		
+区域解除武装	compound	3	3	11.64	区域|解除武装		0	3		
+区间新	compound	4	3	5.843	区间|新		0	3		
+医疗有限公司	compound	5	3	5.962	医疗|有限公司		0	3		
+医疗补助	compound	6	3	11.64	医疗|补助		0	3		
+医药医疗	compound	4	3	6.564	医药|医疗		0	3		
+医药消费	compound	6	3	6.114	医药|消费		0	3		
+医药涨	compound	5	3	3.21	医药|涨		0	3		
+医药连	compound	4	3	6.71	医药|连		0	3		
+医药迪	compound	3	3	6.103	医药|迪		0	3		
+升级类	compound	3	3	7.173	升级|类		0	3		
+午盘	compound	5	3	8.639	午|盘		0	3		
+半导体存储	compound	3	3	5.53	半导体|存储		0	3		
+华公告	compound	5	3	3.822	华|公告		0	3		
+华纳兄弟	compound	6	3	14.787	华纳|兄弟		0	3		
+华鑫	compound	7	3	6.153	华|鑫		0	3		
+协会发布	compound	3	3	5.379	协会|发布		0	3		
+协会援引	compound	3	3	9.178	协会|援引		0	3		
+协会表示	compound	4	3	4.759	协会|表示		0	3		
+协会预计	compound	4	3	5.123	协会|预计		0	3		
+协同开展	compound	3	3	6.579	协同|开展		0	3		
+协定开展	compound	3	3	7.348	协定|开展		0	3		
+协调小组	compound	8	3	10.752	协调|小组		0	3		
+协调机制	compound+rejected	3	3	8.87	协调|机制	0	0	3		
+单位数	compound	11	3	10.273	单位|数		0	3		
+单边大	compound	3	3	8.737	单边|大		0	3		
+单频	compound	8	3	11.152	单|频		0	3		
+卖平	rejected	3	3			0	0	3		
+南部两个	compound	3	3	8.787	南部|两个		0	3		
+南部亨	compound	5	3	9.787	南部|亨		0	3		
+南部沿海	compound	3	3	10.05	南部|沿海		0	3		
+博特科	compound	6	3	11.951	博|特科		0	3		
+占最近	compound	3	3	7.864	占|最近		0	3		
+卫健	compound	6	3	12.261	卫|健		0	3		
+卫星发射	compound	3	3	8.569	卫星|发射		0	3		
+卫星规模化	compound	3	3	9.486	卫星|规模化		0	3		
+印发关于	compound	5	3	10.239	印发|关于		0	3		
+危险区域	compound	3	3	9.418	危险|区域		0	3		
+即创下	compound	3	3	10.398	即|创下		0	3		
+即讨论	compound	3	3	8.633	即|讨论		0	3		
+压栏	compound	3	3	15.273	压|栏		0	3		
+原以为这件	compound	3	3	15.273	原以为|这件		0	3		
+原因责任	compound	3	3	9.762	原因|责任		0	3		
+原油产量	compound	11	3	7.758	原油|产量		0	3		
+原油连续	compound	3	3	4.519	原油|连续		0	3		
+原签约	compound	3	3	9.6	原|签约		0	3		
+参与埃	compound	3	3	7.77	参与|埃		0	3		
+及其盟友	compound	4	3	12.273	及其|盟友		0	3		
+双向波动	compound	5	3	9.599	双向|波动		0	3		
+双边经贸关系	compound	3	3	13.858	双边|经贸关系		0	3		
+反弹并非	compound	3	3	8.036	反弹|并非		0	3		
+反弹金	compound	11	3	7.56	反弹|金		0	3		
+发动了	compound	6	3	5.093	发动|了		0	3		
+发射任务	compound	3	3	9.7	发射|任务		0	3		
+发射平台	compound	3	3	6.752	发射|平台		0	3		
+发射船	compound	3	3	10.392	发射|船		0	3		
+发展公告	compound	6	3	2.808	发展|公告		0	3		
+发展各	compound	3	3	5.113	发展|各		0	3		
+发展战略	compound+rejected	3	3	3.87	发展|战略	0	0	3		
+发展理念	compound	3	3	7.698	发展|理念		0	3		
+发展论坛	compound	6	3	8.319	发展|论坛		0	3		
+发展难题	compound	3	3	7.85	发展|难题		0	3		
+发展面临	compound	4	3	6.265	发展|面临		0	3		
+发布会请	compound	6	3	8.876	发布会|请		0	3		
+发布航行	compound	4	3	7.344	发布|航行		0	3		
+发河	compound	5	3	10.724	发|河		0	3		
+发生山洪	compound	5	3	8.404	发生|山洪		0	3		
+发生改变	compound+rejected	3	3	7.799	发生|改变	0	0	3		
+发行主体	compound	3	3	7.435	发行|主体		0	3		
+发行超过	compound	6	3	5.355	发行|超过		0	3		
+发表评论	compound	3	3	9.946	发表|评论		0	3		
+发言呼吁	compound	3	3	10.617	发言|呼吁		0	3		
+取得了	compound	3	3	4.726	取得|了		0	3		
+受到影响	compound	3	3	6.581	受到|影响		0	3		
+受夏季	compound	3	3	8.952	受|夏季		0	3		
+叙利亚输油管道	compound	5	3	12.939	叙利亚|输油管道		0	3		
+叠加受	compound	3	3	8.604	叠加|受		0	3		
+另一	compound	3	3	6.546	另|一		0	3		
+另一方面训练	compound	3	3	13.595	另一方面|训练		0	3		
+可能再度	compound	3	3	6.609	可能|再度		0	3		
+可能出现	rejected	3	3			0	0	3		
+可能发生	compound	3	3	4.905	可能|发生		0	3		
+可能带来	compound	3	3	5.963	可能|带来		0	3		
+可能跌	compound	5	3	4.115	可能|跌		0	3		
+可能需要	compound+rejected	3	3	5.765	可能|需要	0	0	3		
+可转换公司债	rejected	3	3			0	0	3		
+台交	compound	6	3	9.594	台|交		0	3		
+台低	compound	4	3	7.844	台|低		0	3		
+台湾社会	compound	3	3	7.126	台湾|社会		0	3		
+台湾证交所	compound	6	3	11.536	台湾|证交所		0	3		
+台网正式	compound	6	3	10.774	台网|正式		0	3		
+台风暴雨	compound	8	3	10.273	台风|暴雨		0	3		
+号发射	compound	3	3	8.537	号|发射		0	3		
+号洪水	compound	7	3	9.562	号|洪水		0	3		
+司令部部队	compound	5	3	9.032	司令部|部队		0	3		
+各国专家	compound	3	3	10.092	各国|专家		0	3		
+合作伙伴关系	rejected	3	3			0	0	3		
+合作实现	compound	3	3	4.046	合作|实现		0	3		
+合作方面	compound	3	3	4.315	合作|方面		0	3		
+合作更好	compound	3	3	6.552	合作|更好		0	3		
+合作标志	compound	3	3	7.9	合作|标志		0	3		
+合作达成	compound	3	3	5.23	合作|达成		0	3		
+合作领域	compound	3	3	3.984	合作|领域		0	3		
+合同迎来	compound	5	3	9.599	合同|迎来		0	3		
+合科技	compound	9	3	7.046	合|科技		0	3		
+合约基本	compound	6	3	8.347	合约|基本		0	3		
+合约涨	compound	10	3	5.039	合约|涨		0	3		
+合计上调	compound	4	3	5.849	合计|上调		0	3		
+合计占	compound	3	3	5.014	合计|占		0	3		
+合适水平	compound	4	3	10.309	合适|水平		0	3		
+吉林做好	compound	6	3	9.5	吉林|做好		0	3		
+吉林段	compound	3	3	10.237	吉林|段		0	3		
+吉瓦	compound	10	3	12.787	吉|瓦		0	3		
+同时实现	rejected	3	3			0	0	3		
+同期亏损	compound	5	3	8.518	同期|亏损		0	3		
+同期低	compound	4	3	7.08	同期|低		0	3		
+同期历史	compound	3	3	6.665	同期|历史		0	3		
+同期基本	compound	3	3	7.103	同期|基本		0	3		
+同步轨道	compound	3	3	11.092	同步|轨道		0	3		
+同比增速	compound	4	3	4.023	同比|增速		0	3		
+同比大增	compound	5	3	6.235	同比|大增		0	3		
+同比实际	compound	4	3	3.557	同比|实际		0	3		
+同比有所	compound	3	3	4.263	同比|有所		0	3		
+同比预	compound	13	3	5.818	同比|预		0	3		
+同比预期	compound	6	3	2.405	同比|预期		0	3		
+同泰	compound	11	3	9.829	同|泰		0	3		
+名义增长	compound	15	3	7.922	名义|增长		0	3		
+名单管理	compound	8	3	8.871	名单|管理		0	3		
+后市表现	compound	3	3	11.98	后市|表现		0	3		
+含农户	compound	6	3	11.328	含|农户		0	3		
+含本	compound	5	3	7.627	含|本		0	3		
+含股	compound	3	3	4.209	含|股		0	3		
+启动国家	compound	7	3	5.655	启动|国家		0	3		
+启动建设	compound	3	3	5.715	启动|建设		0	3		
+启动机制	compound	6	3	8.149	启动|机制		0	3		
+启程前往	compound	3	3	13.688	启程|前往		0	3		
+吸引近	compound	5	3	8.787	吸引|近		0	3		
+呈现指数	compound	3	3	7.15	呈现|指数		0	3		
+员工激励	compound	6	3	10.288	员工|激励		0	3		
+员拟	compound	6	3	8.33	员|拟		0	3		
+周三表示	compound	5	3	4.532	周三|表示		0	3		
+周二上涨	compound	3	3	4.542	周二|上涨		0	3		
+周二美股	compound	4	3	6.875	周二|美股		0	3		
+周期反转	compound	3	3	10.032	周期|反转		0	3		
+周期大幅	compound	3	3	6.38	周期|大幅		0	3		
+周转量同比	compound	5	3	6.515	周转量|同比		0	3		
+咨询合伙	compound	5	3	8.539	咨询|合伙		0	3		
+品库存	compound	3	3	8.539	品|库存		0	3		
+哈撒	compound	6	3	12.465	哈|撒		0	3		
+哈罗娃	compound	9	3	14.425	哈罗|娃		0	3		
+售股	compound	15	3	7.891	售|股		0	3		
+商研判	compound	3	3	11.472	商|研判		0	3		
+器件产能	compound	3	3	10.202	器件|产能		0	3		
+器兴	compound	9	3	12.536	器|兴		0	3		
+四川成都	compound	10	3	11.264	四川|成都		0	3		
+四级救灾	compound	7	3	12.325	四级|救灾		0	3		
+四运载火箭	compound	3	3	11.72	四|运载火箭		0	3		
+回应记者	compound	3	3	5.581	回应|记者		0	3		
+回暖带动	compound	3	3	9.666	回暖|带动		0	3		
+回调之际	compound	4	3	12.309	回调|之际		0	3		
+因为我	compound	3	3	8.048	因为|我		0	3		
+因此未来	compound	3	3	7.55	因此|未来		0	3		
+因素实际	compound	5	3	7.245	因素|实际		0	3		
+因素带来	compound	7	3	8.242	因素|带来		0	3		
+园表示	compound	3	3	6.38	园|表示		0	3		
+固体运载火箭	compound	3	3	13.595	固体|运载火箭		0	3		
+国内外三元	compound	3	3	14.425	国内外|三元		0	3		
+国内市场	compound+rejected	3	3	2.869	国内|市场	0	0	3		
+国内率先	compound	3	3	7.634	国内|率先		0	3		
+国台办回应	compound	6	3	8.55	国台办|回应		0	3		
+国家主席中央军委	compound	4	3	15.595	国家主席|中央军委		0	3		
+国家人工智能	compound	5	3	3.547	国家|人工智能		0	3		
+国家卫	compound	6	3	8.449	国家|卫		0	3		
+国家四级	compound	7	3	8.961	国家|四级		0	3		
+国家基本	compound	7	3	6.545	国家|基本		0	3		
+国家疾病	compound	5	3	7.397	国家|疾病		0	3		
+国家着力	compound	3	3	7.101	国家|着力		0	3		
+国新办举行	compound	4	3	6.025	国新办|举行		0	3		
+国泰海通	compound	6	3	13.858	国泰|海通		0	3		
+国海	compound	11	3	7.693	国|海		0	3		
+国经贸	compound	3	3	9.211	国|经贸		0	3		
+国赴	compound	3	3	7.152	国|赴		0	3		
+国际公共卫生	compound	3	3	8.078	国际|公共卫生		0	3		
+国际合作	compound+rejected	3	3	4.065	国际|合作	0	0	3		
+国领导人	compound	3	3	8.095	国|领导人		0	3		
+图看	compound	5	3	9.617	图|看		0	3		
+地下核设施	compound	6	3	13.536	地下|核设施		0	3		
+地促进	compound	3	3	6.892	地|促进		0	3		
+地区没	compound	3	3	5.833	地区|没		0	3		
+地发生	compound	3	3	5.225	地|发生		0	3		
+地震台网	compound	6	3	13.202	地震|台网		0	3		
+均具备	compound	3	3	7.076	均|具备		0	3		
+均超过	compound	3	3	4.997	均|超过		0	3		
+均达到	compound	3	3	6.044	均|达到		0	3		
+坚决反对	compound	3	3	11.0	坚决|反对		0	3		
+型安排	compound	3	3	7.84	型|安排		0	3		
+型机会	compound	5	3	10.461	型|机会		0	3		
+型流入	compound	10	3	11.162	型|流入		0	3		
+型运载火箭	compound	3	3	9.425	型|运载火箭		0	3		
+城市二手	compound	8	3	10.614	城市|二手		0	3		
+城市新建	compound	11	3	8.872	城市|新建		0	3		
+城镇居民人均	compound	3	3	12.507	城镇居民|人均		0	3		
+城镇消费品	compound	6	3	10.581	城镇|消费品		0	3		
+培育新	compound	4	3	6.337	培育|新		0	3		
+基于公司	compound	4	3	4.359	基于|公司		0	3		
+基产品	compound	6	3	6.267	基|产品		0	3		
+基数每	compound	3	3	10.64	基数|每		0	3		
+基本药物	compound	7	3	9.729	基本|药物		0	3		
+基础软件开发	compound	3	3	10.452	基础|软件开发		0	3		
+基获	compound	3	3	6.71	基|获		0	3		
+堤查	compound	3	3	11.486	堤|查		0	3		
+塔斯尼姆	compound	6	3	15.01	塔斯|尼姆		0	3		
+增幅超	compound	7	3	6.635	增幅|超		0	3		
+增长受益	compound	4	3	5.43	增长|受益		0	3		
+增长就业	compound	4	3	4.971	增长|就业		0	3		
+增长扣除	compound	5	3	6.637	增长|扣除		0	3		
+增长水上	compound	3	3	8.015	增长|水上		0	3		
+增长航空	compound	3	3	3.333	增长|航空		0	3		
+增长超过	compound	5	3	2.798	增长|超过		0	3		
+声明表示	compound	3	3	3.702	声明|表示		0	3		
+声明还	compound	3	3	6.425	声明|还		0	3		
+处于合适	compound	4	3	10.291	处于|合适		0	3		
+处于消费	compound	3	3	5.887	处于|消费		0	3		
+处方并	compound	5	3	8.37	处方|并		0	3		
+复产	compound	3	3	9.127	复|产		0	3		
+夏季处于	compound	3	3	9.416	夏季|处于		0	3		
+外资机构	compound	12	3	9.223	外资|机构		0	3		
+多准备	compound	3	3	6.062	多|准备		0	3		
+多家知名	compound	3	3	9.202	多家|知名		0	3		
+多正	compound	3	3	3.046	多|正		0	3		
+多项纪录	compound	3	3	10.408	多项|纪录		0	3		
+大举增	compound	9	3	10.375	大举|增		0	3		
+大型交易	compound	3	3	6.087	大型|交易		0	3		
+大幅下行	compound	4	3	8.228	大幅|下行		0	3		
+大幅反弹	rejected	3	3			0	0	3		
+大幅回调	compound	4	3	9.55	大幅|回调		0	3		
+大幅拉长	compound	3	3	10.135	大幅|拉长		0	3		
+大幅提价	compound	4	3	10.813	大幅|提价		0	3		
+大核心	compound	3	3	3.955	大|核心		0	3		
+大概率	compound	7	3	7.315	大|概率		0	3		
+大肥猪	compound	3	3	9.152	大|肥猪		0	3		
+大致处于	compound	7	3	10.639	大致|处于		0	3		
+大语言	compound	3	3	9.152	大|语言		0	3		
+大跌近	compound	4	3	9.273	大跌|近		0	3		
+大通布	compound	4	3	8.821	大通|布		0	3		
+大门类	compound	3	3	9.152	大|门类		0	3		
+天津汽车模具	compound	5	3	13.01	天津|汽车模具		0	3		
+天然气公司	compound	6	3	3.916	天然气|公司		0	3		
+天科技	compound	9	3	4.78	天|科技		0	3		
+天齐	compound	3	3	7.567	天|齐		0	3		
+太阳同步	compound	3	3	11.77	太阳|同步		0	3		
+央行正	compound	3	3	2.721	央行|正		0	3		
+央行目前	compound	6	3	4.141	央行|目前		0	3		
+央行继续	compound	6	3	4.762	央行|继续		0	3		
+失信名单	compound	11	3	13.077	失信|名单		0	3		
+女足上映	compound	4	3	14.135	女足|上映		0	3		
+好地	compound	3	3	5.614	好|地		0	3		
+好尽快	compound	3	3	9.12	好|尽快		0	3		
+好达成协议	compound	6	3	8.825	好|达成协议		0	3		
+始终坚持	compound	3	3	10.787	始终|坚持		0	3		
+委员会主席	compound	6	3	5.484	委员会|主席		0	3		
+委员会听证会	compound	4	3	8.442	委员会|听证会		0	3		
+委员会审议	compound	4	3	6.736	委员会|审议		0	3		
+委员会政府	compound	6	3	7.442	委员会|政府		0	3		
+委员会表示	compound	3	3	3.072	委员会|表示		0	3		
+委员会针对	compound	3	3	5.98	委员会|针对		0	3		
+威廉姆斯美国	compound	6	3	3.959	威廉姆斯|美国		0	3		
+威影响	compound	7	3	6.59	威|影响		0	3		
+媒体实施	compound	5	3	6.035	媒体|实施		0	3		
+媒体应用程序	compound	4	3	10.98	媒体|应用程序		0	3		
+媒体表示	compound	4	3	3.502	媒体|表示		0	3		
+媒限制	compound	3	3	8.468	媒|限制		0	3		
+子公司完成	compound	6	3	4.931	子公司|完成		0	3		
+子公司提供	compound	6	3	5.793	子公司|提供		0	3		
+字节跳动	compound	4	3	15.595	字节|跳动		0	3		
+存储公告	compound	4	3	3.628	存储|公告		0	3		
+存储支持	compound	3	3	5.275	存储|支持		0	3		
+存储芯片价格	compound	5	3	6.896	存储芯片|价格		0	3		
+存储芯片行业	compound	3	3	6.355	存储芯片|行业		0	3		
+存储预计	compound	5	3	4.048	存储|预计		0	3		
+孚科技	compound	8	3	7.268	孚|科技		0	3		
+学习贯彻	rejected	3	3			0	0	3		
+它既	compound	4	3	12.135	它|既		0	3		
+安全稳定	compound	3	3	6.058	安全|稳定		0	3		
+安排更好	compound	3	3	8.787	安排|更好		0	3		
+安正	compound	7	3	5.341	安|正		0	3		
+安路	compound	11	3	9.825	安|路		0	3		
+完成相关	compound	3	3	3.221	完成|相关		0	3		
+完成运输	compound	11	3	8.045	完成|运输		0	3		
+完整准确	compound	3	3	12.536	完整|准确		0	3		
+宏气体	compound	8	3	11.813	宏|气体		0	3		
+官员美国	compound	6	3	4.349	官员|美国		0	3		
+官方可能	compound	3	3	7.194	官方|可能		0	3		
+定开	compound	10	3	9.714	定|开		0	3		
+实施宵禁	compound	5	3	8.65	实施|宵禁		0	3		
+实施袭击	compound	4	3	4.766	实施|袭击		0	3		
+实施首批	compound	3	3	7.665	实施|首批		0	3		
+实汽车	compound	7	3	8.211	实|汽车		0	3		
+实消息	compound	6	3	6.025	实|消息		0	3		
+实现物价	compound	4	3	8.194	实现|物价		0	3		
+实现稳健	compound	3	3	7.619	实现|稳健		0	3		
+实现量产	compound	4	3	7.194	实现|量产		0	3		
+审核通过	compound	4	3	6.836	审核|通过		0	3		
+审议会议	compound	4	3	6.751	审议|会议		0	3		
+客户结构	compound	3	3	7.139	客户|结构		0	3		
+客运运力	compound	11	3	13.469	客运|运力		0	3		
+室召开	compound	3	3	10.22	室|召开		0	3		
+家用智能	compound	6	3	9.676	家用|智能		0	3		
+容易解决	compound	3	3	11.72	容易|解决		0	3		
+宽松预期	compound	8	3	8.093	宽松|预期		0	3		
+对抗再度	compound	4	3	10.609	对抗|再度		0	3		
+对话模型	compound	8	3	9.089	对话|模型		0	3		
+封测	compound	4	3	11.044	封|测		0	3		
+封锁伊朗	compound	4	3	4.353	封锁|伊朗		0	3		
+小幅上涨	compound+rejected	3	3	6.37	小幅|上涨	0	0	3		
+小幅下跌	compound	3	3	7.903	小幅|下跌		0	3		
+小幅走高	compound	5	3	9.813	小幅|走高		0	3		
+小程序	compound	14	3	10.335	小|程序		0	3		
+小米集团	compound	7	3	8.16	小米|集团		0	3		
+小组公共卫生	compound	3	3	10.285	小组|公共卫生		0	3		
+就业形势	compound	4	3	10.228	就业|形势		0	3		
+尼姆通讯社	compound	6	3	12.787	尼姆|通讯社		0	3		
+尽快完成	compound	3	3	7.881	尽快|完成		0	3		
+尽快恢复正常	compound	3	3	11.486	尽快恢复|正常		0	3		
+尽快达成协议	compound	3	3	10.965	尽快|达成协议		0	3		
+局势总体	compound	3	3	8.735	局势|总体		0	3		
+局获悉	compound	5	3	8.152	局|获悉		0	3		
+局选派	compound	3	3	11.688	局|选派		0	3		
+居民人均	compound	13	3	11.163	居民|人均		0	3		
+展开深度	compound	3	3	8.929	展开|深度		0	3		
+展望稳定	compound	5	3	8.828	展望|稳定		0	3		
+屡创新	compound	3	3	10.228	屡|创新		0	3		
+山体滑坡	compound	5	3	15.01	山体|滑坡		0	3		
+岁至	compound	8	3	5.624	岁|至		0	3		
+岸人民币	compound	8	3	10.087	岸|人民币		0	3		
+巡堤	compound	3	3	16.01	巡|堤		0	3		
+巡航导弹储存	compound	4	3	13.273	巡航导弹|储存		0	3		
+工业有限公司	compound	3	3	4.273	工业|有限公司		0	3		
+工业领域	compound	3	3	4.898	工业|领域		0	3		
+工作小组	compound	3	3	6.553	工作|小组		0	3		
+工作并	compound	3	3	3.093	工作|并		0	3		
+工作座谈会	compound	11	3	8.427	工作|座谈会		0	3		
+工作方案	rejected	3	3			0	0	3		
+工作职责	compound	4	3	8.733	工作|职责		0	3		
+工作负载	compound	6	3	10.055	工作|负载		0	3		
+工作预计	compound	3	3	2.527	工作|预计		0	3		
+工信	compound	4	3	9.384	工|信		0	3		
+工程公告	compound	5	3	5.181	工程|公告		0	3		
+工艺技术平台	compound	5	3	9.992	工艺技术|平台		0	3		
+巨石公告	compound	4	3	6.923	巨石|公告		0	3		
+巩固公司	compound	4	3	4.359	巩固|公司		0	3		
+巩固拓展	compound	7	3	10.473	巩固|拓展		0	3		
+巩固来之不易	compound	3	3	12.536	巩固|来之不易		0	3		
+巴加	compound	7	3	10.795	巴|加		0	3		
+巴基斯坦指数	compound	6	3	7.362	巴基斯坦|指数		0	3		
+巴林境内	compound	12	3	9.249	巴林|境内		0	3		
+巴西全国	compound	6	3	9.35	巴西|全国		0	3		
+市场价格上涨	compound	3	3	6.722	市场|价格上涨		0	3		
+市场关注	rejected	3	3			0	0	3		
+市场化法治化	compound	3	3	15.273	市场化|法治化		0	3		
+市场向上	compound	3	3	5.892	市场|向上		0	3		
+市场宽	compound	6	3	6.892	市场|宽		0	3		
+市场研究	rejected	3	3			0	0	3		
+市场近	compound	6	3	3.57	市场|近		0	3		
+市场预估	compound	8	3	6.059	市场|预估		0	3		
+布伦特原油价格	compound	6	3	12.672	布伦特|原油价格		0	3		
+布岛上	compound	4	3	12.465	布|岛上		0	3		
+布生产线	compound	7	3	11.572	布|生产线		0	3		
+希尔哈	compound	6	3	11.728	希尔|哈		0	3		
+希望负责	compound	3	3	9.398	希望|负责		0	3		
+希齐	compound	5	3	10.875	希|齐		0	3		
+带动作用	compound	3	3	8.431	带动|作用		0	3		
+带动公司	compound	3	3	3.162	带动|公司		0	3		
+带动而是	compound	3	3	10.753	带动|而是		0	3		
+帮助地区	compound	5	3	8.84	帮助|地区		0	3		
+平衡交易	compound	4	3	7.264	平衡|交易		0	3		
+平衡过渡	compound	3	3	11.849	平衡|过渡		0	3		
+并上调	compound	6	3	4.545	并|上调		0	3		
+并作证	compound	6	3	8.633	并|作证		0	3		
+并减少	compound	5	3	4.336	并|减少		0	3		
+并加强	compound	4	3	5.32	并|加强		0	3		
+并升级	compound	3	3	4.24	并|升级		0	3		
+并发布	compound	5	3	2.927	并|发布		0	3		
+并恢复	compound	3	3	4.173	并|恢复		0	3		
+并成功	compound	5	3	6.16	并|成功		0	3		
+并持续	compound	3	3	2.018	并|持续		0	3		
+并获	compound	3	3	3.891	并|获		0	3		
+并计划	compound	4	3	2.824	并|计划		0	3		
+并达成	compound	3	3	4.503	并|达成		0	3		
+并非消费	compound	3	3	7.237	并非|消费		0	3		
+库存偏	compound	3	3	9.932	库存|偏		0	3		
+库存紧缺	compound	3	3	10.347	库存|紧缺		0	3		
+库开源	compound	6	3	11.844	库|开源		0	3		
+应对方案	compound	3	3	7.247	应对|方案		0	3		
+应急协调	compound	3	3	8.643	应急|协调		0	3		
+度东经	compound	5	3	12.55	度|东经		0	3		
+度发生	compound	5	3	7.883	度|发生		0	3		
+康龙	compound	3	3	8.465	康|龙		0	3		
+延续供不应求	compound	3	3	11.479	延续|供不应求		0	3		
+建投	compound	8	3	9.538	建|投		0	3		
+建设探索	compound	3	3	7.547	建设|探索		0	3		
+开出脑	compound	5	3	12.939	开出|脑		0	3		
+开始主动	compound	3	3	8.139	开始|主动		0	3		
+开始举行	compound	4	3	6.255	开始|举行		0	3		
+开展埃	compound	3	3	7.015	开展|埃		0	3		
+开展战略	compound	3	3	4.953	开展|战略		0	3		
+开展灵活	compound	3	3	8.781	开展|灵活		0	3		
+开展相关	compound	4	3	4.399	开展|相关		0	3		
+开放态度	compound	6	3	12.486	开放|态度		0	3		
+开放模型	compound	3	3	7.399	开放|模型		0	3		
+开混合	compound	10	3	10.714	开|混合		0	3		
+引力一号	compound	14	3	13.202	引力|一号		0	3		
+引进架飞机	compound	4	3	13.84	引进|架飞机		0	3		
+强制披露	compound	4	3	8.765	强制|披露		0	3		
+强势反弹	rejected	3	3			0	0	3		
+强对流天气	compound	3	3	12.951	强对流|天气		0	3		
+强调全面	compound	5	3	8.228	强调|全面		0	3		
+强降雨天气	compound	5	3	10.813	强降雨|天气		0	3		
+当前围绕	compound	3	3	8.385	当前|围绕		0	3		
+当前西非	compound	3	3	8.883	当前|西非		0	3		
+当前调整	compound	3	3	6.176	当前|调整		0	3		
+当天袭击	compound	4	3	5.784	当天|袭击		0	3		
+形势总体	compound	4	3	9.915	形势|总体		0	3		
+彭博	compound	5	3	10.572	彭|博		0	3		
+彰显了	compound	4	3	7.293	彰显|了		0	3		
+影响启动	compound	3	3	4.75	影响|启动		0	3		
+影响存	compound	3	3	3.877	影响|存		0	3		
+影响美国	compound	5	3	2.281	影响|美国		0	3		
+很快达成协议	compound	5	3	10.914	很快|达成协议		0	3		
+得不错	compound	3	3	10.951	得|不错		0	3		
+得到控制	compound	4	3	9.196	得到|控制		0	3		
+微企业	compound	3	3	4.43	微|企业		0	3		
+微公告	compound	4	3	4.025	微|公告		0	3		
+微软目标价	compound	6	3	8.44	微软|目标价		0	3		
+德国央行	compound	4	3	5.422	德国|央行		0	3		
+心怡	compound	3	3	14.595	心|怡		0	3		
+快手	compound	5	3	10.055	快|手		0	3		
+快速发展	compound	3	3	5.56	快速|发展		0	3		
+思特	compound	8	3	10.359	思|特		0	3		
+总书记国家主席	compound	4	3	13.347	总书记|国家主席		0	3		
+总体保持稳定	compound	3	3	11.237	总体|保持稳定		0	3		
+总体稳定	compound	4	3	7.608	总体|稳定		0	3		
+总体运行	compound	4	3	7.565	总体|运行		0	3		
+总周转量	compound	8	3	9.217	总|周转量		0	3		
+总局公示	compound	9	3	11.762	总局|公示		0	3		
+总监办公室	compound	3	3	11.015	总监|办公室		0	3		
+总统佩	compound	5	3	9.818	总统|佩		0	3		
+总统唐纳德	compound	3	3	9.76	总统|唐纳德		0	3		
+总统普京	compound	3	3	10.497	总统|普京		0	3		
+总装出厂	compound	5	3	15.01	总装|出厂		0	3		
+恒瑞医药公告	compound	5	3	7.004	恒瑞医药|公告		0	3		
+恒瑞医药子公司	compound	6	3	9.07	恒瑞医药|子公司		0	3		
+情况举行	compound	4	3	5.712	情况|举行		0	3		
+情况正常	compound	3	3	6.188	情况|正常		0	3		
+惠小	compound	7	3	8.425	惠|小		0	3		
+意外温和	compound	8	3	11.984	意外|温和		0	3		
+慢病	compound	4	3	12.894	慢|病		0	3		
+成为全球	compound	3	3	4.96	成为|全球		0	3		
+成为国内	compound	3	3	5.665	成为|国内		0	3		
+成为美国	compound	3	3	3.006	成为|美国		0	3		
+成功完成	compound	7	3	7.353	成功|完成		0	3		
+成功手术	compound	5	3	10.8	成功|手术		0	3		
+成员副局长	compound	3	3	10.01	成员|副局长		0	3		
+成果丰硕	compound	3	3	12.737	成果|丰硕		0	3		
+成立出资额	compound	5	3	9.017	成立|出资额		0	3		
+成立执行	compound	3	3	5.93	成立|执行		0	3		
+成立科技	compound	6	3	3.276	成立|科技		0	3		
+成长赛道	compound	3	3	10.143	成长|赛道		0	3		
+我以为	compound	3	3	8.185	我|以为		0	3		
+我们正	compound	5	3	4.066	我们|正		0	3		
+我们注意	compound	5	3	7.294	我们|注意		0	3		
+我们热忱	compound	3	3	8.997	我们|热忱		0	3		
+我们看到	compound	4	3	7.898	我们|看到		0	3		
+我们预计	compound	5	3	3.428	我们|预计		0	3		
+我原以为	compound	3	3	9.922	我|原以为		0	3		
+我来说	compound	3	3	8.337	我|来说		0	3		
+战斗机无人机	compound	5	3	9.409	战斗机|无人机		0	3		
+战略合作伙伴	compound	4	3	9.123	战略|合作伙伴		0	3		
+截至今天	compound	5	3	5.969	截至|今天		0	3		
+截至纽约	compound	4	3	5.604	截至|纽约		0	3		
+房地产开发	compound	8	3	10.6	房地产|开发		0	3		
+所谓大陆	compound	4	3	9.336	所谓|大陆		0	3		
+手游	compound	4	3	11.688	手|游		0	3		
+扎哈罗	compound	9	3	12.688	扎|哈罗		0	3		
+打击旨	compound	4	3	7.253	打击|旨		0	3		
+打印设备	compound	7	3	9.242	打印|设备		0	3		
+扣除价格	compound	5	3	8.481	扣除|价格		0	3		
+执行海上	compound	3	3	8.15	执行|海上		0	3		
+扩大消费	compound	4	3	5.222	扩大|消费		0	3		
+扩张计划	compound	5	3	6.605	扩张|计划		0	3		
+扩张转向	compound	4	3	9.42	扩张|转向		0	3		
+扩股引入	compound	6	3	13.372	扩股|引入		0	3		
+批准发行	rejected	3	3			0	0	3		
+找到新	compound	8	3	7.99	找到|新		0	3		
+承诺认购	compound	5	3	10.315	承诺|认购		0	3		
+技术专家	compound	6	3	7.835	技术|专家		0	3		
+技术平台	compound	3	3	4.582	技术|平台		0	3		
+技术投入	compound	3	3	5.856	技术|投入		0	3		
+抄底资金	compound	4	3	9.595	抄底|资金		0	3		
+投入力度	compound	3	3	7.528	投入|力度		0	3		
+投入同比	compound	10	3	5.256	投入|同比		0	3		
+投入帮助	compound	3	3	9.026	投入|帮助		0	3		
+投建	compound	4	3	8.538	投|建		0	3		
+折叠屏	compound	12	3	13.894	折叠|屏		0	3		
+抢险工作	compound	7	3	8.863	抢险|工作		0	3		
+报道还	compound	3	3	5.295	报道|还		0	3		
+报道韩国	compound	6	3	5.062	报道|韩国		0	3		
+抵达上海	compound	7	3	8.987	抵达|上海		0	3		
+抹去	compound	5	3	12.84	抹|去		0	3		
+拉升涨	compound	6	3	13.822	拉|升涨		0	3		
+拓二季度	compound	6	3	9.271	拓|二季度		0	3		
+拓展两	compound	3	3	7.685	拓展|两		0	3		
+招银	compound	5	3	10.688	招|银		0	3		
+拟人化互动	compound	3	3	11.64	拟人化|互动		0	3		
+拟创办	compound	6	3	9.237	拟|创办		0	3		
+拟参与	compound	7	3	6.137	拟|参与		0	3		
+拟派发	compound	4	3	7.745	拟|派发		0	3		
+拟用于	compound	3	3	4.565	拟|用于		0	3		
+持开放	compound	6	3	9.486	持|开放		0	3		
+持续偏紧	compound	3	3	8.243	持续|偏紧		0	3		
+持续加强	compound	3	3	4.837	持续|加强		0	3		
+持续去	compound	6	3	6.81	持续|去		0	3		
+持续回暖	compound	3	3	6.477	持续|回暖		0	3		
+持续增加	compound	3	3	3.307	持续|增加		0	3		
+持续大幅	compound	3	3	4.105	持续|大幅		0	3		
+持续性还	compound	3	3	10.84	持续性|还		0	3		
+持续扩产	compound	3	3	7.243	持续|扩产		0	3		
+持续抬升	compound	3	3	7.565	持续|抬升		0	3		
+持续推动	compound	3	3	3.646	持续|推动		0	3		
+持续经营	compound+rejected	3	3	4.073	持续|经营	0	0	3		
+持续落地	compound	3	3	4.95	持续|落地		0	3		
+持续高	compound	3	3	2.247	持续|高		0	3		
+持股数量	compound+rejected	3	3	6.465	持股|数量	0	0	3		
+挂钩韩国	compound	3	3	8.869	挂钩|韩国		0	3		
+指引区间	compound	5	3	10.104	指引|区间		0	3		
+指挥控制中心	compound	3	3	14.01	指挥|控制中心		0	3		
+指数为	rejected	3	3			0	0	3		
+指数向上	compound	4	3	7.025	指数|向上		0	3		
+指数级	compound	3	3	4.966	指数|级		0	3		
+指标并非	compound	4	3	8.596	指标|并非		0	3		
+指标来	compound	5	3	7.158	指标|来		0	3		
+按照国家	compound	4	3	6.623	按照|国家		0	3		
+振消费	compound	5	3	8.12	振|消费		0	3		
+挺价	compound	3	3	11.385	挺|价		0	3		
+授权特朗普	compound	4	3	6.255	授权|特朗普		0	3		
+探索使用	compound	5	3	8.781	探索|使用		0	3		
+接受了	compound	5	3	4.952	接受|了		0	3		
+接受治疗	compound	3	3	8.347	接受|治疗		0	3		
+接受美国	compound	6	3	4.665	接受|美国		0	3		
+接口首张	compound	5	3	13.409	接口|首张		0	3		
+推动下	compound	5	3	6.055	推动|下		0	3		
+推动落实	compound	3	3	6.939	推动|落实		0	3		
+推进人工智能	compound	4	3	4.531	推进|人工智能		0	3		
+措施其中	compound	5	3	6.08	措施|其中		0	3		
+提交参议院	compound	5	3	10.439	提交|参议院		0	3		
+提价合计	compound	4	3	10.614	提价|合计		0	3		
+提供支撑	compound	3	3	6.617	提供|支撑		0	3		
+提供更多	rejected	3	3			0	0	3		
+提出要求	compound	5	3	7.985	提出|要求		0	3		
+提升民营企业	compound	3	3	8.061	提升|民营企业		0	3		
+提升高端	compound	3	3	6.007	提升|高端		0	3		
+提示前期	compound	3	3	10.472	提示|前期		0	3		
+援引韩国	compound	3	3	6.547	援引|韩国		0	3		
+搭乘东方	compound	3	3	11.595	搭乘|东方		0	3		
+撒韦	compound	6	3	14.273	撒|韦		0	3		
+支持服务	compound	3	3	4.076	支持|服务		0	3		
+支援埃	compound	6	3	11.185	支援|埃		0	3		
+支撑股	compound	3	3	4.891	支撑|股		0	3		
+收盘沪	compound	3	3	6.686	收盘|沪		0	3		
+收费标准	compound	6	3	10.328	收费|标准		0	3		
+改变当前	compound	3	3	8.578	改变|当前		0	3		
+政府共同	compound	4	3	7.06	政府|共同		0	3		
+政策落地	compound	3	3	5.844	政策|落地		0	3		
+政绩观学习	compound	6	3	12.595	政绩观|学习		0	3		
+效率提升	compound	4	3	7.533	效率|提升		0	3		
+救灾应急	compound	7	3	9.714	救灾|应急		0	3		
+数值孔径光刻机	compound	5	3	10.762	数值孔径|光刻机		0	3		
+数十个军事	compound	4	3	11.867	数十个|军事		0	3		
+数字科技	compound	4	3	4.361	数字|科技		0	3		
+数据中心基础设施	compound	5	3	8.153	数据中心|基础设施		0	3		
+数据中心领域	compound	3	3	5.972	数据中心|领域		0	3		
+数据好	compound	5	3	4.77	数据|好		0	3		
+数据意外	compound	6	3	7.545	数据|意外		0	3		
+数量股	compound	3	3	5.083	数量|股		0	3		
+整体处于	compound	3	3	6.647	整体|处于		0	3		
+整体营	compound	3	3	6.885	整体|营		0	3		
+斯塔默	compound	5	3	11.939	斯塔|默		0	3		
+斯托克指数	compound	3	3	8.025	斯托克|指数		0	3		
+新一轮针对	compound	6	3	7.703	新一轮|针对		0	3		
+新业务	compound	4	3	3.139	新|业务		0	3		
+新产能	compound	3	3	3.405	新|产能		0	3		
+新制裁	compound	6	3	5.738	新|制裁		0	3		
+新华社记者	compound	3	3	5.811	新华社|记者		0	3		
+新基建	compound	5	3	7.119	新|基建		0	3		
+新增产能	rejected	3	3			0	0	3		
+新增诉讼	compound	6	3	8.315	新增|诉讼		0	3		
+新建工厂	compound	6	3	9.569	新建|工厂		0	3		
+新材料有限公司	compound	6	3	8.092	新材料|有限公司		0	3		
+新监测	compound	5	3	6.165	新|监测		0	3		
+新石油	compound	3	3	3.874	新|石油		0	3		
+新科技	compound	8	3	2.47	新|科技		0	3		
+新能源机器	compound	3	3	9.654	新能源|机器		0	3		
+新药涨	compound	5	3	5.117	新药|涨		0	3		
+新规	compound	13	3	6.022	新|规		0	3		
+新计划	compound	4	3	2.573	新|计划		0	3		
+新路径	compound	5	3	7.311	新|路径		0	3		
+新闻网站	compound	5	3	7.15	新闻|网站		0	3		
+方一道	compound	3	3	10.77	方|一道		0	3		
+方向领	compound	4	3	9.743	方向|领		0	3		
+方式积极	compound	3	3	7.135	方式|积极		0	3		
+方案制定	compound	3	3	7.683	方案|制定		0	3		
+方面均	compound	3	3	5.491	方面|均		0	3		
+方面获悉	compound	4	3	6.692	方面|获悉		0	3		
+旅客周转量	compound	3	3	10.913	旅客|周转量		0	3		
+旅客运输量	compound	9	3	12.72	旅客|运输量		0	3		
+旗下产品	compound	6	3	5.865	旗下|产品		0	3		
+无人机阵地	compound	4	3	10.502	无人机|阵地		0	3		
+无疑过	compound	5	3	12.287	无疑|过		0	3		
+旭创	compound	7	3	8.359	旭|创		0	3		
+明显低于	compound	3	3	8.163	明显|低于		0	3		
+明确了	compound	3	3	5.347	明确|了		0	3		
+明表示	compound	4	3	3.777	明|表示		0	3		
+易购	compound	7	3	11.758	易|购		0	3		
+星期三上午	compound	4	3	11.781	星期三|上午		0	3		
+星期三下午	compound	3	3	10.965	星期三|下午		0	3		
+星网	compound	7	3	8.701	星|网		0	3		
+显示印尼	compound	5	3	7.015	显示|印尼		0	3		
+显示没	compound	6	3	5.091	显示|没		0	3		
+显示沪	compound	3	3	4.144	显示|沪		0	3		
+显著跑	compound	3	3	10.536	显著|跑		0	3		
+普遍预期	compound	4	3	7.022	普遍|预期		0	3		
+智化	compound	3	3	6.866	智|化		0	3		
+智科技	compound	4	3	4.02	智|科技		0	3		
+智能大	compound	3	3	2.818	智能|大		0	3		
+智能家居家电	compound	3	3	14.595	智能家居|家电		0	3		
+智能眼镜	compound	5	3	7.998	智能|眼镜		0	3		
+智航	compound	9	3	9.61	智|航		0	3		
+暂停交易	compound	6	3	7.565	暂停|交易		0	3		
+暴跌创下	compound	3	3	10.465	暴跌|创下		0	3		
+暴雨洪水	compound	4	3	8.987	暴雨|洪水		0	3		
+暴雨黄色	compound	7	3	11.173	暴雨|黄色		0	3		
+暴露了	compound	3	3	7.463	暴露|了		0	3		
+更为广泛	compound	3	3	12.507	更为|广泛		0	3		
+更加明显	compound	4	3	9.176	更加|明显		0	3		
+更新项目	compound	3	3	6.572	更新|项目		0	3		
+曼表示	compound	6	3	5.947	曼|表示		0	3		
+曾表示	compound	4	3	4.988	曾|表示		0	3		
+最后交易日	rejected	3	3			0	0	3		
+最大固体	compound	3	3	10.749	最大|固体		0	3		
+最大民商	compound	3	3	10.749	最大|民商		0	3		
+最大规模	rejected	3	3			0	0	3		
+最新上涨	compound	6	3	5.542	最新|上涨		0	3		
+最新公告	compound	5	3	4.555	最新|公告		0	3		
+最新研究	compound	3	3	5.35	最新|研究		0	3		
+最高水平	compound	3	3	6.627	最高|水平		0	3		
+有关规定	compound+rejected	3	3	8.234	有关|规定	0	0	3		
+有关负责人	compound+rejected	3	3	8.152	有关|负责人	0	0	3		
+有力有效	compound	3	3	11.77	有力|有效		0	3		
+有所下降	compound	3	3	5.673	有所|下降		0	3		
+有效回落	compound	3	3	8.364	有效|回落		0	3		
+有效提升	compound	3	3	6.674	有效|提升		0	3		
+有望持续	rejected	3	3			0	0	3		
+有望逐步	compound	4	3	7.663	有望|逐步		0	3		
+有权采取	compound	3	3	11.237	有权|采取		0	3		
+有研硅	compound	3	3	13.202	有研|硅		0	3		
+有限公司出资额	compound	3	3	7.858	有限公司|出资额		0	3		
+服务仍然	compound	3	3	7.766	服务|仍然		0	3		
+服务价格	compound+rejected	3	3	3.491	服务|价格	0	0	3		
+服务器交付	compound	3	3	8.84	服务器|交付		0	3		
+服务器芯片	compound	4	3	7.439	服务器|芯片		0	3		
+服务大	compound	8	3	4.197	服务|大		0	3		
+服务消费	compound	14	3	6.459	服务|消费		0	3		
+服务点	rejected	3	3			0	0	3		
+服务迎来	compound	3	3	5.766	服务|迎来		0	3		
+服务零售总额	compound	7	3	8.448	服务|零售总额		0	3		
+期临床	compound	5	3	8.354	期|临床		0	3		
+未来一周	compound	5	3	7.617	未来|一周		0	3		
+本次会议	compound	4	3	6.365	本次|会议		0	3		
+本次共有	compound	3	3	8.243	本次|共有		0	3		
+本次增资	compound	4	3	7.81	本次|增资		0	3		
+本次解除	compound	3	3	8.243	本次|解除		0	3		
+本次调整	compound	3	3	5.77	本次|调整		0	3		
+本次谈判	compound	3	3	6.611	本次|谈判		0	3		
+本次转让	compound	3	3	7.477	本次|转让		0	3		
+本轮生猪	compound	3	3	9.237	本轮|生猪		0	3		
+本轮谈判	compound	4	3	9.055	本轮|谈判		0	3		
+机制暂停	compound	6	3	9.818	机制|暂停		0	3		
+机器视觉	compound	3	3	12.398	机器|视觉		0	3		
+机库以及	compound	3	3	11.025	机库|以及		0	3		
+机接口	compound	10	3	13.216	机|接口		0	3		
+机构提示	compound	3	3	7.407	机构|提示		0	3		
+机构正	compound	4	3	3.806	机构|正		0	3		
+机构看好	compound	4	3	7.282	机构|看好		0	3		
+机构表示	compound	3	3	2.389	机构|表示		0	3		
+机构认为	compound	3	3	5.112	机构|认为		0	3		
+机械订单	compound	8	3	10.491	机械|订单		0	3		
+李迪	compound	3	3	7.595	李|迪		0	3		
+材全资	compound	5	3	7.951	材|全资		0	3		
+材公告	compound	5	3	5.278	材|公告		0	3		
+材料制造	compound	3	3	7.584	材料|制造		0	3		
+来公司	compound	8	3	3.289	来|公司		0	3		
+来双边	compound	3	3	10.143	来|双边		0	3		
+来看我	compound	4	3	6.167	来看|我		0	3		
+来看支撑	compound	3	3	7.84	来看|支撑		0	3		
+松辽水利	compound	8	3	13.425	松辽|水利		0	3		
+板昭	compound	4	3	7.539	板|昭		0	3		
+板股	compound	10	3	4.965	板|股		0	3		
+极大幅度	compound	3	3	11.309	极|大幅度		0	3		
+极致结构性	compound	3	3	12.656	极致|结构性		0	3		
+查险	compound	3	3	10.486	查|险		0	3		
+株冶	compound	4	3	15.595	株|冶		0	3		
+核实截至	compound	3	3	8.67	核实|截至		0	3		
+核心定位	compound	3	3	8.591	核心|定位		0	3		
+核心指标	compound	6	3	7.354	核心|指标		0	3		
+核心机械	compound	8	3	10.491	核心|机械		0	3		
+核心逻辑	compound	3	3	7.591	核心|逻辑		0	3		
+核查委员会	compound	3	3	8.55	核查|委员会		0	3		
+根据相关	compound	4	3	4.533	根据|相关		0	3		
+格姆	compound	6	3	11.103	格|姆		0	3		
+案公示	compound	4	3	11.177	案|公示		0	3		
+检察机关依法	compound	4	3	12.465	检察机关|依法		0	3		
+棕榈油协会	compound	5	3	9.559	棕榈油|协会		0	3		
+概念盘中	compound	4	3	7.554	概念|盘中		0	3		
+模型公司	compound	5	3	2.068	模型|公司		0	3		
+欧洲央行科	compound	6	3	6.02	欧洲央行|科		0	3		
+欧洲央行管委会	compound	6	3	11.664	欧洲央行|管委会		0	3		
+欧科	compound	11	3	7.018	欧|科		0	3		
+欧股	compound	5	3	5.405	欧|股		0	3		
+款手机	compound	4	3	7.978	款|手机		0	3		
+正会见	compound	4	3	5.99	正|会见		0	3		
+正密切	compound	4	3	6.475	正|密切		0	3		
+正常企业	compound	4	3	5.094	正常|企业		0	3		
+正常经营	compound	3	3	6.579	正常|经营		0	3		
+正式成为	rejected	3	3			0	0	3		
+正式揭牌	compound	6	3	10.189	正式|揭牌		0	3		
+正式测定	compound	6	3	10.774	正式|测定		0	3		
+正式迈入	compound	3	3	10.037	正式|迈入		0	3		
+正推进	compound	7	3	4.96	正|推进		0	3		
+正朝着	compound	4	3	8.534	正|朝着		0	3		
+正逐步	compound	3	3	4.922	正|逐步		0	3		
+此前披露	compound	4	3	5.031	此前|披露		0	3		
+此次合作	compound	3	3	5.687	此次|合作		0	3		
+此次备案	compound	3	3	7.6	此次|备案		0	3		
+此次谈判	compound	3	3	7.553	此次|谈判		0	3		
+死亡例	compound	4	3	10.181	死亡|例		0	3		
+每一寸土地	compound	4	3	14.425	每一寸|土地		0	3		
+每盎司美元	compound	8	3	8.542	每盎司|美元		0	3		
+每股港元	compound	5	3	9.747	每股|港元		0	3		
+比当前	compound	3	3	5.341	比|当前		0	3		
+比提升	compound	3	3	4.132	比|提升		0	3		
+比重达到	compound	3	3	9.688	比重|达到		0	3		
+比预计	compound	5	3	3.173	比|预计		0	3		
+毛棕榈油	compound	4	3	9.425	毛|棕榈油		0	3		
+民商火箭	compound	3	3	15.273	民商|火箭		0	3		
+水上运输业	compound	3	3	15.01	水上|运输业		0	3		
+水利部松辽	compound	6	3	11.965	水利部|松辽		0	3		
+永辉	compound	11	3	11.922	永|辉		0	3		
+汽车电子	compound	4	3	6.354	汽车|电子		0	3		
+沃什说	compound	3	3	4.199	沃什|说		0	3		
+沃什随着	compound	6	3	6.167	沃什|随着		0	3		
+沪金	rejected	3	3			0	0	3		
+沪银	compound	4	3	7.647	沪|银		0	3		
+河流洪水	compound	3	3	9.194	河流|洪水		0	3		
+治理安全	compound	3	3	7.33	治理|安全		0	3		
+沿海地区船只	compound	3	3	10.465	沿海地区|船只		0	3		
+法尔斯通讯社	compound	6	3	12.787	法尔斯|通讯社		0	3		
+法律诉讼	rejected	3	3			0	0	3		
+法治化国际化	compound	3	3	15.595	法治化|国际化		0	3		
+波动主要	compound	7	3	5.959	波动|主要		0	3		
+波动影响	compound	3	3	4.367	波动|影响		0	3		
+波动正	compound	6	3	4.846	波动|正		0	3		
+注销并	compound	3	3	5.775	注销|并		0	3		
+泰和科技	compound	8	3	8.268	泰和|科技		0	3		
+泽希	compound	5	3	11.074	泽|希		0	3		
+洛克希德马丁	compound	6	3	14.595	洛克希德|马丁		0	3		
+流入市场	compound	9	3	7.477	流入|市场		0	3		
+流出超	compound	5	3	7.635	流出|超		0	3		
+流动性充足	compound	6	3	9.965	流动性|充足		0	3		
+测试设备	compound	4	3	7.734	测试|设备		0	3		
+海上卫星	compound	3	3	8.298	海上|卫星		0	3		
+海上发射	compound	6	3	9.735	海上|发射		0	3		
+海事局发布	compound	4	3	8.152	海事局|发布		0	3		
+海事局网站	compound	4	3	12.071	海事局|网站		0	3		
+海力士美股	compound	5	3	6.392	海力士|美股		0	3		
+海域执行	compound	3	3	9.259	海域|执行		0	3		
+海立	rejected	3	3			0	0	3		
+海航控股	compound	12	3	10.285	海航|控股		0	3		
+海阳东方	compound	5	3	12.595	海阳|东方		0	3		
+消费十五	compound	4	3	8.518	消费|十五		0	3		
+消费商品	compound	8	3	7.652	消费|商品		0	3		
+消费回暖	compound	3	3	8.103	消费|回暖		0	3		
+消费淡季	compound	3	3	8.869	消费|淡季		0	3		
+消费类型	compound	3	3	9.606	消费|类型		0	3		
+消费级	compound	3	3	6.547	消费|级		0	3		
+涉嫌受贿	compound	4	3	12.84	涉嫌|受贿		0	3		
+涨上海	compound	4	3	2.457	涨|上海		0	3		
+涨乙二醇	compound	4	3	6.965	涨|乙二醇		0	3		
+涨亚马逊	compound	4	3	6.058	涨|亚马逊		0	3		
+涨势扩大	compound	7	3	8.064	涨势|扩大		0	3		
+涨德国	compound	5	3	4.097	涨|德国		0	3		
+涨水过程	compound	3	3	13.595	涨水|过程		0	3		
+涨纳斯达克	compound	4	3	5.21	涨|纳斯达克		0	3		
+涨行情	compound	3	3	4.341	涨|行情		0	3		
+涨集运	compound	5	3	6.587	涨|集运		0	3		
+液化天然气	compound	3	3	11.922	液化|天然气		0	3		
+淡季冻	compound	3	3	14.273	淡季|冻		0	3		
+深入交流	compound	3	3	9.505	深入|交流		0	3		
+深入贯彻落实	compound	4	3	12.025	深入|贯彻落实		0	3		
+深化合作	compound	6	3	7.552	深化|合作		0	3		
+深度求索	compound	4	3	12.202	深度|求索		0	3		
+深度调用	compound	3	3	9.539	深度|调用		0	3		
+深成指跌	compound	3	3	7.856	深成指|跌		0	3		
+清溢	compound	3	3	13.347	清|溢		0	3		
+清辉	compound	3	3	9.887	清|辉		0	3		
+温和上涨	compound	5	3	6.905	温和|上涨		0	3		
+温和回落	compound	3	3	8.928	温和|回落		0	3		
+港号	compound	3	3	8.671	港|号		0	3		
+港总装	compound	5	3	12.64	港|总装		0	3		
+湖北湖南	compound	4	3	11.894	湖北|湖南		0	3		
+源制药	compound	9	3	11.202	源|制药		0	3		
+溢光电	compound	3	3	14.595	溢|光电		0	3		
+滑坡泥石流	compound	3	3	15.01	滑坡|泥石流		0	3		
+满足了	compound	3	3	5.19	满足|了		0	3		
+满足低	compound	3	3	8.299	满足|低		0	3		
+澜介绍	compound	3	3	7.732	澜|介绍		0	3		
+激励计划	compound	4	3	6.727	激励|计划		0	3		
+灵活务实	compound	3	3	12.688	灵活|务实		0	3		
+热忱欢迎	compound	7	3	14.273	热忱|欢迎		0	3		
+热议	compound	3	3	13.092	热|议		0	3		
+煤科技	compound	11	3	7.48	煤|科技		0	3		
+燃料油涨	compound	8	3	5.878	燃料油|涨		0	3		
+牢固树立	compound	3	3	14.01	牢固|树立		0	3		
+牵头组织	compound	4	3	10.143	牵头|组织		0	3		
+特威	compound	8	3	8.67	特|威		0	3		
+特朗普召集	compound	5	3	9.196	特朗普|召集		0	3		
+特朗普美国	compound	6	3	2.585	特朗普|美国		0	3		
+特朗普谈及	compound	6	3	8.945	特朗普|谈及		0	3		
+特色社会主义	compound	5	3	14.302	特色|社会主义		0	3		
+状态下	compound	3	3	6.845	状态|下		0	3		
+独家获悉	compound	4	3	9.489	独家|获悉		0	3		
+獐子岛	compound	9	3	12.425	獐子|岛		0	3		
+率先满足	compound	3	3	9.798	率先|满足		0	3		
+现场处置	compound	3	3	9.215	现场|处置		0	3		
+现场应急	compound	3	3	8.189	现场|应急		0	3		
+现有基础	compound	5	3	9.665	现有|基础		0	3		
+现有车	compound	3	3	10.132	现有|车		0	3		
+现金投放	compound	3	3	9.398	现金|投放		0	3		
+理念高质量	compound	5	3	11.347	理念|高质量		0	3		
+理想超	compound	5	3	7.635	理想|超		0	3		
+理由提高	compound	6	3	10.07	理由|提高		0	3		
+甘肃南部	compound	5	3	10.022	甘肃|南部		0	3		
+生产效率	rejected	3	3			0	0	3		
+生产线建设项目	compound	7	3	12.532	生产线|建设项目		0	3		
+生活秩序	compound	3	3	11.514	生活|秩序		0	3		
+生物公告	compound	6	3	5.013	生物|公告		0	3		
+生物涨	compound	5	3	4.333	生物|涨		0	3		
+生猪产能	compound	3	3	6.845	生猪|产能		0	3		
+生猪养殖	compound	10	3	11.559	生猪|养殖		0	3		
+生猪市场价	compound	3	3	12.237	生猪|市场价		0	3		
+生猪行情	compound	3	3	8.613	生猪|行情		0	3		
+用于支持	compound	3	3	5.357	用于|支持		0	3		
+用于高速	compound	7	3	9.729	用于|高速		0	3		
+用户报告	compound	5	3	7.265	用户|报告		0	3		
+申请盘中	compound	3	3	7.81	申请|盘中		0	3		
+电子三	compound	3	3	5.583	电子|三		0	3		
+电子专用	compound	3	3	7.905	电子|专用		0	3		
+电子元器件	compound	3	3	9.49	电子|元器件		0	3		
+电子级	compound	6	3	7.653	电子|级		0	3		
+电投	compound	11	3	8.034	电|投		0	3		
+电报解读	compound	3	3	13.688	电报|解读		0	3		
+电气公告	compound	6	3	5.798	电气|公告		0	3		
+电科	compound	8	3	5.495	电|科		0	3		
+电网运营	compound	6	3	8.567	电网|运营		0	3		
+疫情研判	compound	3	3	10.025	疫情|研判		0	3		
+登录问题	compound	5	3	10.005	登录|问题		0	3		
+白宫会见	compound	4	3	9.295	白宫|会见		0	3		
+白宫战情	compound	3	3	11.688	白宫|战情		0	3		
+白宫活动	compound	6	3	9.032	白宫|活动		0	3		
+白酒概念	compound	5	3	8.967	白酒|概念		0	3		
+皮尔巴拉	compound	9	3	12.237	皮尔巴|拉		0	3		
+盐酸曲	compound	7	3	14.595	盐酸|曲		0	3		
+监委纪律	compound	4	3	11.164	监委|纪律		0	3		
+监察委员会	compound	3	3	8.463	监察|委员会		0	3		
+监测工具	compound	5	3	8.985	监测|工具		0	3		
+监督管理严重	compound	5	3	11.019	监督管理|严重		0	3		
+监管要求	compound	5	3	7.311	监管|要求		0	3		
+监高	compound	3	3	9.277	监|高		0	3		
+盖乐	compound	3	3	16.01	盖|乐		0	3		
+盘上涨	compound	6	3	4.114	盘|上涨		0	3		
+盘中跌超	compound	5	3	8.325	盘中|跌超		0	3		
+盘数据	compound	3	3	3.055	盘|数据		0	3		
+盘随着	compound	3	3	5.515	盘|随着		0	3		
+盛迪	compound	5	3	7.767	盛|迪		0	3		
+盟友利益	compound	4	3	12.84	盟友|利益		0	3		
+目前处于	compound	6	3	5.82	目前|处于		0	3		
+目前尚	compound	4	3	6.369	目前|尚		0	3		
+目前尚未	compound	5	3	6.732	目前|尚未		0	3		
+目前没	compound	5	3	5.504	目前|没		0	3		
+目前生猪	compound	3	3	5.767	目前|生猪		0	3		
+目前约	compound	5	3	3.779	目前|约		0	3		
+目前高端	compound	3	3	5.369	目前|高端		0	3		
+目标价不变	compound	7	3	8.701	目标价|不变		0	3		
+目标价美元	compound	6	3	4.805	目标价|美元		0	3		
+盯盘	compound	3	3	10.017	盯|盘		0	3		
+直到我	compound	5	3	9.074	直到|我		0	3		
+相关人士	compound+rejected	3	3	5.154	相关|人士	0	0	3		
+相关传闻	compound	6	3	7.891	相关|传闻		0	3		
+相关公司	rejected	3	3			0	0	3		
+相关工商	compound	3	3	5.813	相关|工商		0	3		
+相关技术	compound	3	3	3.803	相关|技术		0	3		
+相关报道	compound	3	3	3.931	相关|报道		0	3		
+相关数据	compound	3	3	2.514	相关|数据		0	3		
+相关负责人	compound	4	3	6.306	相关|负责人		0	3		
+相关问题	compound	4	3	4.734	相关|问题		0	3		
+相处得	compound	3	3	12.688	相处|得		0	3		
+相比此前	compound	5	3	8.276	相比|此前		0	3		
+看到第二轮	compound	6	3	11.77	看到|第二轮		0	3		
+看懂	compound	5	3	11.01	看|懂		0	3		
+真机	compound	3	3	12.858	真|机		0	3		
+真正意义	compound	3	3	11.61	真正|意义		0	3		
+着力化解	compound	3	3	12.372	着力|化解		0	3		
+着力提升	compound	3	3	7.954	着力|提升		0	3		
+短债	compound	5	3	9.437	短|债		0	3		
+短期来看	compound	4	3	8.67	短期|来看		0	3		
+短板弱项	compound	3	3	14.595	短板|弱项		0	3		
+短线拉升	compound	12	3	11.578	短线|拉升		0	3		
+石油交易	compound	5	3	5.601	石油|交易		0	3		
+石油协会	compound	6	3	8.314	石油|协会		0	3		
+石油天然气	compound	6	3	7.999	石油|天然气		0	3		
+研判防控	compound	3	3	10.684	研判|防控		0	3		
+研发一款	compound	3	3	9.366	研发|一款		0	3		
+研发团队	compound	3	3	7.406	研发|团队		0	3		
+研究人员	compound	5	3	6.879	研究|人员		0	3		
+研究团队	compound	3	3	6.371	研究|团队		0	3		
+研究数据	compound	3	3	2.953	研究|数据		0	3		
+研究有限公司	compound	4	3	3.915	研究|有限公司		0	3		
+研选	compound	3	3	9.835	研|选		0	3		
+硬件设备	compound	4	3	7.435	硬件|设备		0	3		
+硬件销售	compound	3	3	7.438	硬件|销售		0	3		
+硬科	compound	9	3	8.214	硬|科		0	3		
+确定公司	compound	3	3	3.588	确定|公司		0	3		
+磷酸铁	compound	3	3	14.273	磷酸|铁		0	3		
+示范区建设	compound	4	3	9.146	示范区|建设		0	3		
+社会主义思想	compound	3	3	13.565	社会主义|思想		0	3		
+社会消费	compound	8	3	7.196	社会|消费		0	3		
+票房突破	compound	3	3	8.866	票房|突破		0	3		
+禁止驶入	compound	3	3	13.273	禁止|驶入		0	3		
+福鑫	compound	11	3	9.295	福|鑫		0	3		
+私募产品	compound	6	3	6.294	私募|产品		0	3		
+私募平均	compound	6	3	9.231	私募|平均		0	3		
+科威特防空	compound	5	3	9.702	科威特|防空		0	3		
+科威特阿里	compound	4	3	7.743	科威特|阿里		0	3		
+科技企业	compound	5	3	2.198	科技|企业		0	3		
+科技发展	compound	7	3	2.916	科技|发展		0	3		
+科技型中小企业	compound	4	3	14.688	科技型|中小企业		0	3		
+科技成长	compound	3	3	5.209	科技|成长		0	3		
+科技拟	compound	6	3	2.911	科技|拟		0	3		
+科技控股	compound	4	3	3.373	科技|控股		0	3		
+科技最新	compound	5	3	4.44	科技|最新		0	3		
+科技朱	compound	6	3	5.461	科技|朱		0	3		
+科技苏州	compound	5	3	5.783	科技|苏州		0	3		
+科旗下	compound	6	3	5.821	科|旗下		0	3		
+科源	compound	9	3	7.728	科|源		0	3		
+租赁服务	compound	3	3	8.055	租赁|服务		0	3		
+积累了	compound	3	3	7.24	积累|了		0	3		
+移动智能	compound	3	3	7.091	移动|智能		0	3		
+移送检察机关	compound	3	3	14.05	移送|检察机关		0	3		
+稳价	compound	3	3	7.926	稳|价		0	3		
+稳健发展	compound	3	3	6.772	稳健|发展		0	3		
+稳健增长	compound	3	3	5.352	稳健|增长		0	3		
+稳定市场	compound	3	3	3.262	稳定|市场		0	3		
+稳市场	compound	3	3	4.847	稳|市场		0	3		
+空间首	compound	3	3	8.887	空间|首		0	3		
+立即停止	compound	4	3	11.435	立即|停止		0	3		
+立案审查	compound	6	3	12.103	立案|审查		0	3		
+竞争优势	compound+rejected	3	3	10.032	竞争|优势	0	0	3		
+第一阶段安排	compound	3	3	10.273	第一阶段|安排		0	3		
+第三方组成	compound	3	3	11.688	第三方|组成		0	3		
+第二季度吸引	compound	8	3	9.942	第二季度|吸引		0	3		
+第二季度销售额	compound	7	3	7.724	第二季度|销售额		0	3		
+第六轮谈判	compound	4	3	11.64	第六轮|谈判		0	3		
+筹划重大	compound	7	3	9.628	筹划|重大		0	3		
+签约金额	compound	3	3	8.733	签约|金额		0	3		
+签署共同	compound	6	3	6.92	签署|共同		0	3		
+签署提升	compound	10	3	6.666	签署|提升		0	3		
+签署谅解	compound	3	3	8.347	签署|谅解		0	3		
+管理业务	rejected	3	3			0	0	3		
+管理中心有限	compound	3	3	11.688	管理中心|有限		0	3		
+管理合伙	compound	4	3	6.016	管理|合伙		0	3		
+类人特质	compound	3	3	14.372	类人|特质		0	3		
+类创新	compound	3	3	6.198	类|创新		0	3		
+粮食主要	compound	6	3	9.135	粮食|主要		0	3		
+精确制导	compound	4	3	15.01	精确|制导		0	3		
+系统以及	compound	4	3	6.27	系统|以及		0	3		
+紧张局面	compound	3	3	13.688	紧张|局面		0	3		
+紧张推动	compound	3	3	8.354	紧张|推动		0	3		
+紧缺带来	compound	3	3	10.664	紧缺|带来		0	3		
+累计完成	compound	5	3	4.538	累计|完成		0	3		
+累计批发	compound	3	3	7.733	累计|批发		0	3		
+累计研发	compound	3	3	4.997	累计|研发		0	3		
+累计零售	compound	3	3	5.782	累计|零售		0	3		
+繁荣作出	compound	3	3	10.288	繁荣|作出		0	3		
+红色预警	compound	6	3	10.896	红色|预警		0	3		
+约公里	compound	3	3	6.512	约|公里		0	3		
+约占	compound	3	3	3.59	约|占		0	3		
+级产品	compound	3	3	5.351	级|产品		0	3		
+级增长	compound	3	3	3.956	级|增长		0	3		
+纪录率先	compound	3	3	10.408	纪录|率先		0	3		
+纳入公司合并	compound	3	3	11.688	纳入|公司合并		0	3		
+纳入合并	compound	3	3	10.103	纳入|合并		0	3		
+纳米比亚签署	compound	8	3	10.061	纳米比亚|签署		0	3		
+纷纷走高	compound	3	3	11.076	纷纷|走高		0	3		
+纽约可可	compound	5	3	10.85	纽约|可可		0	3		
+纽约尾盘	compound	8	3	10.721	纽约|尾盘		0	3		
+线发表	compound	4	3	8.335	线|发表		0	3		
+组件产能	compound	7	3	10.103	组件|产能		0	3		
+组网发射	compound	3	3	12.507	组网|发射		0	3		
+经营产生	compound	3	3	7.44	经营|产生		0	3		
+经营单位	compound	4	3	8.103	经营|单位		0	3		
+经营困境	compound	4	3	10.781	经营|困境		0	3		
+经贸互利	compound	3	3	14.01	经贸|互利		0	3		
+经贸关系保持	compound	3	3	9.822	经贸关系|保持		0	3		
+经贸关系迈	compound	3	3	11.01	经贸关系|迈		0	3		
+结束俄	compound	8	3	8.997	结束|俄		0	3		
+结束并	compound	3	3	4.678	结束|并		0	3		
+结构变化	compound	3	3	7.751	结构|变化		0	3		
+继续上涨	compound	5	3	3.994	继续|上涨		0	3		
+继续扩大	compound	8	3	5.776	继续|扩大		0	3		
+继续拓展	compound+rejected	3	3	6.459	继续|拓展	0	0	3		
+续作	compound	7	3	12.729	续|作		0	3		
+维持买入	compound	4	3	6.011	维持|买入		0	3		
+绿色低	compound	3	3	8.299	绿色|低		0	3		
+网上服务	compound	3	3	6.318	网上|服务		0	3		
+网站消息	compound	4	3	6.749	网站|消息		0	3		
+罗博	compound	6	3	10.536	罗|博		0	3		
+美元中间价	compound	8	3	8.712	美元|中间价		0	3		
+美元净	compound	7	3	4.215	美元|净		0	3		
+美元水平	compound	3	3	4.011	美元|水平		0	3		
+美军宣布	compound	6	3	5.571	美军|宣布		0	3		
+美军当天	compound	7	3	6.654	美军|当天		0	3		
+美军恢复	compound	4	3	5.635	美军|恢复		0	3		
+美军正	compound	8	3	4.619	美军|正		0	3		
+美国上周	compound	11	3	6.788	美国|上周		0	3		
+美国全面	compound	5	3	3.591	美国|全面		0	3		
+美国军事	compound	4	3	4.185	美国|军事		0	3		
+美国制裁	compound	5	3	4.591	美国|制裁		0	3		
+美国及其	compound	4	3	4.591	美国|及其		0	3		
+美国国家	compound	9	3	2.812	美国|国家		0	3		
+美国国防部长	compound	6	3	7.176	美国|国防部长		0	3		
+美国方面	compound	3	3	2.454	美国|方面		0	3		
+美国无人机	compound	4	3	3.406	美国|无人机		0	3		
+美国石油	compound	3	3	2.99	美国|石油		0	3		
+美国袭击	compound	6	3	2.936	美国|袭击		0	3		
+美国谈判	compound	6	3	4.544	美国|谈判		0	3		
+美国近期	compound	6	3	3.84	美国|近期		0	3		
+美国驻	compound	4	3	5.591	美国|驻		0	3		
+美妆	compound	3	3	9.528	美|妆		0	3		
+美的集团	compound	6	3	9.44	美的|集团		0	3		
+美联储官员	compound	5	3	4.95	美联储|官员		0	3		
+美联储沃什	compound	5	3	3.175	美联储|沃什		0	3		
+群众生命	compound	3	3	9.932	群众|生命		0	3		
+羽臣	compound	5	3	15.273	羽|臣		0	3		
+老旧	compound	3	3	13.372	老|旧		0	3		
+而是大	compound	3	3	7.737	而是|大		0	3		
+耗资约	compound	6	3	9.512	耗资|约		0	3		
+联动控制	compound	3	3	10.143	联动|控制		0	3		
+联合会商	compound	3	3	14.135	联合会|商		0	3		
+联合印发	compound	3	3	8.924	联合|印发		0	3		
+联合邀请	compound	3	3	10.303	联合|邀请		0	3		
+联社盯	compound	3	3	8.226	联社|盯		0	3		
+聚焦一项	compound	3	3	8.799	聚焦|一项		0	3		
+肉毒	compound	10	3	14.01	肉|毒		0	3		
+股大幅	compound	4	3	4.431	股|大幅		0	3		
+股总数	compound	3	3	6.476	股|总数		0	3		
+股指开盘	compound	7	3	10.819	股指|开盘		0	3		
+股方面	compound	3	3	3.431	股|方面		0	3		
+股派	compound	3	3	6.891	股|派		0	3		
+股跌超	compound	4	3	4.913	股|跌超		0	3		
+肥猪库存	compound	3	3	11.347	肥猪|库存		0	3		
+能保持	rejected	3	3			0	0	3		
+能力吨	compound	6	3	7.547	能力|吨		0	3		
+能源中心	compound	3	3	6.632	能源|中心		0	3		
+能源基础设施	compound	4	3	7.094	能源|基础设施		0	3		
+能源转型	compound	8	3	8.98	能源|转型		0	3		
+脑机	compound	10	3	13.109	脑|机		0	3		
+腾讯云	compound	13	3	10.481	腾讯|云		0	3		
+腾讯宣布	compound	6	3	7.901	腾讯|宣布		0	3		
+腾讯控股	compound	4	3	7.53	腾讯|控股		0	3		
+自动连续	compound	3	3	7.091	自动|连续		0	3		
+至近	compound	5	3	2.91	至|近		0	3		
+航天港	compound	8	3	9.94	航天|港		0	3		
+航天电子	compound	6	3	7.596	航天|电子		0	3		
+航天装备	compound	9	3	9.935	航天|装备		0	3		
+航班正常	compound	3	3	9.901	航班|正常		0	3		
+航空公告	compound	6	3	4.701	航空|公告		0	3		
+航空航天器	compound	4	3	11.006	航空|航天器		0	3		
+航空运输业	compound	3	3	10.328	航空|运输业		0	3		
+航行警告	compound	10	3	11.861	航行|警告		0	3		
+航运袭击	compound	5	3	7.447	航运|袭击		0	3		
+航道亚速海	compound	5	3	12.939	航道|亚速海		0	3		
+舱段	compound	3	3	13.595	舱|段		0	3		
+船只实施	compound	4	3	6.935	船只|实施		0	3		
+艾艾精工	compound	3	3	15.273	艾艾|精工		0	3		
+节能天	compound	4	3	8.351	节能|天		0	3		
+芯片产品	compound	7	3	4.816	芯片|产品		0	3		
+芯片供应	compound	3	3	5.756	芯片|供应		0	3		
+芯片制造	compound	5	3	6.008	芯片|制造		0	3		
+芯片制造商	compound	3	3	7.609	芯片|制造商		0	3		
+芯片它	compound	3	3	7.779	芯片|它		0	3		
+芯片设计	compound	3	3	6.457	芯片|设计		0	3		
+若干措施	compound	5	3	11.182	若干|措施		0	3		
+范围高温	compound	4	3	8.172	范围|高温		0	3		
+药企	compound	7	3	7.247	药|企		0	3		
+药明	compound	3	3	6.285	药|明		0	3		
+药易	compound	7	3	8.525	药|易		0	3		
+药概念	compound	9	3	7.784	药|概念		0	3		
+药物目录	compound	7	3	10.993	药物|目录		0	3		
+莱德美股	compound	7	3	8.277	莱德|美股		0	3		
+莲介绍	compound	5	3	10.054	莲|介绍		0	3		
+获净	compound	7	3	6.357	获|净		0	3		
+获大举	compound	9	3	10.853	获|大举		0	3		
+获得感	compound	3	3	9.8	获得|感		0	3		
+获得罕见	compound	5	3	10.248	获得|罕见		0	3		
+获悉预计	compound	5	3	4.945	获悉|预计		0	3		
+萨赫勒地区	compound	9	3	9.869	萨赫勒|地区		0	3		
+萨赫勒问题	compound	6	3	9.531	萨赫勒|问题		0	3		
+落地见效	compound	3	3	11.98	落地|见效		0	3		
+落实好	compound	3	3	7.258	落实|好		0	3		
+落实方案	compound	3	3	7.448	落实|方案		0	3		
+董事会任期	compound	4	3	9.786	董事会|任期		0	3		
+董事会提名	compound	3	3	9.486	董事会|提名		0	3		
+董事总经理	compound	5	3	10.659	董事|总经理		0	3		
+蓝晓	compound	5	3	12.757	蓝|晓		0	3		
+行业完成	compound	8	3	5.216	行业|完成		0	3		
+行业正	compound	3	3	3.165	行业|正		0	3		
+行业竞争	compound	4	3	7.663	行业|竞争		0	3		
+行为违反	compound	3	3	10.572	行为|违反		0	3		
+行云科技	compound	5	3	8.268	行云|科技		0	3		
+行动更为	compound	3	3	9.774	行动|更为		0	3		
+行情反弹	compound	3	3	7.78	行情|反弹		0	3		
+行情整体	compound	3	3	7.741	行情|整体		0	3		
+行政令	compound	3	3	12.285	行政|令		0	3		
+行长麦克	compound	5	3	11.951	行长|麦克		0	3		
+补短板	compound	3	3	10.347	补短|板		0	3		
+表决通过	compound	5	3	9.48	表决|通过		0	3		
+表示决定	compound	5	3	4.684	表示|决定		0	3		
+表示受	compound	3	3	2.934	表示|受		0	3		
+表示尽管	compound	5	3	5.351	表示|尽管		0	3		
+表示总的来看	compound	4	3	8.117	表示|总的来看		0	3		
+表示政府	compound	4	3	4.008	表示|政府		0	3		
+表示本轮	compound	3	3	5.117	表示|本轮		0	3		
+表示此次	compound	3	3	4.029	表示|此次		0	3		
+表示民进党	compound	3	3	4.657	表示|民进党		0	3		
+表示苹果	compound	4	3	3.271	表示|苹果		0	3		
+表示该国	compound	4	3	5.362	表示|该国		0	3		
+被动撤离	compound	3	3	15.595	被动|撤离		0	3		
+袭击导致	compound	5	3	6.831	袭击|导致		0	3		
+西北地区东部	compound	3	3	11.951	西北地区|东部		0	3		
+西部黄金	compound	4	3	9.099	西部|黄金		0	3		
+要求以及	compound	3	3	6.071	要求|以及		0	3		
+规划建设	compound	3	3	6.576	规划|建设		0	3		
+规模创下	compound	3	3	7.15	规模|创下		0	3		
+规模化组网	compound	3	3	13.425	规模化|组网		0	3		
+规模庞大	compound	4	3	7.98	规模|庞大		0	3		
+规模达到	compound	3	3	4.98	规模|达到		0	3		
+规模进入	compound	3	3	4.639	规模|进入		0	3		
+视角来看	compound	3	3	11.103	视角|来看		0	3		
+视频自动	compound	3	3	11.309	视频|自动		0	3		
+解除武装进程	compound	3	3	13.507	解除武装|进程		0	3		
+触达	compound	3	3	9.38	触|达		0	3		
+警告渤海	compound	6	3	11.472	警告|渤海		0	3		
+警超	compound	3	3	6.05	警|超		0	3		
+计划即	compound	3	3	6.496	计划|即		0	3		
+计划黎巴嫩	compound	3	3	5.255	计划|黎巴嫩		0	3		
+计算平台	compound	5	3	6.719	计算|平台		0	3		
+订单充足	compound	9	3	9.524	订单|充足		0	3		
+订单增加	compound	4	3	5.556	订单|增加		0	3		
+订单排	compound	5	3	9.813	订单|排		0	3		
+订单量	compound	6	3	6.906	订单|量		0	3		
+认为人工智能	compound	5	3	5.064	认为|人工智能		0	3		
+认为俄	compound	3	3	6.781	认为|俄		0	3		
+认为市场	compound	3	3	3.137	认为|市场		0	3		
+认为当前	compound	4	3	6.63	认为|当前		0	3		
+认为美国	compound	3	3	2.743	认为|美国		0	3		
+讨论以军	compound	3	3	7.883	讨论|以军		0	3		
+议题交换意见	compound	3	3	12.84	议题|交换意见		0	3		
+记录以来	compound	3	3	7.762	记录|以来		0	3		
+记者当地	compound	5	3	5.846	记者|当地		0	3		
+记者黄	compound	3	3	8.04	记者|黄		0	3		
+设备它	compound	3	3	8.02	设备|它		0	3		
+设备行业	compound	3	3	4.48	设备|行业		0	3		
+设施附近	compound	5	3	9.065	设施|附近		0	3		
+证交所加权	compound	6	3	12.479	证交所|加权		0	3		
+证伪三季度	compound	3	3	14.01	证伪|三季度		0	3		
+证实美军	compound	5	3	8.417	证实|美军		0	3		
+证沪	compound	3	3	6.945	证|沪		0	3		
+证监会同意	compound	3	3	10.688	证监会|同意		0	3		
+证金牛座	compound	3	3	11.664	证|金牛座		0	3		
+评价制度	rejected	3	3			0	0	3		
+评科	compound	6	3	7.558	评|科		0	3		
+评级上调	compound	4	3	5.779	评级|上调		0	3		
+评级目标价	compound	6	3	6.96	评级|目标价		0	3		
+评级表示	compound	5	3	3.711	评级|表示		0	3		
+评级调整	compound	8	3	7.072	评级|调整		0	3		
+试点计划	rejected	3	3			0	0	3		
+该行认为	compound	3	3	7.781	该行|认为		0	3		
+语言模型	compound	3	3	10.337	语言|模型		0	3		
+语音交互	compound	9	3	12.951	语音|交互		0	3		
+语音助手	compound	3	3	12.273	语音|助手		0	3		
+说伊朗	compound	6	3	3.611	说|伊朗		0	3		
+说当前	compound	3	3	5.915	说|当前		0	3		
+调整可能	compound	4	3	5.515	调整|可能		0	3		
+调查影响	compound	8	3	6.071	调查|影响		0	3		
+谈判为期	compound	4	3	10.318	谈判|为期		0	3		
+谈判发表	compound	3	3	7.799	谈判|发表		0	3		
+谋取利益	compound	3	3	12.425	谋取|利益		0	3		
+谷物出口商	compound	6	3	14.595	谷物|出口商		0	3		
+豆包智能	compound	4	3	7.769	豆包|智能		0	3		
+贝壳涨	compound	3	3	7.965	贝壳|涨		0	3		
+负荷创	compound	6	3	7.137	负荷|创		0	3		
+负荷达	compound	5	3	6.38	负荷|达		0	3		
+负责人介绍	compound	3	3	8.395	负责人|介绍		0	3		
+负责监督	compound	3	3	12.273	负责|监督		0	3		
+财通	compound	12	3	5.729	财|通		0	3		
+责任征候	compound	3	3	13.425	责任|征候		0	3		
+货物收费	compound	5	3	11.209	货物|收费		0	3		
+货邮运输量	compound	3	3	13.01	货邮|运输量		0	3		
+质增效	compound	3	3	12.385	质|增效		0	3		
+贯彻新	compound	5	3	8.119	贯彻|新		0	3		
+资金使用	compound	3	3	4.688	资金|使用		0	3		
+资金借	compound	10	3	9.457	资金|借		0	3		
+资金净额	compound	3	3	8.595	资金|净额		0	3		
+资金开始	compound	3	3	4.84	资金|开始		0	3		
+赛道持续	compound	3	3	6.173	赛道|持续		0	3		
+赢股	compound	4	3	6.306	赢|股		0	3		
+走强积累	compound	3	3	11.465	走强|积累		0	3		
+赴突发事件	compound	9	3	12.661	赴|突发事件		0	3		
+超保	compound	7	3	7.535	超|保		0	3		
+超创	compound	5	3	3.235	超|创		0	3		
+超四成	compound	5	3	6.956	超|四成		0	3		
+超属	compound	3	3	6.132	超|属		0	3		
+超智	compound	5	3	4.709	超|智		0	3		
+超级工厂	compound	8	3	11.7	超级|工厂		0	3		
+超过人民币	compound	6	3	5.133	超过|人民币		0	3		
+超过倍	compound	3	3	6.511	超过|倍		0	3		
+超过毫米	compound	3	3	7.47	超过|毫米		0	3		
+超阿里巴巴	compound	4	3	5.175	超|阿里巴巴		0	3		
+趋势性上涨	compound	3	3	9.107	趋势性|上涨		0	3		
+趋势确定	compound	3	3	9.372	趋势|确定		0	3		
+跌创	compound	5	3	3.68	跌|创		0	3		
+跌报	compound	3	3	2.229	跌|报		0	3		
+跌沪	compound	8	3	5.775	跌|沪		0	3		
+跌盛	compound	6	3	5.514	跌|盛		0	3		
+跌破美元	compound	7	3	7.612	跌破|美元		0	3		
+跌科	compound	4	3	2.85	跌|科		0	3		
+路科技	compound	11	3	7.084	路|科技		0	3		
+车规	compound	3	3	8.18	车|规		0	3		
+轨卫星	compound	3	3	10.849	轨|卫星		0	3		
+轨道运载	compound	6	3	14.595	轨道|运载		0	3		
+转向选	compound	3	3	10.77	转向|选		0	3		
+转涨	compound	7	3	5.158	转|涨		0	3		
+转移安置	compound	3	3	12.225	转移|安置		0	3		
+转让给	compound+rejected	3	3	9.507	转让|给	0	0	3		
+转跌	compound	6	3	6.049	转|跌		0	3		
+载客人数	compound	10	3	12.737	载客|人数		0	3		
+载运率	compound	4	3	11.629	载运|率		0	3		
+较高水平	rejected	3	3			0	0	3		
+辉发	compound	5	3	9.587	辉|发		0	3		
+辉能源	compound	8	3	8.98	辉|能源		0	3		
+辉超市	compound	11	3	11.688	辉|超市		0	3		
+输油管道项目	compound	5	3	9.502	输油管道|项目		0	3		
+辞任	compound	6	3	13.425	辞|任		0	3		
+辽宁省防汛	compound	5	3	11.401	辽宁省|防汛		0	3		
+达主要	compound	6	3	4.38	达|主要		0	3		
+达到属于	compound	3	3	8.366	达到|属于		0	3		
+达属于	compound	3	3	6.643	达|属于		0	3		
+达成互利	compound	3	3	10.465	达成|互利		0	3		
+达成共识	compound	4	3	8.88	达成|共识		0	3		
+达成战略	compound	7	3	7.123	达成|战略		0	3		
+达成进一步	compound	3	3	5.984	达成|进一步		0	3		
+达提示	compound	6	3	7.506	达|提示		0	3		
+过度负担	compound	5	3	12.409	过度|负担		0	3		
+迈上新	compound	3	3	12.425	迈|上新		0	3		
+迈入常态	compound	3	3	13.05	迈入|常态		0	3		
+迎来大幅	compound	4	3	7.676	迎来|大幅		0	3		
+迎来量	compound	3	3	7.228	迎来|量		0	3		
+运力投入	compound	12	3	11.113	运力|投入		0	3		
+运力最大	compound	3	3	8.334	运力|最大		0	3		
+运控	compound	3	3	10.822	运|控		0	3		
+运营持续	compound	4	3	4.322	运营|持续		0	3		
+运营架	compound	4	3	7.982	运营|架		0	3		
+运营架飞机	compound	3	3	9.351	运营|架飞机		0	3		
+运营管理	rejected	3	3			0	0	3		
+运行提供	compound	3	3	5.53	运行|提供		0	3		
+运行重心	compound	6	3	10.7	运行|重心		0	3		
+运载火箭中国	compound	3	3	6.288	运载火箭|中国		0	3		
+运载火箭搭乘	compound	3	3	12.595	运载火箭|搭乘		0	3		
+运载火箭近地	compound	3	3	13.595	运载火箭|近地		0	3		
+运载火箭预计	compound	6	3	7.066	运载火箭|预计		0	3		
+运载能力	compound	6	3	10.606	运载|能力		0	3		
+运输总	compound	8	3	7.855	运输|总		0	3		
+运输飞行	compound	3	3	10.425	运输|飞行		0	3		
+近地轨道	compound	3	3	14.595	近地|轨道		0	3		
+近期强降雨	compound	4	3	8.477	近期|强降雨		0	3		
+近期美国	compound	6	3	3.84	近期|美国		0	3		
+还说	compound	3	3	5.369	还|说		0	3		
+这家企业	compound	5	3	5.458	这家|企业		0	3		
+这家制造商	compound	3	3	8.944	这家|制造商		0	3		
+这样一个	compound	3	3	10.157	这样|一个		0	3		
+进一步优化	compound	3	3	6.231	进一步|优化		0	3		
+进一步加快	compound	3	3	6.499	进一步|加快		0	3		
+进一步协议	compound	3	3	4.974	进一步|协议		0	3		
+进一步提	compound	5	3	7.391	进一步|提		0	3		
+进一步验证	compound	3	3	7.255	进一步|验证		0	3		
+进入以军	compound	3	3	7.137	进入|以军		0	3		
+进入伊拉克	compound	8	3	7.369	进入|伊拉克		0	3		
+进入国家	compound	6	3	5.075	进入|国家		0	3		
+进入放量	compound	7	3	8.482	进入|放量		0	3		
+进行打击	compound	3	3	4.585	进行|打击		0	3		
+进行沟通	compound	3	3	7.496	进行|沟通		0	3		
+违法失信	compound	11	3	11.914	违法|失信		0	3		
+违背了	compound	3	3	6.048	违背|了		0	3		
+连斯基表示	compound	6	3	7.001	连斯基|表示		0	3		
+连续播放	compound	3	3	8.676	连续|播放		0	3		
+迪医药	compound	5	3	6.84	迪|医药		0	3		
+迫使伊朗	compound	3	3	5.965	迫使|伊朗		0	3		
+迹象现货	compound	5	3	10.747	迹象|现货		0	3		
+退出架	compound	3	3	11.055	退出|架		0	3		
+选择并	compound	3	3	5.932	选择|并		0	3		
+透露以色列	compound	3	3	6.737	透露|以色列		0	3		
+逐步进入	compound	10	3	8.302	逐步|进入		0	3		
+逐渐缩小	compound	3	3	11.787	逐渐|缩小		0	3		
+通信主题	compound	3	3	10.418	通信|主题		0	3		
+通信设备	compound	4	3	7.48	通信|设备		0	3		
+通信领域	compound	3	3	6.85	通信|领域		0	3		
+通知书同意	compound	3	3	9.781	通知书|同意		0	3		
+通福	compound	10	3	10.547	通|福		0	3		
+通过中国	compound	3	3	2.658	通过|中国		0	3		
+通过大宗	compound	4	3	7.878	通过|大宗		0	3		
+通过社交	compound	4	3	6.034	通过|社交		0	3		
+造成人	compound	7	3	6.522	造成|人		0	3		
+造成压力	compound	3	3	7.984	造成|压力		0	3		
+逻辑并未	compound	3	3	9.849	逻辑|并未		0	3		
+道琼斯指数	compound	4	3	9.025	道琼斯|指数		0	3		
+遥四	compound	4	3	13.813	遥|四		0	3		
+遭净	compound	3	3	6.876	遭|净		0	3		
+部门联合	compound	3	3	6.321	部门|联合		0	3		
+酒金种子	compound	3	3	9.951	酒|金种子		0	3		
+酒鬼酒	rejected	3	3			0	0	3		
+采取一切	compound	4	3	10.067	采取|一切		0	3		
+采取了	compound	3	3	4.69	采取|了		0	3		
+采用磷酸	compound	3	3	12.787	采用|磷酸		0	3		
+采购方	compound	5	3	8.742	采购|方		0	3		
+重大传染病	compound	3	3	10.171	重大|传染病		0	3		
+重大问题	compound	3	3	5.752	重大|问题		0	3		
+重申了	compound	5	3	7.2	重申|了		0	3		
+重磅发布会	compound	6	3	10.291	重磅|发布会		0	3		
+重要共识	compound	3	3	8.64	重要|共识		0	3		
+重要成果	compound	3	3	8.367	重要|成果		0	3		
+重要组成部分	rejected	3	3			0	0	3		
+量估计	compound	3	3	10.103	量|估计		0	3		
+量化私募	compound	12	3	10.35	量化|私募		0	3		
+量化策略	compound	4	3	9.71	量化|策略		0	3		
+金失守	compound	6	3	8.352	金|失守		0	3		
+金宏	compound	8	3	7.831	金|宏		0	3		
+金山办公	compound	14	3	12.942	金山|办公		0	3		
+金煤	compound	11	3	9.502	金|煤		0	3		
+金诚	compound	8	3	8.433	金|诚		0	3		
+金额上调	compound	3	3	5.553	金额|上调		0	3		
+金额约	compound	4	3	4.973	金额|约		0	3		
+鑫农业	compound	5	3	7.302	鑫|农业		0	3		
+鑫定	compound	10	3	8.302	鑫|定		0	3		
+针对个股	compound	3	3	7.055	针对|个股		0	3		
+针对第	compound	3	3	6.679	针对|第		0	3		
+铁矿石发货量	compound	6	3	13.372	铁矿石|发货量		0	3		
+铜产量	compound	7	3	9.04	铜|产量		0	3		
+铝业公司	compound	6	3	5.418	铝业|公司		0	3		
+铝价	compound	4	3	9.478	铝|价		0	3		
+银国际	compound	5	3	6.978	银|国际		0	3		
+链合作	compound	5	3	7.009	链|合作		0	3		
+销售商品	compound	3	3	6.484	销售|商品		0	3		
+销售新材料	compound	3	3	8.351	销售|新材料		0	3		
+销售税减免	compound	6	3	14.787	销售税|减免		0	3		
+锁定期限	compound	4	3	10.743	锁定|期限		0	3		
+锂业	compound	6	3	9.643	锂|业		0	3		
+镐山	compound	12	3	13.787	镐|山		0	3		
+长三角一体化	compound	3	3	14.01	长三角|一体化		0	3		
+长期主义	compound	3	3	11.867	长期|主义		0	3		
+长期流动性	compound	3	3	7.697	长期|流动性		0	3		
+长赖特	compound	6	3	9.083	长|赖特		0	3		
+长鹰	compound	7	3	9.305	长|鹰		0	3		
+门类看	compound	3	3	11.688	门类|看		0	3		
+问题公开	compound	6	3	7.823	问题|公开		0	3		
+问题研究	compound	3	3	4.759	问题|研究		0	3		
+问题进行	compound	3	3	5.278	问题|进行		0	3		
+间接全资	compound	3	3	9.318	间接|全资		0	3		
+防控国际	compound	3	3	7.637	防控|国际		0	3		
+防汛关键期	compound	5	3	11.178	防汛|关键期		0	3		
+防汛形势	compound	3	3	8.927	防汛|形势		0	3		
+防汛形势严峻	compound	4	3	11.664	防汛|形势严峻		0	3		
+防范应对	compound	5	3	9.586	防范|应对		0	3		
+阳光诺	compound	3	3	10.724	阳光|诺		0	3		
+阿迪达斯目标价	compound	6	3	11.103	阿迪达斯|目标价		0	3		
+阿里云	compound	4	3	8.143	阿里|云		0	3		
+阿里巴巴集团	compound	3	3	5.565	阿里巴巴|集团		0	3		
+附近海域	compound	8	3	10.887	附近|海域		0	3		
+降雨量毫米	compound	3	3	12.688	降雨量|毫米		0	3		
+限制举措	compound	3	3	8.946	限制|举措		0	3		
+限水位	compound	3	3	9.724	限|水位		0	3		
+限额以上	compound	3	3	10.652	限额|以上		0	3		
+陪伴设备	compound	3	3	8.02	陪伴|设备		0	3		
+隆基	compound	3	3	9.751	隆|基		0	3		
+难出现	compound	3	3	9.5	难|出现		0	3		
+难题巩固	compound	3	3	11.366	难题|巩固		0	3		
+集团股	compound	6	3	3.321	集团|股		0	3		
+集团西部	compound	3	3	5.777	集团|西部		0	3		
+集成电路制造	compound	3	3	7.718	集成电路|制造		0	3		
+雨情水情	compound	4	3	15.01	雨情|水情		0	3		
+零售概念	compound	5	3	7.632	零售|概念		0	3		
+雷暴大风	compound	3	3	16.01	雷暴|大风		0	3		
+震荡回升	compound	10	3	9.781	震荡|回升		0	3		
+震荡走	compound	11	3	9.277	震荡|走		0	3		
+震荡走强	compound	10	3	9.518	震荡|走强		0	3		
+震荡走高	compound	6	3	7.906	震荡|走高		0	3		
+非法收受	compound	3	3	12.595	非法|收受		0	3		
+非洲疾控中心	compound	5	3	12.688	非洲|疾控中心		0	3		
+非独立	compound	4	3	8.451	非|独立		0	3		
+面临诸多	compound	3	3	12.01	面临|诸多		0	3		
+韩正	compound	8	3	6.949	韩|正		0	3		
+项目一期	compound	3	3	8.402	项目|一期		0	3		
+项目提供	compound	3	3	4.595	项目|提供		0	3		
+项目累计	compound	4	3	4.448	项目|累计		0	3		
+项目计划	compound	5	3	4.085	项目|计划		0	3		
+顺利推进	compound	3	3	7.629	顺利|推进		0	3		
+顺鑫	compound	5	3	8.743	顺|鑫		0	3		
+预期推动	compound	4	3	4.496	预期|推动		0	3		
+预期表明	compound	4	3	6.83	预期|表明		0	3		
+预计全天	compound	3	3	6.744	预计|全天		0	3		
+预计全球	compound	3	3	2.338	预计|全球		0	3		
+预计实现	compound	4	3	3.168	预计|实现		0	3		
+预计归	compound	3	3	5.673	预计|归		0	3		
+预计构成	compound	3	3	5.021	预计|构成		0	3		
+预计第三季度	compound	4	3	7.159	预计|第三季度		0	3		
+预计随着	compound	4	3	4.393	预计|随着		0	3		
+领先优势	compound	3	3	10.518	领先|优势		0	3		
+领域推动	compound	3	3	4.886	领域|推动		0	3		
+领域设备	compound	3	3	4.645	领域|设备		0	3		
+频现	compound	8	3	9.55	频|现		0	3		
+食品销售税	compound	6	3	12.273	食品|销售税		0	3		
+餐饮收入	compound	4	3	9.845	餐饮|收入		0	3		
+首个商用	compound	8	3	11.833	首个|商用		0	3		
+首型	compound	3	3	8.38	首|型		0	3		
+首张处方	compound	7	3	14.595	首张|处方		0	3		
+首批撤军	compound	3	3	11.025	首批|撤军		0	3		
+首次跌破	compound	6	3	9.703	首次|跌破		0	3		
+首飞即	compound	3	3	13.135	首飞|即		0	3		
+香港有限公司	compound	4	3	6.01	香港|有限公司		0	3		
+驱动因素	compound	3	3	7.906	驱动|因素		0	3		
+高于预期	compound	4	3	5.988	高于|预期		0	3		
+高企	compound	7	3	5.485	高|企		0	3		
+高养殖户	compound	3	3	9.277	高|养殖户		0	3		
+高回落	compound	4	3	5.549	高|回落		0	3		
+高报	compound	6	3	3.427	高|报		0	3		
+高水	compound	6	3	7.339	高|水		0	3		
+高温橙色	compound	11	3	10.123	高温|橙色		0	3		
+高电价	compound	5	3	7.899	高|电价		0	3		
+高盛目标价	compound	6	3	8.33	高盛|目标价		0	3		
+高端芯片	compound	3	3	6.024	高端|芯片		0	3		
+高级别会议	compound	8	3	10.658	高级别|会议		0	3		
+高级副总裁	compound	7	3	11.003	高级|副总裁		0	3		
+高级副行长	compound	5	3	9.407	高级|副行长		0	3		
+高走	compound	4	3	5.992	高|走		0	3		
+高速芯片	compound	7	3	9.001	高速|芯片		0	3		
+鹏辉	compound	8	3	10.965	鹏|辉		0	3		
+鹰硬	compound	9	3	13.121	鹰|硬		0	3		
+麦克勒姆	compound	5	3	14.787	麦克|勒姆		0	3		
+麦美股	compound	6	3	6.715	麦|美股		0	3		
+黄心	compound	3	3	12.18	黄|心		0	3		
+黄金失守	compound	6	3	10.408	黄金|失守		0	3		
+黄金株	compound	4	3	12.347	黄金|株		0	3		
+黎巴嫩政府军	compound	3	3	11.157	黎巴嫩|政府军		0	3		
+黑海袭击	compound	6	3	8.81	黑海|袭击		0	3		
+默认关闭	compound	3	3	13.135	默认|关闭		0	3		
+默认设置状态	compound	3	3	12.202	默认设置|状态		0	3		
+齐扬	compound	5	3	11.64	齐|扬		0	3		
+齐锂	compound	3	3	9.47	齐|锂		0	3		
+龙化成	compound	3	3	12.01	龙|化成		0	3		
+龙头指数	compound	8	3	7.703	龙头|指数		0	3		
