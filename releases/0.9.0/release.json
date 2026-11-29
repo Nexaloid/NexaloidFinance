@@ -1,0 +1,77 @@
+{
+  "schema": "nexaloid.finance.release.v1",
+  "name": "nexaloid-finance",
+  "version": "0.9.0",
+  "created": "2026-11-29T04:27:33Z",
+  "compat": {
+    "core": "0.1.30",
+    "plugin_abi": 2,
+    "artifact_format": "ES01"
+  },
+  "dict": {
+    "path": "dict/finance.tsv",
+    "terms": 2494,
+    "sha256": "d187c9158081880c3d5de95e868022ddcb02411b1353cab9ad001144864bbff2"
+  },
+  "entity": {
+    "path": "entity/entity_bmes_finance.nxbmes",
+    "sha256": "9afa32c9d2bbc09863834b5a65849f1657e8ab447a9c0a51400c5656908b2773",
+    "feature_count": 823595,
+    "gate_groups": 2227,
+    "min_margin": 90,
+    "manifest": "entity/entity_bmes_finance.manifest.json"
+  },
+  "metrics": {
+    "decoder": {
+      "precision": 0.8414,
+      "recall": 0.7657,
+      "f1": 0.8018
+    },
+    "runtime": {
+      "margin": 90,
+      "tp": 930,
+      "fp": 96,
+      "fn": 969,
+      "precision": 0.9064,
+      "recall": 0.4897,
+      "f1": 0.6359
+    }
+  },
+  "build": {
+    "source_commit": "7cf18bcf0e8a3a4564fe85907a58be32a4d300f9",
+    "bmes_commit": "92e80f0b7471e76deaad1982c513014792675b41",
+    "commands": [
+      "python tools/build_finance_dict.py",
+      "python tools/check_finance_release.py",
+      "python tools/export_nxbmes.py --model data\\tasks\\entity_finance\\entity_finance_perceptron.json",
+      "python tools/check_finance_entity_quality.py"
+    ]
+  },
+  "files": [
+    {
+      "path": "dict/finance.tsv",
+      "sha256": "d187c9158081880c3d5de95e868022ddcb02411b1353cab9ad001144864bbff2",
+      "bytes": 75174
+    },
+    {
+      "path": "entity/entity_bmes_finance.manifest.json",
+      "sha256": "c531276e9c1be98e007c84266705302481b9ac5ce0c5cc04cd69c00cec785cd4",
+      "bytes": 1850
+    },
+    {
+      "path": "entity/entity_bmes_finance.nxbmes",
+      "sha256": "9afa32c9d2bbc09863834b5a65849f1657e8ab447a9c0a51400c5656908b2773",
+      "bytes": 113194361
+    },
+    {
+      "path": "LICENSES/README.md",
+      "sha256": "fe197d1d49f52dd477861063dfb5c0b7caa3bedf485d3196ac9e405e3c035c99",
+      "bytes": 124
+    },
+    {
+      "path": "README.md",
+      "sha256": "fe8b12e287887442b0f73de3517f1fa3808744bdf140a825bf699c400751905f",
+      "bytes": 1620
+    }
+  ]
+}

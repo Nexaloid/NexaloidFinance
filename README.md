@@ -75,3 +75,18 @@ python tools/check_finance_entity_quality.py --model ... --cases ... --artifact 
 - Sogou 词典：来源许可未知，仅内部使用；
 - 财联社历史语料：内部数据，不对外分发；
 - 详细来源与哈希见 `data/sources/` 与 `data/releases/domain_dicts/finance.manifest.json`。
+
+## 发行版
+
+`powershell
+python tools/release.py --version 0.9.0 --plugin <nexaloid_plugin_entity_bmes.dll>
+`
+
+产出 \eleases/<version>/\（\elease.json\、\dict/\、\entity/\、\SHA256SUMS\、\README.md\、\LICENSES/\），
+并更新 \eleases/index.json\。门禁不通过不会产出半成品。
+
+使用方式：
+
+- Python：\untime/loader.py\ 读取 \elease.json\、校验全部文件 SHA256 后装载分词器；
+- 下游：设置 \FINOWTH_NEXALOID_FINANCE_RELEASE=<release 目录>\，服务会读取 manifest 并校验；
+- 可直接使用 \eleases/<version>\ 目录，或分发 \eleases/nexaloid-finance-<version>.zip\。

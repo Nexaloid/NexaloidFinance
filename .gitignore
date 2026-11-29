@@ -7,3 +7,10 @@ data/releases/bmes-finance/*.sha256
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# Release bundles: binaries are rebuildable, manifests and checksums are tracked
+releases/*/dict/*.tsv
+releases/*/entity/*.nxbmes
+releases/*/entity/*.manifest.json
+releases/*.zip
+releases/.staging-*
