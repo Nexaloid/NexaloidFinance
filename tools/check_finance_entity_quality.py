@@ -1,4 +1,4 @@
-﻿"""Release gate for the finance-specialized entity artifact.
+"""Release gate for the finance-specialized entity artifact.
 
 Two layers must pass:
 
@@ -19,7 +19,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _bmes import add_bmes_tools  # noqa: E402
+from _bmes import add_bmes_tools, bmes_dir  # noqa: E402
 
 add_bmes_tools()
 
@@ -58,7 +58,10 @@ def main() -> int:
     model = json.loads(args.model.read_text(encoding="utf-8"))
     gazetteer = model.get("gazetteer") or {}
     max_word_len = int(gazetteer["max_word_len"])
-    lexicon = {word for word in load_lexicon(Path(gazetteer["path"])) if 2 <= len(word) <= max_word_len}
+    lexicon_path = Path(gazetteer["path"])
+    if not lexicon_path.is_absolute():
+        lexicon_path = bmes_dir() / lexicon_path
+    lexicon = {word for word in load_lexicon(lexicon_path) if 2 <= len(word) <= max_word_len}
     entity_lexicon = set(gazetteer.get("training_entity_words", []))
     cases = load_cases(args.cases)
 

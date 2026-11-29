@@ -72,7 +72,7 @@
 ```powershell
 cd E:\Finowth\FinowthNexaloid
 cargo build --offline
-$env:FINOWTH_NEXALOID_ENTITY_ARTIFACT = "F:\Code\03_OpenCode\Nexaloid\NexaloidBMES\data\releases\bmes-finance\entity_bmes_finance.nxbmes"
+$env:FINOWTH_NEXALOID_ENTITY_ARTIFACT = "F:\Code\03_OpenCode\Nexaloid\NexaloidFinance\data\releases\bmes-finance\entity_bmes_finance.nxbmes"
 .\target\debug\finowth-nexaloid.exe --finance-dict state\config\finance.tsv --entity-plugin true `
   analyze --text "赣锋锂业公告称，美联储加息预期升温。" --mode accurate
 ```
