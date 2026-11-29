@@ -1,5 +1,5 @@
 {
-  "artifact": "data/releases/bmes-finance/entity_bmes_finance.nxbmes",
+  "artifact": "F:/Code/03_OpenCode/Nexaloid/NexaloidFinance/data/releases/bmes-finance/entity_bmes_finance.nxbmes",
   "artifact_format": "nxbmes.v2",
   "artifact_sha256": "9afa32c9d2bbc09863834b5a65849f1657e8ab447a9c0a51400c5656908b2773",
   "distribution": {
@@ -20,7 +20,7 @@
   "inputs": {
     "gazetteer": "data/resources/lexicon_thuocl_mit.txt",
     "gazetteer_sha256": "d2f53217cc9b82dc12788005fceaf94a306dcc6b540cd11bdf41c9c8783245e8",
-    "model": "data/tasks/entity_finance/entity_finance_perceptron.json",
+    "model": "F:/Code/03_OpenCode/Nexaloid/NexaloidFinance/data/tasks/entity_finance/entity_finance_perceptron.json",
     "model_sha256": "105ab5878495e4c167463deedf66768713fdc711e2d3ab2b8a311689fd038784"
   },
   "max_word_len": 12,
