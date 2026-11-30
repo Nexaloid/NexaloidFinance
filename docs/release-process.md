@@ -63,7 +63,7 @@ python tools/publish.py --version <x.y.z>                       # 打 tag 并发
 - 内容一致性由 `dict.sha256` / `entity.sha256` 与 `files` 清单保证，与版本号解耦
 - `compat.core`：构建与门禁所用的 Nexaloid 核心版本；`domainkit.loader` 要求运行时
   `major.minor` 相同且不低于该值，源码构建的 `dev` 版本跳过比较
-- `compat.artifact_format`：实体产物格式，当前为 `nxbmes.v2`（0.9.0 元数据里的 `ES01`
+- `compat.artifact_format`：实体产物格式，新发行为 `nxbmes.v3`（词典段 zlib 压缩，体积约为 v2 的 1/4）；已发布的 v2 包仍可装载（0.9.0 元数据里的 `ES01`
   是历史占位值，loader 作为兼容别名接受）
 
 ## 插件要求

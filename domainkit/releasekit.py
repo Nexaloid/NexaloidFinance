@@ -15,6 +15,7 @@ import argparse
 import hashlib
 import json
 import os
+import platform
 import re
 import shutil
 import subprocess
@@ -30,6 +31,75 @@ ENTITY_GATE_DEFAULT_THRESHOLDS = {
     "min_runtime_precision": "0.90",
     "min_runtime_f1": "0.62",
 }
+
+
+def host_platform() -> str:
+    """Platform key used by the C loader to pick a bundled provider binary."""
+    system = platform.system().lower()
+    os_name = {"windows": "windows", "darwin": "macos", "linux": "linux"}.get(system, system)
+    machine = platform.machine().lower()
+    arch = "arm64" if machine in {"arm64", "aarch64"} else "x64"
+    return f"{os_name}-{arch}"
+
+
+def platform_for_plugin(path: Path, declared: str | None) -> str:
+    if declared:
+        return declared
+    suffix = path.suffix.lower()
+    os_name = {".dll": "windows", ".dylib": "macos", ".so": "linux"}.get(suffix)
+    if os_name is None:
+        raise SystemExit(f"cannot infer the platform of {path}; use --plugin '<platform>=<path>'")
+    return f"{os_name}-{host_platform().split('-', 1)[1]}"
+
+
+def parse_plugin_specs(values: list[str]) -> list[tuple[str, Path]]:
+    """Parse repeated ``--plugin`` values.
+
+    Accepts a bare path (platform inferred from the file extension plus the host
+    architecture) or an explicit ``<platform>=<path>`` pair, so a release can carry
+    one binary per target.
+    """
+    specs: list[tuple[str, Path]] = []
+    for raw in values:
+        text = str(raw)
+        declared = None
+        if "=" in text:
+            candidate, rest = text.split("=", 1)
+            if not Path(text).exists() and rest and "-" in candidate and len(candidate) <= 32:
+                declared = candidate
+                text = rest
+        path = Path(text).resolve()
+        if not path.is_file():
+            raise SystemExit(f"plugin binary not found: {path}")
+        specs.append((platform_for_plugin(path, declared), path))
+    return specs
+
+
+def bundled_plugin_entries(specs: list[tuple[str, Path]], artifact_reference: str, config: dict, abi_version: int) -> list[dict]:
+    """Build the ``plugins`` manifest entries for the bundled provider binaries.
+
+    One entry per provider with a platform map, so a consumer can either let the C
+    loader pick the right binary or read the path itself.
+    """
+    by_name: dict[str, dict] = {}
+    for platform_key, path in specs:
+        name = path.stem
+        entry = by_name.setdefault(
+            name,
+            {
+                "name": name,
+                "kind": "candidate_provider",
+                "abi_version": abi_version,
+                "artifact": artifact_reference,
+                "config": config,
+                "platforms": {},
+            },
+        )
+        entry["platforms"][platform_key] = {
+            "path": f"lib/{platform_key}/{path.name}",
+            "sha256": sha256(path),
+        }
+    return list(by_name.values())
 
 
 def sha256(path: Path) -> str:
@@ -112,24 +182,50 @@ def release_readme(config: dict, manifest: dict) -> str:
     dict_info = manifest["dict"]
     entity_info = manifest["entity"]
     compat = manifest["compat"]
+    plugins = manifest.get("plugins") or []
+    entity_manifest_path = entity_info.get("manifest")
+    entity_manifest_row = (
+        f"| `{entity_manifest_path}` | 产物清单 |\n" if entity_manifest_path else ""
+    )
+    if plugins:
+        rows = []
+        for entry in plugins:
+            for platform_key, binary in sorted((entry.get("platforms") or {}).items()):
+                rows.append(f"| `{binary['path']}` | 解码器插件（{platform_key}），SHA256 `{binary['sha256']}` |")
+        plugin_table = "\n".join(rows)
+        plugin_note = (
+            "本包自带插件二进制，装载时无需另外提供插件路径。\n"
+        )
+    else:
+        plugin_table = "| — | 本包未内置插件二进制，需另行提供 |"
+        plugin_note = "本包未内置插件二进制，装载时需自行提供插件路径。\n"
     return f"""# {name} {version}
 
-Nexaloid 领域发行包（运行时）。包含用户词典与实体产物，不含训练数据。
+Nexaloid 领域发行包（运行时）。包含领域词典、实体产物，以及可选的插件二进制；不含训练数据。
 
 ## 内容
 
 | 文件 | 说明 |
 |---|---|
-| `{dict_info['path']}` | 用户词典，{dict_info['terms']} 词，SHA256 `{dict_info['sha256']}` |
+| `{dict_info['path']}` | 领域词典，{dict_info['terms']} 词，SHA256 `{dict_info['sha256']}` |
 | `{entity_info['path']}` | 实体产物，SHA256 `{entity_info['sha256']}` |
-| `{entity_info['manifest']}` | 产物清单 |
+{entity_manifest_row}{plugin_table}
 | `release.json` | 版本、兼容性、校验和、指标、构建来源 |
 | `SHA256SUMS` | 全部文件校验和 |
 
 ## 使用
 
-- Python：`domainkit.loader.load_release_tokenizer(...)` 会校验全部文件后装载；
-- 下游服务：把发行包目录传给对应的 release 配置项（例如 `FINOWTH_NEXALOID_FINANCE_RELEASE`）。
+一个调用即可装载词典与插件（校验文件、检查核心版本、按平台选插件）：
+
+```c
+NxStatus status = nx_load_domain_bundle(engine, "<release-dir>", NULL);
+```
+
+```python
+tokenizer.load_domain_bundle("<release-dir>")
+```
+
+{plugin_note}- 下游服务：把发行包目录传给对应的 release 配置项（例如 `FINOWTH_NEXALOID_FINANCE_RELEASE`）。
 
 ## 兼容性
 
@@ -145,7 +241,7 @@ def main(default_config: Path | None = None) -> int:
     parser = argparse.ArgumentParser(description="Build a domain release bundle from domain.json.")
     parser.add_argument("--config", type=Path, default=default_config or Path("domain.json"))
     parser.add_argument("--version", required=True)
-    parser.add_argument("--plugin", type=Path, default=None)
+    parser.add_argument("--plugin", type=Path, action="append", default=[], help="provider binary to bundle; repeat once per platform, optionally as '<platform>=<path>'")
     parser.add_argument("--margin", type=float, default=None)
     parser.add_argument("--skip-build", action="store_true")
     parser.add_argument("--skip-dict-build", action="store_true", help="reuse the committed dictionary")
@@ -166,7 +262,7 @@ def main(default_config: Path | None = None) -> int:
 
     dict_cfg = config.get("dict", {})
     entity_cfg = config.get("entity", {})
-    compat = config.get("compat", {"core": "0.1.30", "plugin_abi": 2, "artifact_format": "nxbmes.v2"})
+    compat = config.get("compat", {"core": "0.1.30", "plugin_abi": 2, "artifact_format": "nxbmes.v3"})
     margin = args.margin if args.margin is not None else float(entity_cfg.get("min_margin", 90))
 
     model = (root / entity_cfg["model"]).resolve() if entity_cfg.get("model") else None
@@ -177,7 +273,12 @@ def main(default_config: Path | None = None) -> int:
     work = Path(tempfile.mkdtemp(prefix=f"{name}-{args.version}-"))
     artifact = work / f"entity_bmes_{short}.nxbmes"
     artifact_manifest = work / f"entity_bmes_{short}.manifest.json"
-    plugin = args.plugin or (Path(config["plugin"]).resolve() if config.get("plugin") else None)
+    plugin_specs = parse_plugin_specs([str(item) for item in args.plugin])
+    plugin = plugin_specs[0][1] if plugin_specs else (
+        Path(config["plugin"]).resolve() if config.get("plugin") else None
+    )
+    if plugin is not None and not plugin_specs:
+        plugin_specs = [(platform_for_plugin(plugin, None), plugin)]
 
     values = {
         "root": str(root),
@@ -252,6 +353,13 @@ def main(default_config: Path | None = None) -> int:
     shutil.copyfile(artifact, staging / "entity" / artifact.name)
     if artifact_manifest.is_file():
         shutil.copyfile(artifact_manifest, staging / "entity" / artifact_manifest.name)
+    # Bundle the provider binaries so the release is a self-contained runtime unit. Before
+    # this, a consumer had to obtain the generic provider separately and pass its path, which
+    # is why "install a domain" was a multi-step manual procedure.
+    for platform_key, path in plugin_specs:
+        destination = staging / "lib" / platform_key / path.name
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(path, destination)
     (staging / "LICENSES").mkdir(parents=True, exist_ok=True)
     write_text(staging / "LICENSES" / "README.md", config.get("licenses", "内部使用；具体来源见 data/sources/README.md\n"))
 
@@ -282,6 +390,12 @@ def main(default_config: Path | None = None) -> int:
             "min_margin": margin,
         },
         "metrics": metrics,
+        "plugins": bundled_plugin_entries(
+            plugin_specs,
+            f"entity/{artifact.name}",
+            {"min_margin": margin},
+            int(compat.get("plugin_abi", 2)),
+        ),
         "build": {
             "source_commit": git_commit(root),
             "bmes_commit": git_commit(bmes) if bmes else None,

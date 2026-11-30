@@ -21,7 +21,7 @@ DOMAIN_TEMPLATE = """{
   "domain": "{short}",
   "output_dir": "releases",
   "bmes_dir": "../NexaloidBMES",
-  "compat": {"core": "0.1.30", "plugin_abi": 2, "artifact_format": "nxbmes.v2"},
+  "compat": {"core": "0.1.30", "plugin_abi": 2, "artifact_format": "nxbmes.v3"},
   "dict": {
     "path": "data/releases/domain_dicts/{short}.tsv",
     "build": ["python", "tools/build_dict.py"],

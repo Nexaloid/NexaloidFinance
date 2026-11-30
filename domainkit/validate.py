@@ -16,7 +16,8 @@ import sys
 from pathlib import Path
 
 SUPPORTED_SCHEMAS = {"nexaloid.domain.release.v1", "nexaloid.finance.release.v1"}
-SUPPORTED_ARTIFACT_FORMATS = {"nxbmes.v2"}
+# v3 compresses the lexicon blobs; v2 stays accepted so published bundles keep validating.
+SUPPORTED_ARTIFACT_FORMATS = {"nxbmes.v2", "nxbmes.v3"}
 LEGACY_ARTIFACT_FORMATS = {"ES01"}
 SHA_RE = re.compile(r"^[0-9a-f]{64}$")
 VERSION_RE = re.compile(r"^\d+\.\d+\.\d+$")
@@ -101,7 +102,7 @@ def validate(root: Path, config: dict) -> tuple[list[str], list[str]]:
             manifest_format = manifest["compat"].get("artifact_format")
             if manifest_format in LEGACY_ARTIFACT_FORMATS:
                 warnings.append(
-                    f"{label}: legacy artifact_format {manifest_format!r}; releases after 0.9.0 must use nxbmes.v2"
+                    f"{label}: legacy artifact_format {manifest_format!r}; releases after 0.9.0 must use nxbmes.v2 or nxbmes.v3"
                 )
             elif manifest_format not in SUPPORTED_ARTIFACT_FORMATS:
                 failures.append(f"{label}: unsupported artifact_format {manifest_format!r}")

@@ -184,19 +184,55 @@ def _import_nexaloid(nexaloid_dir: Path):
     return Tokenizer
 
 
-def load_release_tokenizer(release_dir: Path, nexaloid_dir: Path, plugin_path: Path, base_dict: Path | None = None):
+def _host_platform() -> str:
+    import platform
+
+    system = platform.system().lower()
+    os_name = {"windows": "windows", "darwin": "macos", "linux": "linux"}.get(system, system)
+    machine = platform.machine().lower()
+    arch = "arm64" if machine in {"arm64", "aarch64"} else "x64"
+    return f"{os_name}-{arch}"
+
+
+def bundled_plugin(release_dir: Path, manifest: dict, platform_key: str | None = None) -> Path | None:
+    """Return the provider binary shipped inside the bundle, if any.
+
+    Bundles built with a bundled provider are self-contained; older ones are not and the
+    caller must still pass `plugin_path`.
+    """
+    key = platform_key or _host_platform()
+    for entry in manifest.get("plugins") or []:
+        platforms = entry.get("platforms") or {}
+        binary = platforms.get(key)
+        if binary is None and len(platforms) == 1:
+            binary = next(iter(platforms.values()))
+        if binary is None:
+            continue
+        path = release_dir / binary["path"]
+        if path.is_file():
+            return path
+    return None
+
+
+def load_release_tokenizer(release_dir: Path, nexaloid_dir: Path, plugin_path: Path | None = None, base_dict: Path | None = None):
     manifest = load_manifest(release_dir)
     artifact = release_dir / manifest["entity"]["path"]
     check_artifact(release_dir, manifest, artifact)
     check_core_compat(manifest, nexaloid_dir)
+    resolved_plugin = plugin_path or bundled_plugin(release_dir, manifest)
+    if resolved_plugin is None:
+        raise RuntimeError(
+            "bundle carries no provider binary for this platform and no plugin_path was given; "
+            "rebuild the release with --plugin, or pass plugin_path explicitly"
+        )
     tokenizer_class = _import_nexaloid(nexaloid_dir)
     base = base_dict or (nexaloid_dir / "data" / "dict" / "nexaloid.tsv")
     tokenizer = tokenizer_class(dict_path=base)
     tokenizer.load_userdict(release_dir / manifest["dict"]["path"])
     try:
         tokenizer.load_plugin(
-            str(plugin_path),
-            json.dumps({"artifact": str(artifact), "min_margin": manifest["entity"]["min_margin"]}),
+            str(resolved_plugin),
+            json.dumps({"artifact": str(artifact), "min_margin": manifest["entity"]["min_margin"], "thread_safe": True}),
         )
     except Exception as error:  # noqa: BLE001 - re-raised with the release context
         tokenizer.close()
