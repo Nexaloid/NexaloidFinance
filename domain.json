@@ -5,7 +5,7 @@
   "output_dir": "releases",
   "bmes_dir": "../NexaloidBMES",
   "compat": {
-    "core": "0.1.30",
+    "core": "0.1.35",
     "plugin_abi": 2,
     "artifact_format": "nxbmes.v2"
   },
