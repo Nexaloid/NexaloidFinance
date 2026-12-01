@@ -93,10 +93,17 @@ def main(default_config: Path | None = None) -> int:
         tracked_files = {entry["path"]: entry.get("sha256") for entry in tracked_manifest.get("files", [])}
         # Provider binaries under lib/ are compiled on the publishing host and are not part of
         # the tracked repository, so a rebuild on another toolchain legitimately differs.
-        # ci_release applies the same rule; the plugins section still carries their hashes.
-        tracked_files = {path: digest for path, digest in tracked_files.items() if not path.startswith("lib/")}
+        # The entity manifest embeds build paths (artifact/model) and is not reproducible
+        # across machines either. ci_release applies the same two exemptions; the plugins
+        # section still carries the binary hashes.
+        def verifiable(path: str) -> bool:
+            return not path.startswith("lib/") and not path.endswith(".manifest.json")
+
+        tracked_files = {
+            path: digest for path, digest in tracked_files.items() if verifiable(path)
+        }
         published_files = {
-            path: digest for path, digest in published_files.items() if not path.startswith("lib/")
+            path: digest for path, digest in published_files.items() if verifiable(path)
         }
         if tracked_files != published_files:
             failures.append("tracked release.json files do not match the published bundle")
