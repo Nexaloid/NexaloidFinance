@@ -1,21 +1,4 @@
 {
-  "schema": "nexaloid.domain.release_index.v1",
-  "releases": [
-    {
-      "version": "0.9.0",
-      "created": "2026-11-29T04:37:10Z",
-      "path": "0.9.0",
-      "dict_sha256": "d187c9158081880c3d5de95e868022ddcb02411b1353cab9ad001144864bbff2",
-      "entity_sha256": "9afa32c9d2bbc09863834b5a65849f1657e8ab447a9c0a51400c5656908b2773",
-      "status": "archived"
-    },
-    {
-      "version": "0.9.1",
-      "created": "2026-11-30T10:10:18Z",
-      "path": "0.9.1",
-      "dict_sha256": "d187c9158081880c3d5de95e868022ddcb02411b1353cab9ad001144864bbff2",
-      "entity_sha256": "9afa32c9d2bbc09863834b5a65849f1657e8ab447a9c0a51400c5656908b2773",
-      "status": "current"
-    }
-  ]
+  "schema": "nexaloid.domain.release_index.v2",
+  "releases": []
 }

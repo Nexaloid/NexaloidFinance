@@ -1,7 +1,7 @@
 # 发行流程
 
 发行由 GitHub Actions 自动完成：推送 `vX.Y.Z` tag，或在 Actions 里手动触发 `Release`
-工作流（输入版本号）。本地 `tools/publish.py` 仅作为备用通道。
+工作流（输入发布日期）。本地 `tools/publish.py` 仅作为备用通道。
 
 ## 自动化流程（`.github/workflows/release.yml`）
 
@@ -60,9 +60,9 @@ python tools/publish.py --version <x.y.z>                       # 打 tag 并发
 ## 版本约定
 
 - `version`：语义化版本（当前 0.9.0）
-- 内容一致性由 `dict.sha256` / `entity.sha256` 与 `files` 清单保证，与版本号解耦
+- 内容一致性由 `dict.sha256` / `entity.sha256` 与 `files` 清单保证，与发布日期解耦
 - `compat.core`：构建与门禁所用的 Nexaloid 核心版本；`domainkit.loader` 要求运行时
-  `major.minor` 相同且不低于该值，源码构建的 `dev` 版本跳过比较
+  由核心的 `nx_core_satisfies` 判定：接受区间形式 `>=1.0,<2`（新发布使用）或裸最小版本；源码构建的 `dev` 版本跳过比较。1.0 之前“同 major.minor”的规则已废弃
 - `compat.artifact_format`：实体产物格式，新发行为 `nxbmes.v3`（词典段 zlib 压缩，体积约为 v2 的 1/4）；已发布的 v2 包仍可装载（0.9.0 元数据里的 `ES01`
   是历史占位值，loader 作为兼容别名接受）
 

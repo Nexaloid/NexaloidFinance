@@ -97,7 +97,7 @@ python tools/check_finance_entity_quality.py --model ... --cases ... --artifact 
 跑门禁、提交发行元数据、创建 GitHub Release 并回验资产。本地 `tools/publish.py` 仅作备用。
 
 ```powershell
-git tag v0.9.1 && git push origin v0.9.1     # 触发自动发版
+git tag v2026.12.01 && git push origin v2026.12.01     # 触发自动发版（tag 用发布日期）
 python tools/validate_repo.py                 # 本地校验
 ```
 

@@ -1,8 +1,8 @@
-"""Generic domain release builder.
+"""Generic domain release builder (date-based).
 
 Driven by ``domain.json`` in the domain repository root. The config describes how
 to build and gate the dictionary and the entity artifact; this module assembles a
-versioned runtime bundle, writes release.json / SHA256SUMS, updates the release
+dated runtime bundle, writes release.json / SHA256SUMS, updates the release
 index and optionally zips the result.
 
 Gate commands receive placeholders substituted from the config and the build
@@ -178,7 +178,7 @@ def parse_gate_metrics(text: str) -> dict:
 
 def release_readme(config: dict, manifest: dict) -> str:
     name = config["name"]
-    version = manifest["version"]
+    release_date = manifest["date"]
     dict_info = manifest["dict"]
     entity_info = manifest["entity"]
     compat = manifest["compat"]
@@ -199,7 +199,7 @@ def release_readme(config: dict, manifest: dict) -> str:
     else:
         plugin_table = "| — | 本包未内置插件二进制，需另行提供 |"
         plugin_note = "本包未内置插件二进制，装载时需自行提供插件路径。\n"
-    return f"""# {name} {version}
+    return f"""# {name} {release_date}
 
 Nexaloid 领域发行包（运行时）。包含领域词典、实体产物，以及可选的插件二进制；不含训练数据。
 
@@ -240,7 +240,7 @@ tokenizer.load_domain_bundle("<release-dir>")
 def main(default_config: Path | None = None) -> int:
     parser = argparse.ArgumentParser(description="Build a domain release bundle from domain.json.")
     parser.add_argument("--config", type=Path, default=default_config or Path("domain.json"))
-    parser.add_argument("--version", required=True)
+    parser.add_argument("--date", required=True, help="Release date, YYYY.MM.DD")
     parser.add_argument("--plugin", type=Path, action="append", default=[], help="provider binary to bundle; repeat once per platform, optionally as '<platform>=<path>'")
     parser.add_argument("--margin", type=float, default=None)
     parser.add_argument("--skip-build", action="store_true")
@@ -256,7 +256,9 @@ def main(default_config: Path | None = None) -> int:
     name = config["name"]
     short = name.split("-", 1)[1] if "-" in name else name
     out_dir = (args.out.resolve() if args.out else root / config.get("output_dir", "releases"))
-    release_dir = out_dir / args.version
+    if re.fullmatch(r"\d{4}\.\d{2}\.\d{2}", args.date) is None:
+        raise SystemExit(f"release date must look like YYYY.MM.DD, got {args.date!r}")
+    release_dir = out_dir / args.date
     if release_dir.exists():
         raise SystemExit(f"release directory already exists: {release_dir}")
 
@@ -270,7 +272,7 @@ def main(default_config: Path | None = None) -> int:
     cases = (root / entity_cfg["cases"]).resolve() if entity_cfg.get("cases") else None
     bmes = resolve_dir(config.get("bmes_dir"), root, "NEXALOID_BMES_DIR")
     core = resolve_dir(config.get("core_dir"), root, "NEXALOID_CORE_DIR")
-    work = Path(tempfile.mkdtemp(prefix=f"{name}-{args.version}-"))
+    work = Path(tempfile.mkdtemp(prefix=f"{name}-{args.date}-"))
     artifact = work / f"entity_bmes_{short}.nxbmes"
     artifact_manifest = work / f"entity_bmes_{short}.manifest.json"
     plugin_specs = parse_plugin_specs([str(item) for item in args.plugin])
@@ -291,7 +293,7 @@ def main(default_config: Path | None = None) -> int:
         "cases": str(cases or ""),
         "plugin": str(plugin or ""),
         "margin": str(margin),
-        "version": args.version,
+        "date": args.date,
     }
 
     build_commands: list[str] = []
@@ -344,7 +346,7 @@ def main(default_config: Path | None = None) -> int:
     model_manifest = json.loads(model_manifest_path.read_text(encoding="utf-8")) if model_manifest_path and model_manifest_path.is_file() else {}
     artifact_info = model_manifest.get("artifact", {})
 
-    staging = out_dir / f".staging-{args.version}"
+    staging = out_dir / f".staging-{args.date}"
     if staging.exists():
         shutil.rmtree(staging)
     (staging / "dict").mkdir(parents=True)
@@ -373,10 +375,10 @@ def main(default_config: Path | None = None) -> int:
             })
 
     manifest = {
-        "schema": "nexaloid.domain.release.v1",
+        "schema": "nexaloid.domain.release.v2",
         "name": name,
         "domain": config.get("domain", short),
-        "version": args.version,
+        "date": args.date,
         "created": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "kit_version": KIT_VERSION,
         "compat": compat,
@@ -412,13 +414,13 @@ def main(default_config: Path | None = None) -> int:
     shutil.move(str(staging), str(release_dir))
 
     index_path = out_dir / "index.json"
-    index = json.loads(index_path.read_text(encoding="utf-8")) if index_path.exists() else {"schema": "nexaloid.domain.release_index.v1", "releases": []}
+    index = json.loads(index_path.read_text(encoding="utf-8")) if index_path.exists() else {"schema": "nexaloid.domain.release_index.v2", "releases": []}
     for entry in index["releases"]:
         entry["status"] = "archived"
     index["releases"].append({
-        "version": args.version,
+        "date": args.date,
         "created": manifest["created"],
-        "path": args.version,
+        "path": args.date,
         "dict_sha256": dict_sha,
         "entity_sha256": entity_sha,
         "status": "current",
@@ -426,12 +428,12 @@ def main(default_config: Path | None = None) -> int:
     write_text(index_path, json.dumps(index, ensure_ascii=False, indent=2) + "\n")
 
     if not args.no_zip:
-        shutil.make_archive(str(out_dir / f"{name}-{args.version}"), "zip", str(release_dir))
+        shutil.make_archive(str(out_dir / f"{name}-{args.date}"), "zip", str(release_dir))
 
     shutil.rmtree(work, ignore_errors=True)
     print(json.dumps({
         "name": name,
-        "version": args.version,
+        "date": args.date,
         "release_dir": str(release_dir),
         "dict_terms": terms,
         "dict_sha256": dict_sha,

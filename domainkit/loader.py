@@ -39,7 +39,11 @@ import re
 import sys
 from pathlib import Path
 
-SUPPORTED_SCHEMAS = {"nexaloid.domain.release.v1", "nexaloid.finance.release.v1"}
+SUPPORTED_SCHEMAS = {
+    "nexaloid.domain.release.v2",
+    "nexaloid.domain.release.v1",
+    "nexaloid.finance.release.v1",
+}
 ARTIFACT_MAGIC = b"NXBMES01"
 # ``ES01`` is the value used by the 0.9.0 release metadata; it never matched the
 # real artifact format. Accept it for published bundles, but require new
@@ -107,21 +111,43 @@ def _parse_version(text: str) -> tuple[int, int, int] | None:
     return (int(match.group(1)), int(match.group(2)), int(match.group(3)))
 
 
+def native_core_satisfies(nexaloid_dir: Path, required: str) -> bool | None:
+    """Ask the native core whether it satisfies ``required``.
+
+    Returns None when the library or the symbol is unavailable, letting the caller decide
+    how strict to be. Delegating here is deliberate: the rule used to be re-implemented in
+    Python, Zig and Rust, and the three had drifted apart.
+    """
+    library = _native_library(nexaloid_dir)
+    if not library.is_file():
+        return None
+    try:
+        native = ctypes.CDLL(str(library))
+        native.nx_core_satisfies.restype = ctypes.c_int
+        native.nx_core_satisfies.argtypes = [ctypes.c_char_p]
+        return bool(native.nx_core_satisfies(required.encode("utf-8")))
+    except (OSError, AttributeError):
+        return None
+
+
 def check_core_compat(manifest: dict, nexaloid_dir: Path) -> None:
-    """Raise when the native core is older or from another major.minor line."""
+    """Raise when the native core does not satisfy the declared requirement."""
     required_text = (manifest.get("compat") or {}).get("core")
     if not required_text:
         return
     actual_text = native_runtime_version(nexaloid_dir)
     if not actual_text:
         return
-    required = _parse_version(required_text)
-    actual = _parse_version(actual_text)
-    if required is None or actual is None:
-        return
-    if "dev" in actual_text:
-        return
-    if actual[:2] != required[:2] or actual < required:
+    verdict = native_core_satisfies(nexaloid_dir, str(required_text))
+    if verdict is None:
+        # An older core that predates the symbol: fall back to the legacy comparison rather
+        # than silently accepting a bundle it may not be able to load.
+        required = _parse_version(str(required_text).split(",")[0].lstrip(">="))
+        actual = _parse_version(actual_text)
+        if required is None or actual is None or "dev" in actual_text:
+            return
+        verdict = actual[:2] == required[:2] and actual >= required
+    if not verdict:
         raise RuntimeError(
             f"release requires core {required_text}, native runtime is {actual_text}"
         )

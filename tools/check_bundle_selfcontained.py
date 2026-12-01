@@ -83,9 +83,9 @@ def main() -> int:
             "schema": "nexaloid.domain.release.v1",
             "name": "nexaloid-test-domain",
             "domain": "testdomain",
-            "version": "0.1.0",
+            "date": "2026.12.01",
             "kit_version": releasekit.KIT_VERSION,
-            "compat": {"core": "0.1.0", "plugin_abi": 2, "artifact_format": "nxbmes.v3"},
+            "compat": {"core": ">=1.0,<2", "plugin_abi": 2, "artifact_format": "nxbmes.v3"},
             "dict": {"path": "dict/testdomain.tsv", "terms": 1, "sha256": releasekit.sha256(dict_path)},
             "entity": {
                 "path": "entity/entity_bmes.nxbmes",

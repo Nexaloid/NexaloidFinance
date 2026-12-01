@@ -4,15 +4,15 @@ name: Release
 # (entity artifact) plus the committed dictionary, runs both quality gates,
 # commits the release metadata, publishes the GitHub release and audits it.
 #
-# Trigger: push a tag like v0.9.1, or run the workflow manually with a version.
+# Trigger: push a tag like v2026.12.01, or run the workflow manually with a date.
 
 on:
   push:
     tags: ["v*"]
   workflow_dispatch:
     inputs:
-      version:
-        description: "Release version (X.Y.Z, without the v prefix)"
+      date:
+        description: "Release date (YYYY.MM.DD, without the v prefix)"
         required: true
 
 permissions:
@@ -59,7 +59,7 @@ jobs:
           sha256=70e49664a74374b48b51e6f3fdfbf437f6395d42509050588bd49abe52ba3d00
           curl --fail --location --show-error --retry 5 --retry-delay 2 --retry-all-errors \
             --output "$RUNNER_TEMP/zig.tar.xz" \
-            "https://ziglang.org/download/$version/zig-$target-$version.tar.xz"
+            "https://ziglang.org/download/$date/zig-$target-$date.tar.xz"
           echo "$sha256  $RUNNER_TEMP/zig.tar.xz" | sha256sum -c -
           mkdir -p "$RUNNER_TEMP/zig"
           tar -xJf "$RUNNER_TEMP/zig.tar.xz" --strip-components=1 -C "$RUNNER_TEMP/zig"
@@ -76,25 +76,25 @@ jobs:
             --name nexaloid_plugin_entity_bmes plugins/entity_bmes_plugin.zig
 
       - name: Resolve version
-        id: version
+        id: date
         env:
-          INPUT_VERSION: ${{ inputs.version }}
+          INPUT_DATE: ${{ inputs.date }}
           REF_NAME: ${{ github.ref_name }}
         run: |
-          if [ -n "${INPUT_VERSION:-}" ]; then
-            version="$INPUT_VERSION"
+          if [ -n "${INPUT_DATE:-}" ]; then
+            date="$INPUT_DATE"
           else
-            version="${REF_NAME#v}"
+            date="${REF_NAME#v}"
           fi
-          if ! printf '%s' "$version" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$'; then
-            echo "invalid version: $version" >&2
+          if ! printf '%s' "$date" | grep -Eq '^[0-9]{4}\.[0-9]{2}\.[0-9]{2}$'; then
+            echo "invalid date: $date" >&2
             exit 1
           fi
-          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "date=$date" >> "$GITHUB_OUTPUT"
 
       - name: Build release bundle
         env:
-          VERSION: ${{ steps.version.outputs.version }}
+          RELEASE_DATE: ${{ steps.date.outputs.date }}
         run: |
           python tools/ci_release.py \
             --version "$VERSION" \
@@ -106,7 +106,7 @@ jobs:
 
       - name: Commit release metadata
         env:
-          VERSION: ${{ steps.version.outputs.version }}
+          RELEASE_DATE: ${{ steps.date.outputs.date }}
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
@@ -122,7 +122,7 @@ jobs:
       - name: Publish GitHub release
         env:
           GH_TOKEN: ${{ github.token }}
-          VERSION: ${{ steps.version.outputs.version }}
+          RELEASE_DATE: ${{ steps.date.outputs.date }}
         run: |
           set -euo pipefail
           TAG="v$VERSION"
@@ -152,7 +152,7 @@ jobs:
       - name: Audit published release
         env:
           GH_TOKEN: ${{ github.token }}
-          VERSION: ${{ steps.version.outputs.version }}
+          RELEASE_DATE: ${{ steps.date.outputs.date }}
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/dist"

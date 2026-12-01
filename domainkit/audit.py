@@ -5,7 +5,7 @@ prefixes are dropped on upload. This tool maps each ``SHA256SUMS`` entry to the
 downloaded asset by basename, verifies the digest, and compares the downloaded
 ``release.json`` with the copy tracked in the repository.
 
-    python tools/audit_release.py --release-dir dist --version 0.9.0
+    python tools/audit_release.py --release-dir dist --date 2026.12.01
 """
 
 from __future__ import annotations
@@ -29,7 +29,7 @@ def sha256(path: Path) -> str:
 def main(default_config: Path | None = None) -> int:
     parser = argparse.ArgumentParser(description="Audit a published release bundle.")
     parser.add_argument("--release-dir", type=Path, required=True)
-    parser.add_argument("--version", required=True)
+    parser.add_argument("--date", required=True)
     parser.add_argument("--config", type=Path, default=default_config or Path("domain.json"))
     args = parser.parse_args()
 
@@ -72,8 +72,8 @@ def main(default_config: Path | None = None) -> int:
         else:
             checked.append(relative)
 
-    if manifest.get("version") != args.version:
-        failures.append(f"downloaded manifest version {manifest.get('version')!r} != {args.version!r}")
+    if manifest.get("date") != args.date:
+        failures.append(f"downloaded manifest date {manifest.get('date')!r} != {args.date!r}")
     if config.get("name") and manifest.get("name") != config["name"]:
         failures.append(f"downloaded manifest name {manifest.get('name')!r} != {config['name']!r}")
     for section in ("dict", "entity"):
@@ -82,7 +82,7 @@ def main(default_config: Path | None = None) -> int:
         if relative in sums and sums[relative] != digest:
             failures.append(f"downloaded release.json {section} sha differs from SHA256SUMS")
 
-    tracked = root / config.get("output_dir", "releases") / args.version / "release.json"
+    tracked = root / config.get("output_dir", "releases") / args.date / "release.json"
     if tracked.is_file():
         tracked_manifest = json.loads(tracked.read_text(encoding="utf-8"))
         for section in ("dict", "entity"):
@@ -98,7 +98,7 @@ def main(default_config: Path | None = None) -> int:
 
     print(json.dumps({
         "release_dir": str(dist),
-        "version": args.version,
+        "date": args.date,
         "checked_files": len(checked),
         "failures": failures,
     }, ensure_ascii=False, indent=2))

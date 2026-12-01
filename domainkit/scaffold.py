@@ -257,12 +257,12 @@ def run(command: list[str], dry_run: bool) -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Publish a built release.")
-    parser.add_argument("--version", required=True)
+    parser.add_argument("--date", required=True)
     parser.add_argument("--notes", default="")
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
 
-    release_dir = ROOT / "releases" / args.version
+    release_dir = ROOT / "releases" / args.date
     manifest_path = release_dir / "release.json"
     if not manifest_path.is_file():
         raise SystemExit(f"release bundle missing: {release_dir}")
@@ -270,10 +270,10 @@ def main() -> int:
     if not shutil.which("gh") and not args.dry_run:
         raise SystemExit("gh CLI not found; install it or upload the assets manually")
 
-    tag = f"v{args.version}"
+    tag = f"v{args.date}"
     assets = [str(release_dir / entry["path"]) for entry in manifest.get("files", [])]
     assets += [str(manifest_path), str(release_dir / "SHA256SUMS")]
-    archive = ROOT / "releases" / f"{manifest['name']}-{args.version}.zip"
+    archive = ROOT / "releases" / f"{manifest['name']}-{args.date}.zip"
     if archive.is_file():
         assets.append(str(archive))
 

@@ -15,12 +15,20 @@ import re
 import sys
 from pathlib import Path
 
-SUPPORTED_SCHEMAS = {"nexaloid.domain.release.v1", "nexaloid.finance.release.v1"}
+SUPPORTED_SCHEMAS = {
+    "nexaloid.domain.release.v2",
+    "nexaloid.domain.release.v1",
+    "nexaloid.finance.release.v1",
+}
 # v3 compresses the lexicon blobs; v2 stays accepted so published bundles keep validating.
 SUPPORTED_ARTIFACT_FORMATS = {"nxbmes.v2", "nxbmes.v3"}
 LEGACY_ARTIFACT_FORMATS = {"ES01"}
 SHA_RE = re.compile(r"^[0-9a-f]{64}$")
 VERSION_RE = re.compile(r"^\d+\.\d+\.\d+$")
+# ">=1.0,<2" style requirement, which is what new releases declare.
+CORE_RANGE_RE = re.compile(r"^>=\d+(\.\d+){0,2}\s*,\s*<\d+(\.\d+){0,2}$")
+# Release directories are dates now; the identifier carries no compatibility meaning.
+RELEASE_DATE_RE = re.compile(r"^\d{4}\.\d{2}\.\d{2}$")
 
 
 def read_json(path: Path) -> dict:
@@ -45,8 +53,17 @@ def validate(root: Path, config: dict) -> tuple[list[str], list[str]]:
     warnings: list[str] = []
     name = config.get("name", "")
     compat = config.get("compat") or {}
-    if not VERSION_RE.match(str(compat.get("core", ""))):
-        failures.append("config.compat.core must be a semantic version")
+    declared_core = str(compat.get("core", ""))
+    # From 1.0 the declared requirement is an explicit range (">=1.0,<2"); the older bare
+    # form ("0.1.35", meaning that major line) is still accepted so a hand-written config
+    # from before the switch does not fail validation for the wrong reason.
+    core_ok = bool(VERSION_RE.match(declared_core)) or bool(
+        CORE_RANGE_RE.match(declared_core)
+    )
+    if not core_ok:
+        failures.append(
+            "config.compat.core must be a semantic version or a range such as '>=1.0,<2'"
+        )
     if compat.get("plugin_abi") != 2:
         failures.append("config.compat.plugin_abi must be 2")
     if compat.get("artifact_format") not in SUPPORTED_ARTIFACT_FORMATS:
@@ -94,8 +111,8 @@ def validate(root: Path, config: dict) -> tuple[list[str], list[str]]:
             failures.append(f"{label}: unsupported schema {manifest.get('schema')!r}")
         if name and manifest.get("name") != name:
             failures.append(f"{label}: name mismatch ({manifest.get('name')!r} != {name!r})")
-        if manifest.get("version") != label:
-            failures.append(f"{label}: version {manifest.get('version')!r} does not match directory")
+        if manifest.get("date") != label:
+            failures.append(f"{label}: date {manifest.get('date')!r} does not match directory")
         if not isinstance(manifest.get("compat"), dict) or not manifest["compat"].get("core"):
             failures.append(f"{label}: compat.core missing")
         else:
@@ -135,9 +152,9 @@ def validate(root: Path, config: dict) -> tuple[list[str], list[str]]:
     if index_path.is_file():
         index = read_json(index_path)
         entries = index.get("releases") or []
-        versions = [entry.get("version") for entry in entries]
+        versions = [entry.get("date") for entry in entries]
         if len(versions) != len(set(versions)):
-            failures.append("index.json: duplicate versions")
+            failures.append("index.json: duplicate dates")
         on_disk = {path.parent.name for path in release_dirs}
         for version in versions:
             if version not in on_disk:
