@@ -91,6 +91,13 @@ def main(default_config: Path | None = None) -> int:
             if tracked_sha != published_sha:
                 failures.append(f"{section}: tracked manifest sha {tracked_sha} != published {published_sha}")
         tracked_files = {entry["path"]: entry.get("sha256") for entry in tracked_manifest.get("files", [])}
+        # Provider binaries under lib/ are compiled on the publishing host and are not part of
+        # the tracked repository, so a rebuild on another toolchain legitimately differs.
+        # ci_release applies the same rule; the plugins section still carries their hashes.
+        tracked_files = {path: digest for path, digest in tracked_files.items() if not path.startswith("lib/")}
+        published_files = {
+            path: digest for path, digest in published_files.items() if not path.startswith("lib/")
+        }
         if tracked_files != published_files:
             failures.append("tracked release.json files do not match the published bundle")
     else:
