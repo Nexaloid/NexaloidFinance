@@ -75,15 +75,29 @@ def parse_plugin_specs(values: list[str]) -> list[tuple[str, Path]]:
     return specs
 
 
+def plugin_identity(path: Path) -> str:
+    """Platform-independent provider name for a binary path.
+
+    Unix binaries carry a ``lib`` prefix that Windows ones do not, so the same provider
+    supplied for both platforms would otherwise become two manifest entries - and a loader
+    that falls back to the only declared platform would pick the binary it cannot load.
+    """
+    stem = path.stem
+    if str(path).endswith((".so", ".dylib")) and stem.startswith("lib"):
+        stem = stem[3:]
+    return stem
+
+
 def bundled_plugin_entries(specs: list[tuple[str, Path]], artifact_reference: str, config: dict, abi_version: int) -> list[dict]:
     """Build the ``plugins`` manifest entries for the bundled provider binaries.
 
     One entry per provider with a platform map, so a consumer can either let the C
-    loader pick the right binary or read the path itself.
+    loader pick the right binary or read the path itself. Binaries are grouped by
+    ``plugin_identity`` so the same provider built for several platforms stays one entry.
     """
     by_name: dict[str, dict] = {}
     for platform_key, path in specs:
-        name = path.stem
+        name = plugin_identity(path)
         entry = by_name.setdefault(
             name,
             {

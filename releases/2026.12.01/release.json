@@ -3,7 +3,7 @@
   "name": "nexaloid-finance",
   "domain": "finance",
   "date": "2026.12.01",
-  "created": "2026-12-01T11:16:31Z",
+  "created": "2026-12-01T12:30:44Z",
   "kit_version": "1.0.0",
   "compat": {
     "core": ">=1.0,<2",
@@ -52,18 +52,7 @@
         "windows-x64": {
           "path": "lib/windows-x64/nexaloid_plugin_entity_bmes.dll",
           "sha256": "d69d6aab4f2ce2ccd1c157d9e333af848c42046f634b201e39ab23c0b86e9b32"
-        }
-      }
-    },
-    {
-      "name": "libnexaloid_plugin_entity_bmes",
-      "kind": "candidate_provider",
-      "abi_version": 2,
-      "artifact": "entity/entity_bmes_finance.nxbmes",
-      "config": {
-        "min_margin": 90.0
-      },
-      "platforms": {
+        },
         "linux-x64": {
           "path": "lib/linux-x64/libnexaloid_plugin_entity_bmes.so",
           "sha256": "09b8d053a962cd94c78a86a280df2f5112ca10a963a0432202845de983b0cff1"
@@ -72,12 +61,12 @@
     }
   ],
   "build": {
-    "source_commit": "bdfffb4a7f53ebfbc0628f791fb41190325ce28f",
+    "source_commit": "e43553fb5b0762bce6452543602711230e3380a6",
     "bmes_commit": "0af80d5077dbaf4209b4b7e4a7f800657030aaa6",
     "commands": [
-      "python F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidBMES/tools/export_nxbmes.py --model F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidFinance\\data\\tasks\\entity_finance\\entity_finance_perceptron.json --out C:\\Users\\akaxy\\AppData\\Local\\Temp\\nexaloid-finance-2026.12.01-_alef1ln\\entity_bmes_finance.nxbmes --manifest C:\\Users\\akaxy\\AppData\\Local\\Temp\\nexaloid-finance-2026.12.01-_alef1ln\\entity_bmes_finance.manifest.json --distribution internal",
-      "python tools/check_finance_release.py --nexaloid-dir F:\\Code\\03_OpenCode\\Nexaloid\\Nexaloid --plugin F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidFinance\\nexaloid_plugin_entity_bmes.dll --artifact C:\\Users\\akaxy\\AppData\\Local\\Temp\\nexaloid-finance-2026.12.01-_alef1ln\\entity_bmes_finance.nxbmes",
-      "python tools/check_finance_entity_quality.py --model F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidFinance\\data\\tasks\\entity_finance\\entity_finance_perceptron.json --cases F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidFinance\\data\\tasks\\entity_finance\\holdout_frozen.jsonl --artifact C:\\Users\\akaxy\\AppData\\Local\\Temp\\nexaloid-finance-2026.12.01-_alef1ln\\entity_bmes_finance.nxbmes --plugin F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidFinance\\nexaloid_plugin_entity_bmes.dll --margin 90.0 --nexaloid-dir F:\\Code\\03_OpenCode\\Nexaloid\\Nexaloid --min-decoder-f1 0.78 --min-decoder-precision 0.82 --min-runtime-precision 0.9 --min-runtime-f1 0.62"
+      "python F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidBMES/tools/export_nxbmes.py --model F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidFinance\\data\\tasks\\entity_finance\\entity_finance_perceptron.json --out C:\\Users\\akaxy\\AppData\\Local\\Temp\\nexaloid-finance-2026.12.01-x2588xv0\\entity_bmes_finance.nxbmes --manifest C:\\Users\\akaxy\\AppData\\Local\\Temp\\nexaloid-finance-2026.12.01-x2588xv0\\entity_bmes_finance.manifest.json --distribution internal",
+      "python tools/check_finance_release.py --nexaloid-dir F:\\Code\\03_OpenCode\\Nexaloid\\Nexaloid --plugin F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidFinance\\nexaloid_plugin_entity_bmes.dll --artifact C:\\Users\\akaxy\\AppData\\Local\\Temp\\nexaloid-finance-2026.12.01-x2588xv0\\entity_bmes_finance.nxbmes",
+      "python tools/check_finance_entity_quality.py --model F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidFinance\\data\\tasks\\entity_finance\\entity_finance_perceptron.json --cases F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidFinance\\data\\tasks\\entity_finance\\holdout_frozen.jsonl --artifact C:\\Users\\akaxy\\AppData\\Local\\Temp\\nexaloid-finance-2026.12.01-x2588xv0\\entity_bmes_finance.nxbmes --plugin F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidFinance\\nexaloid_plugin_entity_bmes.dll --margin 90.0 --nexaloid-dir F:\\Code\\03_OpenCode\\Nexaloid\\Nexaloid --min-decoder-f1 0.78 --min-decoder-precision 0.82 --min-runtime-precision 0.9 --min-runtime-f1 0.62"
     ]
   },
   "files": [
@@ -88,7 +77,7 @@
     },
     {
       "path": "entity/entity_bmes_finance.manifest.json",
-      "sha256": "cdcc99d3881a537e424613550242faaf5682d42eef76f4668957903f8c803a21",
+      "sha256": "68efac1d77b526e9c46e667c10753c5148b1fa0a0d3ed77ee3eaaeaa115def27",
       "bytes": 2346
     },
     {

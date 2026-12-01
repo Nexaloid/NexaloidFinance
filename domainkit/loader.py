@@ -7,10 +7,12 @@ Usage:
     from domainkit.loader import load_release_tokenizer
 
     tokenizer, manifest = load_release_tokenizer(
-        release_dir=Path("path/to/domain-repo/releases/0.9.0"),
+        release_dir=Path("path/to/domain-repo/releases/2026.12.01"),
         nexaloid_dir=Path("path/to/Nexaloid"),
-        plugin_path=Path("path/to/nexaloid_plugin_entity_bmes.dll"),
     )
+
+The bundle must be self-contained: the provider binary ships under ``lib/<platform>/`` and
+no external plugin path is accepted, so there is exactly one way to install a release.
 
 The loader verifies, before configuring the tokenizer:
 
@@ -18,9 +20,13 @@ The loader verifies, before configuring the tokenizer:
 * the entity artifact magic (``NXBMES01``) and, when the artifact manifest is
   available, that its recorded ``artifact_sha256`` matches the artifact;
 * the declared ``compat.artifact_format`` against the artifact manifest;
-* the native core version against ``compat.core`` (``major.minor`` must match
-  and the runtime must not be older). Source builds that report a ``dev``
-  version are exempt because there is no meaningful version to compare.
+* the native core version against ``compat.core`` via the core's own
+  ``nx_core_satisfies`` (which accepts a range such as ``>=1.0,<2``). Source builds
+  that report a ``dev`` version are exempt.
+
+Loading then goes through the native one-call loader, so the domain dictionary carries
+``domain_dict`` provenance rather than ``user_dict`` - the two differ in the lattice, where
+only ``base_dict`` and ``domain_dict`` spans take part in the same-span score comparison.
 
 A mismatch raises instead of silently falling back. A plugin that fails to load
 is reported with the artifact's proposal-gate size and the minimum plugin
@@ -240,26 +246,39 @@ def bundled_plugin(release_dir: Path, manifest: dict, platform_key: str | None =
     return None
 
 
-def load_release_tokenizer(release_dir: Path, nexaloid_dir: Path, plugin_path: Path | None = None, base_dict: Path | None = None):
+def load_release_tokenizer(release_dir: Path, nexaloid_dir: Path, base_dict: Path | None = None):
+    """Load a published bundle through the native one-call loader.
+
+    The domain dictionary goes through the native domain path rather than ``load_userdict``.
+    That is not cosmetic: only ``base_dict`` and ``domain_dict`` spans take part in the
+    lattice's same-span score comparison, so a word loaded as a user entry can be replaced
+    by a plugin candidate that does not actually beat it. Loading a released bundle as user
+    words therefore produced different segmentation from every other consumer of the same
+    bundle.
+
+    Verification stays here, ahead of the load, because this module validates every declared
+    hash (dictionary, artifact, provider) while the native loader only checks the provider it
+    loads. ``verify=False`` communicates that split instead of repeating a weaker check.
+
+    A provider from outside the bundle is no longer accepted: every current release ships
+    its own under ``lib/<platform>/``, and mixing an external binary with a bundled
+    dictionary is what made the two install paths disagree in the first place.
+    """
     manifest = load_manifest(release_dir)
     artifact = release_dir / manifest["entity"]["path"]
     check_artifact(release_dir, manifest, artifact)
     check_core_compat(manifest, nexaloid_dir)
-    resolved_plugin = plugin_path or bundled_plugin(release_dir, manifest)
-    if resolved_plugin is None:
+    if not manifest.get("plugins"):
         raise RuntimeError(
-            "bundle carries no provider binary for this platform and no plugin_path was given; "
-            "rebuild the release with --plugin, or pass plugin_path explicitly"
+            f"{release_dir.name}: release.json declares no bundled provider; rebuild the "
+            "release with --plugin so the bundle is self-contained"
         )
+
     tokenizer_class = _import_nexaloid(nexaloid_dir)
     base = base_dict or (nexaloid_dir / "data" / "dict" / "nexaloid.tsv")
     tokenizer = tokenizer_class(dict_path=base)
-    tokenizer.load_userdict(release_dir / manifest["dict"]["path"])
     try:
-        tokenizer.load_plugin(
-            str(resolved_plugin),
-            json.dumps({"artifact": str(artifact), "min_margin": manifest["entity"]["min_margin"], "thread_safe": True}),
-        )
+        tokenizer.load_domain_bundle(release_dir, {"verify": False})
     except Exception as error:  # noqa: BLE001 - re-raised with the release context
         tokenizer.close()
         raise RuntimeError(f"{_plugin_failure_hint(release_dir, manifest)} Original error: {error}") from error
