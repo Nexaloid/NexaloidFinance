@@ -9,7 +9,8 @@ Nexaloid 领域发行包（运行时）。包含领域词典、实体产物，�
 | `dict/finance.tsv` | 领域词典，2494 词，SHA256 `d187c9158081880c3d5de95e868022ddcb02411b1353cab9ad001144864bbff2` |
 | `entity/entity_bmes_finance.nxbmes` | 实体产物，SHA256 `8cf4e7a6986ebd649fdb73cb5bb83789634932378936ff2938329518d8bfeeb8` |
 | `entity/entity_bmes_finance.manifest.json` | 产物清单 |
-| `lib/windows-x64/nexaloid_plugin_entity_bmes.dll` | 解码器插件（windows-x64），SHA256 `ce0ff869311a8cdd8b34f113da2b6631b30bd95ea5eee37ac0c6d69581fed25f` |
+| `lib/windows-x64/nexaloid_plugin_entity_bmes.dll` | 解码器插件（windows-x64），SHA256 `d69d6aab4f2ce2ccd1c157d9e333af848c42046f634b201e39ab23c0b86e9b32` |
+| `lib/linux-x64/libnexaloid_plugin_entity_bmes.so` | 解码器插件（linux-x64），SHA256 `09b8d053a962cd94c78a86a280df2f5112ca10a963a0432202845de983b0cff1` |
 | `release.json` | 版本、兼容性、校验和、指标、构建来源 |
 | `SHA256SUMS` | 全部文件校验和 |
 

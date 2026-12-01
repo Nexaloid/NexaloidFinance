@@ -20,3 +20,6 @@ releases/*.zip
 releases/.staging-*
 .deps/
 build/
+# Local cross-build outputs (the shipped copies live in the release zip)
+nexaloid_plugin_entity_bmes.*
+libnexaloid_plugin_entity_bmes.so

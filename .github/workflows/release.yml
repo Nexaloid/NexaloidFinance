@@ -69,11 +69,18 @@ jobs:
         working-directory: .deps/Nexaloid/core
         run: zig build -Doptimize=ReleaseFast
 
-      - name: Build entity plugin
+      - name: Build entity plugin for every bundled platform
         working-directory: .deps/NexaloidBMES
         run: |
+          # Both binaries ship inside the bundle so it is self-contained on either host;
+          # a single-platform bundle cannot be rebuilt on a different platform without
+          # changing the released file list.
           zig build-lib -O ReleaseFast -mcpu baseline -dynamic -lc \
             --name nexaloid_plugin_entity_bmes plugins/entity_bmes_plugin.zig
+          zig build-lib -O ReleaseFast -mcpu baseline -dynamic -lc -target x86_64-windows \
+            --name nexaloid_plugin_entity_bmes -femit-bin=nexaloid_plugin_entity_bmes.dll \
+            plugins/entity_bmes_plugin.zig
+          ls -l libnexaloid_plugin_entity_bmes.so nexaloid_plugin_entity_bmes.dll
 
       - name: Resolve version
         id: date
@@ -98,7 +105,8 @@ jobs:
         run: |
           python tools/ci_release.py \
             --date "$RELEASE_DATE" \
-            --plugin "$NEXALOID_BMES_DIR/libnexaloid_plugin_entity_bmes.so" \
+            --plugin "linux-x64=$NEXALOID_BMES_DIR/libnexaloid_plugin_entity_bmes.so" \
+            --plugin "windows-x64=$NEXALOID_BMES_DIR/nexaloid_plugin_entity_bmes.dll" \
             --out "$RUNNER_TEMP/release"
 
       - name: Validate repository
