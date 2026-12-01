@@ -13,6 +13,9 @@ __pycache__/
 releases/*/dict/*.tsv
 releases/*/entity/*.nxbmes
 releases/*/entity/*.manifest.json
+# Provider binaries travel in the release zip like the artifacts above; committing one per
+# platform would put machine-specific builds in a metadata-only repo.
+releases/*/lib/**
 releases/*.zip
 releases/.staging-*
 .deps/
