@@ -59,7 +59,7 @@ jobs:
           sha256=70e49664a74374b48b51e6f3fdfbf437f6395d42509050588bd49abe52ba3d00
           curl --fail --location --show-error --retry 5 --retry-delay 2 --retry-all-errors \
             --output "$RUNNER_TEMP/zig.tar.xz" \
-            "https://ziglang.org/download/$date/zig-$target-$date.tar.xz"
+            "https://ziglang.org/download/$version/zig-$target-$version.tar.xz"
           echo "$sha256  $RUNNER_TEMP/zig.tar.xz" | sha256sum -c -
           mkdir -p "$RUNNER_TEMP/zig"
           tar -xJf "$RUNNER_TEMP/zig.tar.xz" --strip-components=1 -C "$RUNNER_TEMP/zig"
@@ -97,7 +97,7 @@ jobs:
           RELEASE_DATE: ${{ steps.date.outputs.date }}
         run: |
           python tools/ci_release.py \
-            --version "$VERSION" \
+            --date "$RELEASE_DATE" \
             --plugin "$NEXALOID_BMES_DIR/libnexaloid_plugin_entity_bmes.so" \
             --out "$RUNNER_TEMP/release"
 
@@ -111,11 +111,11 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "releases/$VERSION" releases/index.json
+          git add "releases/$RELEASE_DATE" releases/index.json
           if git diff --cached --quiet; then
             echo "release metadata already tracked; nothing to commit"
           else
-            git commit -m "chore: release $VERSION"
+            git commit -m "chore: release $RELEASE_DATE"
             git push origin "HEAD:main"
           fi
 
@@ -125,13 +125,13 @@ jobs:
           RELEASE_DATE: ${{ steps.date.outputs.date }}
         run: |
           set -euo pipefail
-          TAG="v$VERSION"
+          TAG="v$RELEASE_DATE"
           if gh release view "$TAG" >/dev/null 2>&1; then
             echo "release $TAG already exists; releases are immutable" >&2
             exit 1
           fi
           gh release create "$TAG" --title "$TAG" --generate-notes
-          python - "$VERSION" "$RUNNER_TEMP/release" > "$RUNNER_TEMP/assets.txt" <<'PY'
+          python - "$RELEASE_DATE" "$RUNNER_TEMP/release" > "$RUNNER_TEMP/assets.txt" <<'PY'
           import json
           import sys
           from pathlib import Path
@@ -156,5 +156,5 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/dist"
-          gh release download "v$VERSION" --dir "$RUNNER_TEMP/dist"
-          python tools/audit_release.py --release-dir "$RUNNER_TEMP/dist" --version "$VERSION"
+          gh release download "v$RELEASE_DATE" --dir "$RUNNER_TEMP/dist"
+          python tools/audit_release.py --release-dir "$RUNNER_TEMP/dist" --date "$RELEASE_DATE"
