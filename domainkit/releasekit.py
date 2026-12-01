@@ -276,7 +276,11 @@ def main(default_config: Path | None = None) -> int:
     artifact = work / f"entity_bmes_{short}.nxbmes"
     artifact_manifest = work / f"entity_bmes_{short}.manifest.json"
     plugin_specs = parse_plugin_specs([str(item) for item in args.plugin])
-    plugin = plugin_specs[0][1] if plugin_specs else (
+    # Gates dlopen the provider, so they must use the binary for this host; a bundle can
+    # carry several platforms and the first entry is not necessarily loadable here.
+    host = host_platform()
+    gate_spec = next((spec for spec in plugin_specs if spec[0] == host), None)
+    plugin = (gate_spec or plugin_specs[0])[1] if plugin_specs else (
         Path(config["plugin"]).resolve() if config.get("plugin") else None
     )
     if plugin is not None and not plugin_specs:

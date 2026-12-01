@@ -47,7 +47,13 @@ def write_json(path: Path, value: dict) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Build and track a release bundle in CI.")
     parser.add_argument("--date", required=True)
-    parser.add_argument("--plugin", type=Path, required=True)
+    parser.add_argument(
+        "--plugin",
+        type=str,
+        action="append",
+        required=True,
+        help="Provider binary, repeat per platform, optionally as <platform>=<path>",
+    )
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--margin", type=float, default=None)
     args = parser.parse_args()
@@ -57,7 +63,7 @@ def main() -> int:
     command = [
         sys.executable, "tools/release.py",
         "--date", args.date,
-        "--plugin", str(args.plugin),
+        *(item for spec in args.plugin for item in ("--plugin", spec)),
         "--skip-dict-build",
         "--out", str(out),
     ]
@@ -88,11 +94,19 @@ def main() -> int:
                 f"extra={sorted(set(fresh_files) - set(tracked_files))}; "
                 "releases are immutable, bump the version instead"
             )
-        # The entity manifest embeds build paths (artifact/model), so its bytes are
-        # not reproducible across machines. Compare every other file by hash.
+        # Provider binaries under lib/ are compiled on the release host and are not tracked
+        # in the repository, so their bytes cannot be verified against anything the repo
+        # holds; a different toolchain would fail the comparison for no data reason. The
+        # data sections above and the file layout below are still enforced.
+        #
+        # The entity manifest embeds build paths (artifact/model), so its bytes are also
+        # not reproducible across machines.
+        def verifiable(path: str) -> bool:
+            return not path.startswith("lib/") and not path.endswith(".manifest.json")
+
         changed = sorted(
             path for path in tracked_files
-            if not path.endswith(".manifest.json") and tracked_files[path] != fresh_files[path]
+            if verifiable(path) and tracked_files[path] != fresh_files[path]
         )
         if changed:
             raise SystemExit(
