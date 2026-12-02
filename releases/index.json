@@ -7,6 +7,14 @@
       "path": "2026.12.01",
       "dict_sha256": "d187c9158081880c3d5de95e868022ddcb02411b1353cab9ad001144864bbff2",
       "entity_sha256": "8cf4e7a6986ebd649fdb73cb5bb83789634932378936ff2938329518d8bfeeb8",
+      "status": "archived"
+    },
+    {
+      "date": "2026.12.02",
+      "created": "2026-12-02T11:36:47Z",
+      "path": "2026.12.02",
+      "dict_sha256": "d187c9158081880c3d5de95e868022ddcb02411b1353cab9ad001144864bbff2",
+      "entity_sha256": "8cf4e7a6986ebd649fdb73cb5bb83789634932378936ff2938329518d8bfeeb8",
       "status": "current"
     }
   ]
