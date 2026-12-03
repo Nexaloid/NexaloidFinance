@@ -51,7 +51,10 @@ def expected_sha(tag: str) -> str | None:
     try:
         request = urllib.request.Request(url, headers={"User-Agent": "nexaloid-fetch-model"})
         with urllib.request.urlopen(request, timeout=60) as response:
-            return response.read().decode("utf-8").split()[0]
+            # Strip a UTF-8 BOM: some tools write checksum files with one, and comparing it would
+            # fail on two identical digests.
+            text = response.read().decode("utf-8-sig").strip()
+            return text.split()[0] if text else None
     except Exception:  # noqa: BLE001 - a missing checksum is not fatal
         return None
 
