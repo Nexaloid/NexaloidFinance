@@ -5,6 +5,19 @@ Nexaloid 的**金融领域仓库**。通用能力（分词核心、通用词典�
 
 依赖方向是单向的：本仓库依赖通用仓库，通用仓库不依赖本仓库。
 
+## 实体模型权重
+
+data/tasks/entity_finance/entity_finance_perceptron.json 是 40 MB 的训练权重，不在版本控制里。它由 NexaloidBMES 的通用 trainer 从本仓库的标注语料训练得到，作为 [model-v2026.1202.6](https://github.com/Nexaloid/NexaloidFinance/releases/tag/model-v2026.1202.6) 发布。
+
+需要质量门禁或打包时先取回：
+
+`console
+python tools/fetch_model.py            # 最新
+python tools/fetch_model.py --version 2026.1202.6
+`
+
+脚本会校验发布附带的 SHA-256。
+
 ## 目录
 
 ```text

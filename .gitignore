@@ -23,3 +23,7 @@ build/
 # Local cross-build outputs (the shipped copies live in the release zip)
 nexaloid_plugin_entity_bmes.*
 libnexaloid_plugin_entity_bmes.so
+
+# Trained weights (40 MB). Produced by the trainer, published as a release artifact;
+# restore with tools/fetch_model.py.
+data/tasks/entity_finance/entity_finance_perceptron.json
