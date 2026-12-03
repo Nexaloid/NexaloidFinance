@@ -15,6 +15,7 @@ import json
 import subprocess
 import sys
 import tempfile
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -35,9 +36,15 @@ def download(tag: str, destination: Path) -> None:
         url = f"https://github.com/{REPOSITORY}/releases/download/{tag}/{ASSET}"
     print(f"downloading {url}")
     request = urllib.request.Request(url, headers={"User-Agent": "nexaloid-fetch-model"})
-    with urllib.request.urlopen(request, timeout=300) as response, destination.open("wb") as handle:
-        while chunk := response.read(1 << 20):
-            handle.write(chunk)
+    try:
+        with urllib.request.urlopen(request, timeout=300) as response, destination.open("wb") as handle:
+            while chunk := response.read(1 << 20):
+                handle.write(chunk)
+    except urllib.error.HTTPError as error:
+        raise SystemExit(
+            f"{url} -> HTTP {error.code}. Check the model release exists: "
+            f"https://github.com/{REPOSITORY}/releases"
+        ) from error
 
 
 def expected_sha(tag: str) -> str | None:
