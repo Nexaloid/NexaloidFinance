@@ -41,10 +41,13 @@ def download(tag: str, destination: Path) -> None:
 
 
 def expected_sha(tag: str) -> str | None:
-    """The release carries a checksum next to the weights; fetch it when the tag is known."""
-    if tag == "latest":
-        return None
-    url = f"https://github.com/{REPOSITORY}/releases/download/{tag}/{ASSET}.sha256"
+    """The release carries a checksum next to the weights, for tagged and latest downloads alike."""
+    base = (
+        f"https://github.com/{REPOSITORY}/releases/latest/download"
+        if tag == "latest"
+        else f"https://github.com/{REPOSITORY}/releases/download/{tag}"
+    )
+    url = f"{base}/{ASSET}.sha256"
     try:
         request = urllib.request.Request(url, headers={"User-Agent": "nexaloid-fetch-model"})
         with urllib.request.urlopen(request, timeout=60) as response:
