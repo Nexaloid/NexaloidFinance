@@ -40,6 +40,10 @@ def main() -> int:
     parser.add_argument("--bmes-dir", type=Path, default=None)
     parser.add_argument("--out", type=Path, default=None)
     parser.add_argument("--optimize", default="ReleaseFast")
+    parser.add_argument(
+        "--target",
+        help="zig target triple for a cross build, e.g. x86_64-linux-gnu",
+    )
     args = parser.parse_args()
 
     bmes = (args.bmes_dir or bmes_dir()).resolve()
@@ -64,6 +68,11 @@ def main() -> int:
         f"-femit-bin={out}",
         str(source),
     ]
+    if args.target:
+        # The target flag has to precede the source; zig accepts it anywhere, but keeping it next
+        # to the other flags makes the emitted binary's platform unambiguous.
+        command.insert(2, "-target")
+        command.insert(3, args.target)
     result = subprocess.run(command, cwd=bmes, text=True)
     if result.returncode != 0:
         raise SystemExit(f"zig build failed with exit code {result.returncode}")

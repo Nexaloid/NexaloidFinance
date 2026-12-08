@@ -5,8 +5,8 @@
   "output_dir": "releases",
   "bmes_dir": "../NexaloidBMES",
   "compat": {
-    "core": ">=1.0.1,<2",
-    "plugin_abi": 2,
+    "core": ">=2.0,<3",
+    "plugin_abi": 4,
     "artifact_format": "nxbmes.v3"
   },
   "dict": {
@@ -62,6 +62,12 @@
       "{margin}",
       "--nexaloid-dir",
       "{core}"
+    ],
+    "bundle_gate": [
+      "python",
+      "tools/check_finance_release.py",
+      "--bundle",
+      "{release_dir}"
     ]
   },
   "licenses": "THUOCL: MIT\nSogou 词典: 来源许可未知，仅内部使用\n财联社/冻结财经语料: 内部数据，不对外分发\n",

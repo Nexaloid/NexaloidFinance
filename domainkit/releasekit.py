@@ -251,6 +251,49 @@ tokenizer.load_domain_bundle("<release-dir>")
 """
 
 
+def load_bundle_with_core(release_dir: Path, config: dict, root: Path) -> None:
+    """Load a freshly written bundle through the Python binding.
+
+    A bundle that cannot be loaded is not a release, and the only way to know is to load it.
+    """
+    import subprocess
+    import sys
+
+    core = resolve_dir(config.get("core_dir"), root, "NEXALOID_CORE_DIR")
+    script = (
+        "import sys\n"
+        "sys.path.insert(0, r'%s')\n"
+        "from nexaloid import Tokenizer\n"
+        "t = Tokenizer()\n"
+        "try:\n"
+        "    t.load_domain_bundle(r'%s')\n"
+        "    print('bundle loaded:', [p['name'] for p in t.plugins()])\n"
+        "finally:\n"
+        "    t.close()\n"
+    ) % ((core / "bindings" / "python" / "src"), release_dir)
+    result = subprocess.run([sys.executable, "-c", script], text=True, capture_output=True)
+    if result.returncode != 0:
+        raise SystemExit(f"the release bundle cannot be loaded: {error_line(result)}")
+    print(result.stdout.strip())
+
+
+def error_line(result) -> str:
+    """The one line of a traceback that says what went wrong.
+
+    Taking the tail of stderr hands back a caret marker and a file path, which is the least
+    informative part of the report; the exception line is what a reader needs.
+    """
+    output = (result.stderr or result.stdout or "").strip().splitlines()
+    for line in reversed(output):
+        stripped = line.strip()
+        if not stripped or stripped.startswith(("^", "~", "File ", "Traceback")):
+            continue
+        if stripped.startswith(("raise ", "return ", "self.", "super(")):
+            continue
+        return stripped[:300]
+    return "\n".join(output[-6:])[:300]
+
+
 def main(default_config: Path | None = None) -> int:
     parser = argparse.ArgumentParser(description="Build a domain release bundle from domain.json.")
     parser.add_argument("--config", type=Path, default=default_config or Path("domain.json"))
@@ -431,6 +474,18 @@ def main(default_config: Path | None = None) -> int:
     out_dir.mkdir(parents=True, exist_ok=True)
     shutil.move(str(staging), str(release_dir))
 
+    if not args.skip_gates:
+        # Load what was just written, the way a consumer will. Without this the bundle is never
+        # exercised: the entity gate dlopens the provider from `build/`, so a release could ship a
+        # provider whose ABI the core rejects and every gate would still be green. That is exactly
+        # what `releases/2026.12.02` did.
+        verify_command = entity_cfg.get("bundle_gate")
+        if verify_command:
+            command = render(verify_command, {**values, "release_dir": str(release_dir)})
+            run(command, root)
+        else:
+            load_bundle_with_core(release_dir, config, root)
+
     index_path = out_dir / "index.json"
     index = json.loads(index_path.read_text(encoding="utf-8")) if index_path.exists() else {"schema": "nexaloid.domain.release_index.v2", "releases": []}
     for entry in index["releases"]:
@@ -441,6 +496,10 @@ def main(default_config: Path | None = None) -> int:
         "path": args.date,
         "dict_sha256": dict_sha,
         "entity_sha256": entity_sha,
+        # `files[]` inside the manifest cannot cover the manifest itself, so a published
+        # release.json could be edited to claim anything and no checksum would notice. Recording
+        # its hash in the index makes the manifest immutable once published.
+        "manifest_sha256": sha256(release_dir / "release.json"),
         "status": "current",
     })
     write_text(index_path, json.dumps(index, ensure_ascii=False, indent=2) + "\n")

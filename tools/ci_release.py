@@ -58,6 +58,13 @@ def main() -> int:
     parser.add_argument("--margin", type=float, default=None)
     args = parser.parse_args()
 
+    # A release is a bad time to discover that a published bundle was altered: verify the tracked
+    # tree first, so the comparison below is against bundles that are still what they were built as.
+    integrity = ROOT / "tools" / "check_release_integrity.py"
+    if integrity.is_file():
+        run([sys.executable, str(integrity), "--record-missing-hashes"])
+        run([sys.executable, str(integrity)])
+
     out = args.out.resolve()
     out.mkdir(parents=True, exist_ok=True)
     command = [

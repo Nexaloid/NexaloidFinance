@@ -190,6 +190,44 @@ def check_release(rows, finance: Path, Tokenizer, Mode, entity_plugin_path, enti
     return int(any((failures, regressions, plugin_losses)))
 
 
+def check_bundle(bundle_dir: Path, Tokenizer) -> dict:
+    """Load the newest published bundle the way a consumer would.
+
+    The dictionary gate loads the copy bundled inside the Python package, so it never exercises the
+    release this repository ships. That is how a bundle carrying an ABI-2 provider sat in
+    `releases/2026.12.02` while the core had moved to ABI 4: every gate was green, and
+    `load_domain_bundle` on the released directory could not work at all.
+    """
+    # The manifest must agree with the provider binaries it ships. A published bundle was once
+    # edited to claim `plugin_abi: 4` while still carrying an ABI-2 provider: the load then failed
+    # for a reason the manifest denied, and a consumer reading only compat would believe it.
+    manifest_path = bundle_dir / "release.json"
+    if manifest_path.is_file():
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        declared = manifest.get("compat", {}).get("plugin_abi")
+        contradicting = [
+            f"{entry.get('name')} is ABI {entry.get('abi_version')}"
+            for entry in manifest.get("plugins", [])
+            if declared is not None and entry.get("abi_version") != declared
+        ]
+        if contradicting:
+            return {
+                "bundles": 1,
+                "failures": 1,
+                "detail": f"{bundle_dir.name}: manifest says plugin_abi {declared} but "
+                          + "; ".join(contradicting),
+            }
+
+    tokenizer = Tokenizer()
+    try:
+        tokenizer.load_domain_bundle(str(bundle_dir))
+        return {"bundles": 1, "failures": 0, "detail": str(bundle_dir.name)}
+    except Exception as error:  # noqa: BLE001
+        return {"bundles": 1, "failures": 1, "detail": f"{bundle_dir.name}: {str(error)[:200]}"}
+    finally:
+        tokenizer.close()
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Validate a finance dictionary against Nexaloid before release.")
     parser.add_argument("--finance", type=Path, default=DEFAULT_FINANCE)
@@ -197,6 +235,7 @@ def main() -> int:
     parser.add_argument("--write-score-floors", type=Path)
     parser.add_argument("--plugin", type=Path, help="explicit entity plugin (.dll/.so) for the span check")
     parser.add_argument("--artifact", type=Path, help="explicit entity artifact for the span check")
+    parser.add_argument("--bundle", type=Path, help="load this release bundle the way a consumer would")
     args = parser.parse_args()
 
     rows = load_finance(args.finance)
@@ -207,7 +246,15 @@ def main() -> int:
         return 0
     plugin_locator = (lambda: args.plugin) if args.plugin else entity_plugin_path
     artifact_locator = (lambda: args.artifact) if args.artifact else entity_artifact_path
-    return check_release(rows, args.finance, Tokenizer, Mode, plugin_locator, artifact_locator)
+    code = check_release(rows, args.finance, Tokenizer, Mode, plugin_locator, artifact_locator)
+    if args.bundle is not None:
+        # Verify what is about to be published, by loading it the way a consumer would. The
+        # dictionary gate above loads the copy bundled inside the Python package, so on its own it
+        # never exercises the release this repository ships.
+        bundle = check_bundle(args.bundle, Tokenizer)
+        print(json.dumps({"bundle": bundle}, ensure_ascii=False))
+        code = code or (1 if bundle["failures"] else 0)
+    return code
 
 
 if __name__ == "__main__":
