@@ -1,0 +1,105 @@
+{
+  "schema": "nexaloid.domain.release.v2",
+  "name": "nexaloid-finance",
+  "domain": "finance",
+  "date": "2026.12.05",
+  "created": "2026-12-05T09:37:23Z",
+  "kit_version": "1.0.0",
+  "compat": {
+    "core": ">=2.0,<3",
+    "plugin_abi": 4,
+    "artifact_format": "nxbmes.v3"
+  },
+  "dict": {
+    "path": "dict/finance.tsv",
+    "terms": 2494,
+    "sha256": "d187c9158081880c3d5de95e868022ddcb02411b1353cab9ad001144864bbff2"
+  },
+  "entity": {
+    "path": "entity/entity_bmes_finance.nxbmes",
+    "sha256": "8cf4e7a6986ebd649fdb73cb5bb83789634932378936ff2938329518d8bfeeb8",
+    "manifest": "entity/entity_bmes_finance.manifest.json",
+    "feature_count": 823595,
+    "gate_groups": 2227,
+    "min_margin": 90.0
+  },
+  "metrics": {
+    "decoder": {
+      "precision": 0.8414,
+      "recall": 0.7657,
+      "f1": 0.8018
+    },
+    "runtime": {
+      "margin": 90,
+      "tp": 930,
+      "fp": 96,
+      "fn": 969,
+      "precision": 0.9064,
+      "recall": 0.4897,
+      "f1": 0.6359
+    }
+  },
+  "plugins": [
+    {
+      "name": "nexaloid_plugin_entity_bmes",
+      "kind": "candidate_provider",
+      "abi_version": 4,
+      "artifact": "entity/entity_bmes_finance.nxbmes",
+      "config": {
+        "min_margin": 90.0
+      },
+      "platforms": {
+        "windows-x64": {
+          "path": "lib/windows-x64/nexaloid_plugin_entity_bmes.dll",
+          "sha256": "dd361d3715e7898bce45fe7095462e6a4606e30c7cc9d670d364337647aeab52"
+        },
+        "linux-x64": {
+          "path": "lib/linux-x64/libnexaloid_plugin_entity_bmes.so",
+          "sha256": "51cfaf2ea9da7a09f2157f6fb332095f1a9854b7faac21a1afcc73442c0110a3"
+        }
+      }
+    }
+  ],
+  "build": {
+    "source_commit": "534105764f29f52cc6dd61755fa53539a4f983f6",
+    "bmes_commit": "93a5db81d75a6e9f6bcece57790b8bf8eff38271",
+    "commands": [
+      "python tools/build_finance_dict.py",
+      "python F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidBMES/tools/export_nxbmes.py --model F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidFinance\\data\\tasks\\entity_finance\\entity_finance_perceptron.json --out C:\\Users\\akaxy\\AppData\\Local\\Temp\\nexaloid-finance-2026.12.05-6ui8sb9h\\entity_bmes_finance.nxbmes --manifest C:\\Users\\akaxy\\AppData\\Local\\Temp\\nexaloid-finance-2026.12.05-6ui8sb9h\\entity_bmes_finance.manifest.json --distribution internal",
+      "python tools/check_finance_release.py --nexaloid-dir F:\\Code\\03_OpenCode\\Nexaloid\\Nexaloid --plugin F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidFinance\\build\\nexaloid_plugin_entity_bmes.dll --artifact C:\\Users\\akaxy\\AppData\\Local\\Temp\\nexaloid-finance-2026.12.05-6ui8sb9h\\entity_bmes_finance.nxbmes",
+      "python tools/check_finance_entity_quality.py --model F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidFinance\\data\\tasks\\entity_finance\\entity_finance_perceptron.json --cases F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidFinance\\data\\tasks\\entity_finance\\holdout_frozen.jsonl --artifact C:\\Users\\akaxy\\AppData\\Local\\Temp\\nexaloid-finance-2026.12.05-6ui8sb9h\\entity_bmes_finance.nxbmes --plugin F:\\Code\\03_OpenCode\\Nexaloid\\NexaloidFinance\\build\\nexaloid_plugin_entity_bmes.dll --margin 90.0 --nexaloid-dir F:\\Code\\03_OpenCode\\Nexaloid\\Nexaloid --min-decoder-f1 0.78 --min-decoder-precision 0.82 --min-runtime-precision 0.9 --min-runtime-f1 0.62"
+    ]
+  },
+  "files": [
+    {
+      "path": "dict/finance.tsv",
+      "sha256": "d187c9158081880c3d5de95e868022ddcb02411b1353cab9ad001144864bbff2",
+      "bytes": 75174
+    },
+    {
+      "path": "entity/entity_bmes_finance.manifest.json",
+      "sha256": "b051aeaa2a44417c7c4f9af97c06c8e96f0cb21402d4d1469b181c5ba0beaabf",
+      "bytes": 2346
+    },
+    {
+      "path": "entity/entity_bmes_finance.nxbmes",
+      "sha256": "8cf4e7a6986ebd649fdb73cb5bb83789634932378936ff2938329518d8bfeeb8",
+      "bytes": 104379577
+    },
+    {
+      "path": "lib/linux-x64/libnexaloid_plugin_entity_bmes.so",
+      "sha256": "51cfaf2ea9da7a09f2157f6fb332095f1a9854b7faac21a1afcc73442c0110a3",
+      "bytes": 728592
+    },
+    {
+      "path": "lib/windows-x64/nexaloid_plugin_entity_bmes.dll",
+      "sha256": "dd361d3715e7898bce45fe7095462e6a4606e30c7cc9d670d364337647aeab52",
+      "bytes": 320000
+    },
+    {
+      "path": "LICENSES/README.md",
+      "sha256": "fe197d1d49f52dd477861063dfb5c0b7caa3bedf485d3196ac9e405e3c035c99",
+      "bytes": 124
+    }
+  ]
+}

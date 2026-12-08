@@ -7,7 +7,8 @@
       "path": "2026.12.01",
       "dict_sha256": "d187c9158081880c3d5de95e868022ddcb02411b1353cab9ad001144864bbff2",
       "entity_sha256": "8cf4e7a6986ebd649fdb73cb5bb83789634932378936ff2938329518d8bfeeb8",
-      "status": "archived"
+      "status": "archived",
+      "manifest_sha256": "c9e4ad3ee1d0fa2215038b3ab0183a1ceeb7d7fd31668895a719ba15b7b10d7f"
     },
     {
       "date": "2026.12.02",
@@ -15,7 +16,17 @@
       "path": "2026.12.02",
       "dict_sha256": "d187c9158081880c3d5de95e868022ddcb02411b1353cab9ad001144864bbff2",
       "entity_sha256": "8cf4e7a6986ebd649fdb73cb5bb83789634932378936ff2938329518d8bfeeb8",
-      "status": "current"
+      "status": "archived",
+      "manifest_sha256": "5cf6d48d3f7c0ba9fb5cb3fc46d66da9af94f6017d64e35d70d9977ec1f7a7ab"
+    },
+    {
+      "date": "2026.12.05",
+      "created": "2026-12-05T09:37:23Z",
+      "path": "2026.12.05",
+      "dict_sha256": "d187c9158081880c3d5de95e868022ddcb02411b1353cab9ad001144864bbff2",
+      "entity_sha256": "8cf4e7a6986ebd649fdb73cb5bb83789634932378936ff2938329518d8bfeeb8",
+      "status": "current",
+      "manifest_sha256": "0f9f9878c36fa07d1755ea3f9a33272af35e25a4fed38b009d8b16ad1bb08811"
     }
   ]
 }
