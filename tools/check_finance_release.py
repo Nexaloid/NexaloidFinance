@@ -244,17 +244,18 @@ def main() -> int:
     if args.write_score_floors is not None:
         generate_floors(rows, args.finance, args.write_score_floors, Tokenizer, Mode)
         return 0
-    plugin_locator = (lambda: args.plugin) if args.plugin else entity_plugin_path
-    artifact_locator = (lambda: args.artifact) if args.artifact else entity_artifact_path
-    code = check_release(rows, args.finance, Tokenizer, Mode, plugin_locator, artifact_locator)
     if args.bundle is not None:
-        # Verify what is about to be published, by loading it the way a consumer would. The
-        # dictionary gate above loads the copy bundled inside the Python package, so on its own it
-        # never exercises the release this repository ships.
+        # The dictionary span gate is its own releasekit step, with the plugin and artifact
+        # passed explicitly. This mode answers one question: does the bundle we are about to
+        # publish load the way a consumer would? Running the dictionary gate here as well
+        # needs a staged native copy that a CI checkout does not have.
         bundle = check_bundle(args.bundle, Tokenizer)
         print(json.dumps({"bundle": bundle}, ensure_ascii=False))
-        code = code or (1 if bundle["failures"] else 0)
-    return code
+        return 1 if bundle["failures"] else 0
+
+    plugin_locator = (lambda: args.plugin) if args.plugin else entity_plugin_path
+    artifact_locator = (lambda: args.artifact) if args.artifact else entity_artifact_path
+    return check_release(rows, args.finance, Tokenizer, Mode, plugin_locator, artifact_locator)
 
 
 if __name__ == "__main__":
