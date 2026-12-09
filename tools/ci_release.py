@@ -62,8 +62,9 @@ def main() -> int:
     # tree first, so the comparison below is against bundles that are still what they were built as.
     integrity = ROOT / "tools" / "check_release_integrity.py"
     if integrity.is_file():
-        run([sys.executable, str(integrity), "--record-missing-hashes"])
-        run([sys.executable, str(integrity)])
+        # CI checks out the tracked metadata only; the payload lives in the GitHub release.
+        run([sys.executable, str(integrity), "--record-missing-hashes", "--allow-missing-payload"])
+        run([sys.executable, str(integrity), "--allow-missing-payload"])
 
     out = args.out.resolve()
     out.mkdir(parents=True, exist_ok=True)

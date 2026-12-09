@@ -1,0 +1,4 @@
+# Release payloads are hashed byte-for-byte in release.json and SHA256SUMS. Git must not
+# rewrite their line endings on checkout, or the recorded hash stops matching the published
+# bytes on a platform with a different core.autocrlf setting.
+releases/** -text diff

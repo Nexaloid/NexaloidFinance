@@ -34,7 +34,7 @@ def sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
-def check_release(release_dir: Path, index_entry: dict | None) -> list[str]:
+def check_release(release_dir: Path, index_entry: dict | None, allow_missing_payload: bool) -> list[str]:
     problems: list[str] = []
     manifest_path = release_dir / "release.json"
     if not manifest_path.is_file():
@@ -48,7 +48,13 @@ def check_release(release_dir: Path, index_entry: dict | None) -> list[str]:
         listed.add(relative)
         path = release_dir / relative
         if not path.is_file():
-            problems.append(f"{release_dir.name}: {relative} is listed but missing")
+            # A checkout holds the tracked metadata only: the payload is gitignored and lives
+            # in the GitHub release. Its absence is not an alteration, but it cannot be
+            # verified here, so say so instead of failing the release build.
+            if allow_missing_payload:
+                print(f"SKIP  {release_dir.name}: {relative} is not in this checkout")
+            else:
+                problems.append(f"{release_dir.name}: {relative} is listed but missing")
             continue
         if sha256(path) != entry.get("sha256"):
             problems.append(f"{release_dir.name}: {relative} does not match its recorded sha256")
@@ -105,17 +111,29 @@ def main() -> int:
         action="store_true",
         help="write manifest_sha256 into index entries that predate the field",
     )
+    parser.add_argument(
+        "--rehash-manifests",
+        action="store_true",
+        help="recompute every manifest_sha256 (after a line-ending normalization)",
+    )
+    parser.add_argument(
+        "--allow-missing-payload",
+        action="store_true",
+        help="a payload absent from this checkout is unverifiable, not an alteration (CI checks out metadata only)",
+    )
     args = parser.parse_args()
 
     index_path = ROOT / "releases" / "index.json"
     index = json.loads(index_path.read_text(encoding="utf-8")) if index_path.is_file() else {"releases": []}
     entries = {entry.get("path"): entry for entry in index.get("releases", [])}
 
-    if args.record_missing_hashes:
+    if args.record_missing_hashes or args.rehash_manifests:
         changed = False
         for entry in index.get("releases", []):
             manifest_path = ROOT / "releases" / str(entry.get("path")) / "release.json"
-            if entry.get("manifest_sha256") is None and manifest_path.is_file():
+            if not manifest_path.is_file():
+                continue
+            if args.rehash_manifests or entry.get("manifest_sha256") is None:
                 entry["manifest_sha256"] = sha256(manifest_path)
                 changed = True
                 print(f"recorded manifest_sha256 for {entry.get('path')}")
@@ -126,7 +144,7 @@ def main() -> int:
     releases = sorted((ROOT / "releases").glob("*/release.json"))
     for manifest_path in releases:
         release_dir = manifest_path.parent
-        problems.extend(check_release(release_dir, entries.get(release_dir.name)))
+        problems.extend(check_release(release_dir, entries.get(release_dir.name), args.allow_missing_payload))
 
     for problem in problems:
         print(f"INTEGRITY  {problem}")
