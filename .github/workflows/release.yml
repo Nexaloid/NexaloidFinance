@@ -82,6 +82,12 @@ jobs:
             plugins/entity_bmes_plugin.zig
           ls -l libnexaloid_plugin_entity_bmes.so nexaloid_plugin_entity_bmes.dll
 
+      - name: Restore the trained entity model
+        # The 40 MB weights are a release asset, not tracked in git; the entity export cannot
+        # run without them. Pin the version that produced the tracked artifact so a rebuild
+        # cannot silently adopt a newer model.
+        run: python tools/fetch_model.py --version 2026.1202.6
+
       - name: Resolve version
         id: date
         env:
