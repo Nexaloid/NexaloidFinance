@@ -16,6 +16,7 @@ import argparse
 import json
 import os
 import sys
+import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -81,25 +82,31 @@ def main() -> int:
 
     if args.artifact and args.plugin:
         Tokenizer = load_plugin_tokenizer(args.nexaloid_dir)
-        tokenizer = Tokenizer(dict_path=args.cases.parent / "missing.tsv")
-        tokenizer.load_plugin(
-            args.plugin,
-            json.dumps({"artifact": str(args.artifact), "min_margin": args.margin}),
-        )
-        true_positive = false_positive = false_negative = 0
-        try:
-            for text, gold_spans in cases:
-                gold = {(start, end) for start, end, _ in gold_spans}
-                predicted = {
-                    (token.start_char, token.end_char)
-                    for token in tokenizer.tokenize(text)
-                    if token.source == "plugin"
-                }
-                true_positive += len(gold & predicted)
-                false_positive += len(predicted - gold)
-                false_negative += len(gold - predicted)
-        finally:
-            tokenizer.close()
+        # This layer measures plugin output on its own. A missing dictionary used to
+        # stand for "no dictionary"; the runtime now refuses a path that does not
+        # exist, so an empty file is used instead: it loads and contributes no entries.
+        with tempfile.TemporaryDirectory() as empty_dir:
+            empty_dict = Path(empty_dir) / "empty.tsv"
+            empty_dict.write_text("", encoding="utf-8")
+            tokenizer = Tokenizer(dict_path=empty_dict)
+            tokenizer.load_plugin(
+                args.plugin,
+                json.dumps({"artifact": str(args.artifact), "min_margin": args.margin}),
+            )
+            true_positive = false_positive = false_negative = 0
+            try:
+                for text, gold_spans in cases:
+                    gold = {(start, end) for start, end, _ in gold_spans}
+                    predicted = {
+                        (token.start_char, token.end_char)
+                        for token in tokenizer.tokenize(text)
+                        if token.source == "plugin"
+                    }
+                    true_positive += len(gold & predicted)
+                    false_positive += len(predicted - gold)
+                    false_negative += len(gold - predicted)
+            finally:
+                tokenizer.close()
         precision = true_positive / (true_positive + false_positive) if true_positive + false_positive else 0.0
         recall = true_positive / (true_positive + false_negative) if true_positive + false_negative else 0.0
         f1 = 2 * precision * recall / (precision + recall) if precision + recall else 0.0
