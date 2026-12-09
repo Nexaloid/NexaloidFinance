@@ -84,9 +84,10 @@ python tools/check_finance_entity_quality.py --model ... --cases ... --artifact 
 
 | item | value |
 |---|---|
+| release bundle | `2026.12.05`, plugin ABI 4, `nxbmes.v3`, requires core `>=2.0,<3` |
 | finance dictionary | 2,494 terms, SHA `d187c915…` |
 | finance entity model | v9, JSON SHA `105ab587…` |
-| entity artifact | SHA `9afa32c9…`, 823,595 features, proposal gate 65,536 pairs |
+| entity artifact | SHA `8cf4e7a6…`, 823,595 features, proposal gate 65,536 pairs |
 
 ## Runtime prerequisites
 
@@ -96,8 +97,8 @@ plugin:
 - the v9 artifact's proposal gate is 65,536 pairs (1,034 pairs / 25,937 triples), so the plugin must
   be built **after 2026-11-25 (`Nexaloid` commit `3c167da`)**. Older plugins are fixed at 256 pairs
   and fail to load with `plugin error`;
-- the released `Nexaloid` 0.1.34 and earlier embed the July plugin and cannot load a v9 artifact; the
-  next core release embeds the fixed plugin;
+- the released `Nexaloid` 0.1.34 and earlier embed the July plugin and cannot load a v9 artifact;
+  `Nexaloid` 2026.1209.0 (runtime 2.4.0) and later embed the fixed plugin;
 - locally, `python tools/build_entity_plugin.py` builds a host-platform plugin from the
   `NexaloidBMES` sources.
 
